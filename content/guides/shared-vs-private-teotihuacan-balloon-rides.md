@@ -87,7 +87,7 @@ Worth it:
 
 Not worth it:
 
-- Solo travellers and budget trips. A private flight at about $476 a seat costs more than three times a shared flight-only seat.
+- [Solo travellers](/guides/teotihuacan-balloon-ride-for-solo-travellers/) and budget trips. A private flight at about $476 a seat costs more than three times a shared flight-only seat.
 - Anyone paying to get closer to the pyramids. A private basket does not change the wind, and no operator guarantees a route.
 - Anyone hoping for better weather odds. Private flights face the same weather, and a windy morning grounds them too.
 

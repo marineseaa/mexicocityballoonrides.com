@@ -129,7 +129,7 @@ Be on time. Volare's reservation page says guests get 5 minutes' tolerance befor
 6. Where does the van drop me: my hotel, the Angel or somewhere else?
 7. If the flight is cancelled for weather after I have been collected, what happens to the transfer and the refund?
 
-A transfer suits first-time visitors, solo travelers who would rather not arrange a driver, families with children and anyone who wants a fixed ride back. The drawback is time: a shared van may stop at several hotels, a breakfast or a sightseeing stop, so confirm the return window before you book anything for the afternoon.
+A transfer suits first-time visitors, [solo travelers](/guides/teotihuacan-balloon-ride-for-solo-travellers/) who would rather not arrange a driver, families with children and anyone who wants a fixed ride back. The drawback is time: a shared van may stop at several hotels, a breakfast or a sightseeing stop, so confirm the return window before you book anything for the afternoon.
 
 ## Option 2: Book a private driver or taxi in advance
 
