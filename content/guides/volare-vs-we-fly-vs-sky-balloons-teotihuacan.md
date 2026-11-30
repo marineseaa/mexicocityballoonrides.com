@@ -40,8 +40,6 @@ For the lowest weekday shared fare among these three, start with WE FLY at MXN 1
 | Marketplace listing | {{< tour-link tour="171986P1" >}}Volare's balloon flight from Mexico City on Viator{{< /tour-link >}}, from about $159, rated 4.8/5 from 4,500+ reviews | {{< tour-link tour="247495P2" >}}We Fly's flight with La Gruta breakfast on Viator{{< /tour-link >}}, from about $143, rated 4.9/5 from 4,800+ reviews | None found on GetYourGuide or Viator; book on its own site |
 | Main thing to check | The promotion's dates; transport is extra; a second flight turn | Inclusions and change fees differ between WE FLY's own pages | Rescheduling covers the flight only, not extras you used |
 
-Sources on the operators' own sites: [Volare shared flight](https://volare.com.mx/en/shared-balloon-flight/), [Volare private for two](https://volare.com.mx/en/private-balloon-flight-for-two/), [WE FLY tours](https://wefly.com.mx/en/tours/), [WE FLY private flight](https://wefly.com.mx/en/tours/private-flight-teotihuacan/), [Sky Balloons traditional](https://www.skyballoons.mx/vuelos/vuelo-tradicional), [Sky Balloons Aventura](https://www.skyballoons.mx/vuelos/vuelo-aventura), [Sky Balloons private](https://www.skyballoons.mx/vuelos/vuelo-privado).
-
 The table compares one published product per row; each company sells others too. A cheaper flight-only ticket is not automatically better value than a dearer package that includes city transport, breakfast and entry to the ruins.
 
 ## Which operator is cheapest for a shared Teotihuacán balloon ride?
@@ -50,7 +48,7 @@ There are two ways to answer: the lowest published flight fare, and the lowest t
 
 ### Lowest advertised base flight: WE FLY
 
-WE FLY lists a Monday–Friday shared flight at MXN 1,990 per person. Breakfast is an optional extra on that fare: MXN 300 at La Martina Teotihuacán or MXN 600 at La Gruta, per person. Its standard shared flight, at MXN 2,300 per person, includes a breakfast buffet. Transport from Mexico City is a separate choice on both. They are two different tickets. [WE FLY weekday flight](https://wefly.com.mx/en/tours/flight-sharing-monday-to-friday/) · [WE FLY tours](https://wefly.com.mx/en/tours/).
+WE FLY lists a [Monday–Friday shared flight](https://wefly.com.mx/en/tours/flight-sharing-monday-to-friday/) at MXN 1,990 per person. Breakfast is an optional extra on that fare: MXN 300 at La Martina Teotihuacán or MXN 600 at La Gruta, per person. Its [standard shared flight](https://wefly.com.mx/en/tours/), at MXN 2,300 per person, includes a breakfast buffet. Transport from Mexico City is a separate choice on both. They are two different tickets.
 
 A good fit if you can reach the launch site on your own, can fly on a weekday and are happy to add up extras before paying.
 
@@ -58,7 +56,7 @@ The catch: if you need a ride from Mexico City, breakfast and entry to Teotihuac
 
 ### Volare's shared flight: MXN 2,900 before transport
 
-Volare's shared-flight page gives MXN 2,900 per adult and MXN 2,500 per child aged 5 to 12. It also advertised a 10% online discount on shared flights on selected Tuesdays and Wednesdays, valid through 15 October 2026. The page states no discounted figure; 10% off MXN 2,900 would be MXN 2,610, our arithmetic. Do not count on the discount for a November or later date; ask Volare for a quote for yours. [Volare shared balloon flight](https://volare.com.mx/en/shared-balloon-flight/).
+[Volare's shared-flight page](https://volare.com.mx/en/shared-balloon-flight/) gives MXN 2,900 per adult and MXN 2,500 per child aged 5 to 12. It also advertised a 10% online discount on shared flights on selected Tuesdays and Wednesdays, valid through 15 October 2026. The page states no discounted figure; 10% off MXN 2,900 would be MXN 2,610, our arithmetic. Do not count on the discount for a November or later date; ask Volare for a quote for yours.
 
 The regular shared package spells out what you get: 30–50 minutes in the air, coffee on arrival, a Mexican breakfast, a traditional toast, a flight certificate and parking. Round-trip transport from hotels in Mexico City's tourist areas costs MXN 500 per person extra.
 
@@ -68,7 +66,7 @@ The catch: the normal shared price does not include the city transfer, and Volar
 
 ### Sky Balloons' traditional flight: MXN 2,899 before transport
 
-Sky Balloons charges MXN 2,899 per adult for its Vuelo Tradicional: a shared basket, welcome coffee, a traditional toast, a personalized flight certificate, breakfast at Restaurante El Cielo and aviation insurance for each passenger. Children aged 4 to 12 pay MXN 1,990, subject to a height minimum (see the restrictions below). [Sky Balloons traditional flight](https://www.skyballoons.mx/vuelos/vuelo-tradicional).
+Sky Balloons charges MXN 2,899 per adult for its [Vuelo Tradicional](https://www.skyballoons.mx/vuelos/vuelo-tradicional): a shared basket, welcome coffee, a traditional toast, a personalized flight certificate, breakfast at Restaurante El Cielo and aviation insurance for each passenger. Children aged 4 to 12 pay MXN 1,990, subject to a height minimum (see the restrictions below).
 
 This one suits you if you want a standard shared flight with a named breakfast venue.
 
@@ -94,7 +92,7 @@ For many first-time visitors, the deciding factor is how easily the early launch
 
 ### WE FLY all-inclusive: MXN 3,600 per person
 
-WE FLY's all-inclusive package lists:
+WE FLY's [all-inclusive package](https://wefly.com.mx/en/tours/all-inclusive-flight/) lists:
 
 - Round-trip transport from eligible central Mexico City pickup areas.
 - A 30–60-minute balloon flight, weather permitting.
@@ -103,7 +101,7 @@ WE FLY's all-inclusive package lists:
 - A tour of the archaeological zone with a certified bilingual guide, admission included.
 - Pickup in Mexico City at 4:00 a.m. and a return no later than 3:00 p.m.
 
-[WE FLY all-inclusive flight](https://wefly.com.mx/en/tours/all-inclusive-flight/). The same package is one of the options on {{< tour-link tour="247495P2" >}}We Fly's Viator listing{{< /tour-link >}}. [Our review →](/tours/we-fly-teotihuacan-balloon-breakfast-la-gruta/)
+The same package is one of the options on {{< tour-link tour="247495P2" >}}We Fly's Viator listing{{< /tour-link >}}. [Our review →](/tours/we-fly-teotihuacan-balloon-breakfast-la-gruta/)
 
 Choose it if a cave breakfast and a guided visit to the pyramids matter to you: one booking replaces several.
 
@@ -111,7 +109,7 @@ Before you pay, confirm your pickup address, whether breakfast is a set menu, ho
 
 ### Sky Balloons Aventura: MXN 3,399 per adult
 
-Sky Balloons' Vuelo Aventura combines:
+Sky Balloons' [Vuelo Aventura](https://www.skyballoons.mx/vuelos/vuelo-aventura) combines:
 
 - Return transport from Mexico City.
 - A shared balloon flight.
@@ -121,7 +119,7 @@ Sky Balloons' Vuelo Aventura combines:
 - A visit to an obsidian and handicrafts workshop.
 - Aviation insurance for each passenger.
 
-The sample itinerary meets at 4:30 a.m. at the Ángel de la Independencia, flies at about 6:00, serves breakfast around 8:00, gives time in the archaeological zone from about 10:00 and leaves for Mexico City around noon. Sky Balloons' terms give a wider estimated pickup window at the Ángel, 4:50 to 5:30 a.m., so treat the itinerary times as provisional. Adults pay MXN 3,399 and children aged 4 to 12 MXN 2,500. [Sky Balloons Aventura](https://www.skyballoons.mx/vuelos/vuelo-aventura).
+The sample itinerary meets at 4:30 a.m. at the Ángel de la Independencia, flies at about 6:00, serves breakfast around 8:00, gives time in the archaeological zone from about 10:00 and leaves for Mexico City around noon. [Sky Balloons' terms](https://www.skyballoons.mx/terminos-condiciones) give a wider estimated pickup window at the Ángel, 4:50 to 5:30 a.m., so treat the itinerary times as provisional. Adults pay MXN 3,399 and children aged 4 to 12 MXN 2,500.
 
 It costs MXN 201 less per adult than WE FLY's all-inclusive, with a restaurant breakfast instead of La Gruta and a workshop stop instead of a guide.
 
@@ -129,7 +127,7 @@ Before you pay, ask whether the pyramids visit is guided or on your own, where t
 
 ### Where does Volare fit for a pyramids day trip?
 
-Treat Volare's standard shared package as flight and breakfast. Its shared page offers round-trip transport for MXN 500 per person and an extended-transport option that adds about three hours at the archaeological zone; the page gives no price for that option. Site entry is not included and costs MXN 210. Ask Volare whether a guide, entry and the ride back from the ruins are part of your extended arrangement. [Volare shared flight](https://volare.com.mx/en/shared-balloon-flight/).
+Treat Volare's standard shared package as flight and breakfast. Its shared page offers round-trip transport for MXN 500 per person and an extended-transport option that adds about three hours at the archaeological zone; the page gives no price for that option. Site entry is not included and costs MXN 210. Ask Volare whether a guide, entry and the ride back from the ruins are part of your extended arrangement.
 
 Our [balloon ride and pyramids package comparison](/guides/teotihuacan-balloon-ride-pyramids-tour-packages/) covers more combined packages from other operators.
 
@@ -139,11 +137,9 @@ For a proposal, anniversary or birthday, decide whether you want two seats in a 
 
 | Operator and product | Published rate | Two-adult total | What the product promises |
 |---|---:|---:|---|
-| WE FLY private | MXN 3,750 per person | MXN 7,500 | A basket for your group only, up to eight passengers, breakfast, toast and certificate; 30–60 minutes |
-| Sky Balloons private | MXN 7,500 per couple; MXN 3,750 per extra adult, MXN 2,500 per child | MXN 7,500 | A basket for your party only, up to 45 minutes in the air, coffee, a sparkling-wine toast, breakfast, certificate and insurance |
-| Volare private flight for two | MXN 8,500 per couple | MXN 8,500 | A balloon for two passengers only, breakfast, toast and certificate; 30–50 minutes; site entry MXN 210 extra |
-
-Sources: [WE FLY private](https://wefly.com.mx/en/tours/private-flight-teotihuacan/) · [Sky Balloons private](https://www.skyballoons.mx/vuelos/vuelo-privado) · [Volare private for two](https://volare.com.mx/en/private-balloon-flight-for-two/).
+| [WE FLY private](https://wefly.com.mx/en/tours/private-flight-teotihuacan/) | MXN 3,750 per person | MXN 7,500 | A basket for your group only, up to eight passengers, breakfast, toast and certificate; 30–60 minutes |
+| [Sky Balloons private](https://www.skyballoons.mx/vuelos/vuelo-privado) | MXN 7,500 per couple; MXN 3,750 per extra adult, MXN 2,500 per child | MXN 7,500 | A basket for your party only, up to 45 minutes in the air, coffee, a sparkling-wine toast, breakfast, certificate and insurance |
+| [Volare private flight for two](https://volare.com.mx/en/private-balloon-flight-for-two/) | MXN 8,500 per couple | MXN 8,500 | A balloon for two passengers only, breakfast, toast and certificate; 30–50 minutes; site entry MXN 210 extra |
 
 At the published prices, WE FLY and Sky Balloons tie at MXN 7,500 for two adults, and Volare costs MXN 1,000 more. Volare's product is the one written specifically for two: its MXN 8,500 is the price of the two-person basket, not per person. WE FLY prices per head, so a bigger group pays MXN 3,750 for each passenger up to eight; Sky Balloons adds MXN 3,750 for each adult after the first two. Sky Balloons publishes the shortest time in the air of the three, up to 45 minutes.
 
@@ -169,19 +165,19 @@ Do not navigate to the Pyramid of the Sun entrance for your balloon. Each operat
 
 ### Volare
 
-Volare's balloon port is at Carretera Libre a Tulancingo Km 27.5, San Juan Teotihuacán. It runs shared pickup and return from hotels in selected tourist areas of Mexico City for MXN 500 per person. When the first flight turn is full, its FAQ says a second turn departs 1 to 1.5 hours later. [Volare balloon flights](https://volare.com.mx/en/our-balloon-flights/) · [Volare FAQ](https://volare.com.mx/en/faqs-en/).
+[Volare's balloon port](https://volare.com.mx/en/our-balloon-flights/) is at Carretera Libre a Tulancingo Km 27.5, San Juan Teotihuacán. It runs shared pickup and return from hotels in selected tourist areas of Mexico City for MXN 500 per person. When the first flight turn is full, [its FAQ](https://volare.com.mx/en/faqs-en/) says a second turn departs 1 to 1.5 hours later.
 
 Ask: is my hotel inside the pickup area, and what is the pickup time for my flight turn?
 
 ### WE FLY
 
-WE FLY gives its Teotihuacán base as Carretera México–Tulancingo Km 27.3, San Martín de las Pirámides; its all-inclusive page gives km 28, so follow the address in your confirmation. Flight-only packages expect you to get there yourself, while the transport and all-inclusive packages collect you from eligible central Mexico City areas. Do not assume an Airbnb or an outlying hotel qualifies. [WE FLY Teotihuacán](https://wefly.com.mx/en/teotihuacan/) · [all-inclusive flight](https://wefly.com.mx/en/tours/all-inclusive-flight/).
+WE FLY gives its [Teotihuacán base](https://wefly.com.mx/en/teotihuacan/) as Carretera México–Tulancingo Km 27.3, San Martín de las Pirámides; its all-inclusive page gives km 28, so follow the address in your confirmation. Flight-only packages expect you to get there yourself, while the transport and all-inclusive packages collect you from eligible central Mexico City areas. Do not assume an Airbnb or an outlying hotel qualifies.
 
 Ask: is pickup at my hotel door or a common meeting point, and are both journeys included?
 
 ### Sky Balloons
 
-Sky Balloons' base is at Carretera México–Tulancingo Km 28.0, San Martín Centro. The Aventura meets at the Ángel de la Independencia, and the transport terms give an estimated pickup window of 4:50 to 5:30 a.m. that can change with logistics; miss the vehicle and you lose the transport. At the launch field you have 10 minutes' grace after your check-in time. [Sky Balloons Aventura](https://www.skyballoons.mx/vuelos/vuelo-aventura) · [terms and conditions](https://www.skyballoons.mx/terminos-condiciones).
+Sky Balloons' base is at Carretera México–Tulancingo Km 28.0, San Martín Centro. The Aventura meets at the Ángel de la Independencia, and the transport terms give an estimated pickup window of 4:50 to 5:30 a.m. that can change with logistics; miss the vehicle and you lose the transport. At the launch field you have 10 minutes' grace after your check-in time.
 
 Ask: exactly where at the Ángel do we meet, at what time, and where does the return vehicle drop us?
 
@@ -205,15 +201,15 @@ Do not assume an operator will fly a child because its website shows a child pri
 
 ### Volare
 
-Volare's minimum age is five. There is no maximum age as long as you can stand unaided for the whole flight. The standard fare covers passengers up to 110 kg, with an extra fee above that and a maximum of 150 kg. Its private family balloon takes 3 to 12 people, at MXN 3,600 per adult and MXN 3,200 per child aged 5 to 12. Pregnant passengers cannot fly. [Volare shared flight](https://volare.com.mx/en/shared-balloon-flight/) · [family private flight](https://volare.com.mx/en/family-private-balloon-flight/).
+Volare's minimum age is five. There is no maximum age as long as you can stand unaided for the whole flight. The standard fare covers passengers up to 110 kg, with an extra fee above that and a maximum of 150 kg. Its [private family balloon](https://volare.com.mx/en/family-private-balloon-flight/) takes 3 to 12 people, at MXN 3,600 per adult and MXN 3,200 per child aged 5 to 12. Pregnant passengers cannot fly.
 
 ### WE FLY
 
-WE FLY recommends that children be at least five years old and at least 1.10 m tall; WE FLY words this as a recommendation. Up to 95 kg per passenger flies at no extra cost; above that, WE FLY charges MXN 50 per extra kilo, paid at check-in, and sets no maximum weight. Every passenger is weighed at the launch site. If you are traveling with a younger child or someone with limited mobility, get the operator to confirm in writing for your exact package. [WE FLY policies and restrictions](https://wefly.com.mx/en/politicas-y-restricciones/).
+WE FLY recommends that children be at least five years old and at least 1.10 m tall; WE FLY words this as a recommendation. Up to 95 kg per passenger flies at no extra cost; above that, WE FLY charges MXN 50 per extra kilo, paid at check-in, and sets no maximum weight. Every passenger is weighed at the launch site. If you are traveling with a younger child or someone with limited mobility, get the operator to confirm in writing for your exact package.
 
 ### Sky Balloons
 
-Sky Balloons sells child tickets for ages 4 to 12, but children under four or shorter than 1.20 m cannot fly, so both age and height count. Pregnant passengers at any stage cannot fly, nor can passengers with blood-pressure or heart and breathing problems, recent fractures or surgery, or spine and knee problems. [Sky Balloons flight information](https://www.skyballoons.mx/vuelos/vuelo-en-teotihuacan).
+Sky Balloons sells child tickets for ages 4 to 12, but under its [flight rules](https://www.skyballoons.mx/vuelos/vuelo-en-teotihuacan) children under four or shorter than 1.20 m cannot fly, so both age and height count. Pregnant passengers at any stage cannot fly, nor can passengers with blood-pressure or heart and breathing problems, recent fractures or surgery, or spine and knee problems.
 
 Send the operator the age, height and, where asked, weight of every passenger before you buy. A price quote is not confirmation that everyone can fly. The guide to [Teotihuacán balloon rides with kids](/guides/teotihuacan-balloon-rides-with-kids/) has more detail. For health or mobility concerns, ask the operator and, where appropriate, your doctor: you stand for the whole flight, climb into the basket and take a braced landing position.
 
@@ -224,10 +220,8 @@ All three companies fly only in suitable wind and weather. A flight the pilot ca
 | Operator | What its published terms say | What to check before paying |
 |---|---|---|
 | Volare | Cancel or reschedule without penalty up to 48 hours before. Promotional tickets are not refundable but can be rescheduled. If weather stops the flight, you can reschedule or cancel at no extra cost. | Does your fare count as a promotion, and is the transport refunded too? |
-| WE FLY | The cancellation page (updated 22 August 2026): more than 72 hours ahead, reschedule at no cost or take a refund minus non-refundable fees; 72 to 24 hours, seasonal charges apply. Weather: free rescheduling or a refund of the flight part. The policies page (updated 31 August 2026) says payments are non-refundable and charges 35% of the service for changes under 72 hours, 40% under 42 hours and 50% under 24 hours; a no-show pays 100%. | Which written policy applies to your booking, and does a weather refund cover only the flight? |
+| WE FLY | The [cancellation page](https://wefly.com.mx/en/politica-de-cancelacion/) (updated 22 August 2026): more than 72 hours ahead, reschedule at no cost or take a refund minus non-refundable fees; 72 to 24 hours, seasonal charges apply. Weather: free rescheduling or a refund of the flight part. The [policies page](https://wefly.com.mx/en/politicas-y-restricciones/) (updated 31 August 2026) says payments are non-refundable and charges 35% of the service for changes under 72 hours, 40% under 42 hours and 50% under 24 hours; a no-show pays 100%. | Which written policy applies to your booking, and does a weather refund cover only the flight? |
 | Sky Balloons | Fog, prolonged rain or wind over 20 km/h: the balloon flight is rescheduled free to a date you choose, but extras you used (transport, breakfast, site entry, lodging) must be paid. Your own changes need at least 72 hours' notice, with two changes at most. Notice under 12 hours counts as a no-show, with no refund or new date. | How restaurant, transport and entry costs are handled if the balloon does not fly |
-
-Policies: [Volare FAQ](https://volare.com.mx/en/faqs-en/), [WE FLY cancellation policy](https://wefly.com.mx/en/politica-de-cancelacion/), [WE FLY policies and restrictions](https://wefly.com.mx/en/politicas-y-restricciones/), [Sky Balloons terms](https://www.skyballoons.mx/terminos-condiciones).
 
 WE FLY's two pages word refunds and change fees differently. Ask WE FLY for the terms that apply to your reservation, in writing, before you pay. A line such as "free weather rescheduling" may cover only the flight.
 
@@ -294,14 +288,6 @@ On a weekday budget, start with WE FLY's shared flight. For a couple, compare Vo
 Whichever you pick, the booking should name the operator, date, eligible passengers, price, transport, breakfast, archaeological visit and cancellation terms. The operator's current authorization and the pilot's call on the weather matter more than any online ranking. Leave a spare morning in your Mexico City plans, and treat a pass over the pyramids as a possibility, not a promise.
 
 Keep planning: [the best Teotihuacán balloon rides compared](/best-teotihuacan-balloon-rides/) · [how to book your balloon ride](/guides/how-to-book-teotihuacan-balloon-ride/) · [a Teotihuacán day-trip itinerary from Mexico City](/guides/teotihuacan-balloon-ride-from-mexico-city-day-trip-itinerary/) · [balloon safety](/guides/teotihuacan-balloon-ride-safety/).
-
-### Where these figures come from
-
-Every comparison above uses information the operators publish themselves, checked on 24 November 2026; none of it is an independent ranking or a check of current authorization. Operators can change fares, terms, timetables and packages without notice, and some publish different conditions on different pages.
-
-- **Volare:** [shared flight](https://volare.com.mx/en/shared-balloon-flight/); [private flight for two](https://volare.com.mx/en/private-balloon-flight-for-two/); [family private flight](https://volare.com.mx/en/family-private-balloon-flight/); [FAQ, weather and cancellations](https://volare.com.mx/en/faqs-en/).
-- **WE FLY Teotihuacán:** [packages and 2026 prices](https://wefly.com.mx/en/tours/); [weekday shared flight](https://wefly.com.mx/en/tours/flight-sharing-monday-to-friday/); [private flight](https://wefly.com.mx/en/tours/private-flight-teotihuacan/); [all-inclusive flight](https://wefly.com.mx/en/tours/all-inclusive-flight/); [cancellation policy](https://wefly.com.mx/en/politica-de-cancelacion/); [policies and restrictions](https://wefly.com.mx/en/politicas-y-restricciones/).
-- **Sky Balloons México:** [traditional shared flight](https://www.skyballoons.mx/vuelos/vuelo-tradicional); [Aventura with transport and pyramids](https://www.skyballoons.mx/vuelos/vuelo-aventura); [private flight](https://www.skyballoons.mx/vuelos/vuelo-privado); [restrictions](https://www.skyballoons.mx/vuelos/vuelo-en-teotihuacan); [terms, no-shows and weather rescheduling](https://www.skyballoons.mx/terminos-condiciones).
 
 This site earns a commission on bookings made through its Viator links, including those to Volare and WE FLY listings; Sky Balloons has no such listing. The recommendations here follow the published package features and prices, not a test flight or an audited safety ranking.
 

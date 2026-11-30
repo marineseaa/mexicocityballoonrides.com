@@ -38,13 +38,13 @@ Compare the total for both of you, not the per-person headline. The two tables b
 
 | Booking option | Published price | Total for two | What it means |
 |---|---:|---:|---|
-| WE FLY shared flight | MXN 1,990 per person | MXN 3,980 | Two places in a basket shared with other guests |
+| [WE FLY shared flight](https://weflyteotihuacan.com/teotihuacan-balloon-prices/) | MXN 1,990 per person | MXN 3,980 | Two places in a basket shared with other guests |
 | HappyFly shared flight | MXN 2,100 per person | MXN 4,200 | Shared basket with buffet breakfast, a sparkling-wine toast and travel insurance |
 | WE FLY private flight | MXN 3,750 per person | MXN 7,500 | Your own basket, two-passenger minimum |
 | HappyFly private flight | MXN 8,500 for two people | MXN 8,500 | Private basket for the couple, breakfast and toast included |
-| Volar en Globo private flight | From MXN 9,000 per group | From MXN 9,000 | Private flight; the page does not state the group size |
+| [Volar en Globo private flight](https://www.volarenglobo.com.mx/en) | From MXN 9,000 per group | From MXN 9,000 | Private flight; the page does not state the group size |
 
-*Prices from the operators' own pages: [WE FLY prices](https://weflyteotihuacan.com/teotihuacan-balloon-prices/), [HappyFly prices](https://happyfly.mx/en/prices/) and the [Volar en Globo booking page](https://www.volarenglobo.com.mx/en), checked on 2 November 2026. HappyFly and the private WE FLY and Volar en Globo flights are booked with the operator; we have no affiliate link for them. Operators can change prices and package contents without notice.*
+*Prices checked on the operators' own pages on 2 November 2026. HappyFly and the private WE FLY and Volar en Globo flights are booked with the operator; we have no affiliate link for them. Operators can change prices and package contents without notice.*
 
 WE FLY lists transport from Mexico City as an optional add-on, and its Viator listing limits hotel pickup to within 3 km of the Angel of Independence. HappyFly's price page names a meeting point on the México–Tulancingo highway in San Martín de las Pirámides and does not mention transport, so ask before you book.
 
@@ -167,7 +167,7 @@ Hotel pickups usually run between about 4:00 and 5:30 a.m., and check-in at the 
 
 ## What happens on the morning of your couple's flight?
 
-Operators run slightly different schedules, but a typical morning goes like this:
+Operators run slightly different schedules, and [WE FLY's flight-day schedule](https://wefly.com.mx/en/schedules/) is one published example. A typical morning goes like this:
 
 1. **Before dawn:** arrive at the launch site or meet your transfer driver in Mexico City.
 2. **Check-in:** show your booking confirmation and photo ID and fill in any passenger forms.
@@ -254,7 +254,7 @@ It depends on the package. HappyFly includes a buffet breakfast with its shared 
 
 ### What if our balloon flight is cancelled because of weather?
 
-The operator may offer a new date, a refund or another remedy, according to its booking terms. HappyFly, for example, offers a free new date or a full refund; other operators usually offer a new date only, and optional extras can be treated separately. Get the weather and cancellation rules in writing before paying.
+Each operator sets its own booking terms, like [WE FLY's cancellation rules](https://wefly.com.mx/en/politica-de-cancelacion/), and may offer a new date, a refund or another remedy. HappyFly, for example, offers a free new date or a full refund; other operators usually offer a new date only, and optional extras can be treated separately. Get the weather and cancellation rules in writing before paying.
 
 ## The best choice for your trip
 
@@ -263,18 +263,6 @@ For most couples visiting Mexico City, two seats on a well-reviewed shared sunri
 For a proposal, a milestone anniversary or a honeymoon, a private basket can justify the premium, because it gives the two of you space and privacy for the moment; the route stays the same. Confirm that the quoted price buys a private basket, then decide which extras improve the day.
 
 Ready to compare options? Start with our [best Teotihuacán balloon rides](/best-teotihuacan-balloon-rides/) and the [balloon ride price comparison](/teotihuacan-balloon-ride-prices/), then check your exact date, because prices and private-basket availability change by the day.
-
-## Sources and price-check notes
-
-*Operator prices and terms were checked on the operators' own pages on 2 November 2026; marketplace prices and ratings on the same date. None of them is a guarantee of current price or availability.*
-
-- [WE FLY Teotihuacán: published shared and private flight prices](https://weflyteotihuacan.com/teotihuacan-balloon-prices/)
-- [HappyFly: published shared, private and celebration prices](https://happyfly.mx/en/prices/)
-- [Volar en Globo: published shared and private prices](https://www.volarenglobo.com.mx/en)
-- [Volar en Globo: frequently asked questions about transfers and flight timing](https://volarenglobo.com.mx/en/frequently-asked-questions)
-- [WE FLY: example flight-day schedule](https://wefly.com.mx/en/schedules/)
-- [WE FLY: weather and cancellation terms](https://wefly.com.mx/en/politica-de-cancelacion/)
-- [WE FLY: booking FAQ](https://wefly.com.mx/en/faq/)
 
 <!-- Source ledger (2026-11-02):
 WE FLY shared MXN 1,990 pp, private MXN 3,750 pp min 2, transport optional add-on, hotel pickup within 3 km of the Angel (Viator listing 247495P2, checked 2026-11-19: max 3 km of the Angel); weflyteotihuacan.com/teotihuacan-balloon-prices (same phone +52 55 3561 6626 as wefly.com.mx).

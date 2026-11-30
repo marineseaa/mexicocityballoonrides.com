@@ -27,7 +27,7 @@ The flight itself usually lasts 45 to 60 minutes, and some listings quote 30 to 
 
 ## How long the flight lasts
 
-Operators quote flight time in ranges because the wind and the landing site decide when the balloon comes down. We Fly's own website and its policy page say 30 to 60 minutes. Explora México and Aventuras Teotihuacan quote 45 to 60 on their Viator listings, Volare, Visita Teotihuacan and Globo Tetris quote 30 to 50, Excellentravel 40 to 50, and the reseller Civitatis 30 minutes to an hour. Viaja Teotihuacan lists its flight as 45 minutes, and the GetYourGuide itinerary for {{< tour-link tour="696822" >}}Amigo Tours' balloon flight with optional pyramids tour{{< /tour-link >}} allows 50.
+Operators quote flight time in ranges because the wind and the landing site decide when the balloon comes down. We Fly's own website and [its policy page](https://wefly.com.mx/en/politicas-y-restricciones/) say 30 to 60 minutes. Explora México and Aventuras Teotihuacan quote 45 to 60 on their Viator listings, Volare, Visita Teotihuacan and Globo Tetris quote 30 to 50, Excellentravel 40 to 50, and the reseller Civitatis 30 minutes to an hour. Viaja Teotihuacan lists its flight as 45 minutes, and the GetYourGuide itinerary for {{< tour-link tour="696822" >}}Amigo Tours' balloon flight with optional pyramids tour{{< /tour-link >}} allows 50.
 
 The short end is real. Globos Aerostáticos Teotihuacán calls its flight time approximate and says an early landing for safety reasons is not grounds for a refund, and several listings add that flight duration is subject to weather.
 
@@ -71,13 +71,13 @@ When you compare packages you will see up to four different numbers, and only on
 3. **Whole excursion:** all of that plus transport from Mexico City, and possibly the archaeological zone, a restaurant or another stop.
 4. **Pickup window:** a driver may start collecting at 4:00 a.m. and visit several hotels before heading for the valley, so you can sit in the van longer than the straight drive takes.
 
-A balloon cannot be steered along a fixed line. Volare's FAQ says its balloons land at a different point from where they took off and that the ground crew follows the balloon the whole time. That is why operators quote a 30 to 50 minute range: a 35-minute flight is still within it, and nobody can promise a set number of minutes over a particular pyramid. The page on [whether balloons fly over the pyramids](/guides/do-balloons-fly-over-teotihuacan-pyramids/) explains how the wind sets the route.
+A balloon cannot be steered along a fixed line. [Volare's FAQ](https://volare.com.mx/en/faqs-en/) says its balloons land at a different point from where they took off and that the ground crew follows the balloon the whole time. That is why operators quote a 30 to 50 minute range: a 35-minute flight is still within it, and nobody can promise a set number of minutes over a particular pyramid. The page on [whether balloons fly over the pyramids](/guides/do-balloons-fly-over-teotihuacan-pyramids/) explains how the wind sets the route.
 
 A private basket changes who shares the flight. The morning takes the same time, because the weather check, launch and landing are the same. A proposal or anniversary package can add a set-up, an extra photo stop or a private meal, so ask for the time from check-in to release, not only the flight minutes. Our [balloon ride for two guide](/guides/teotihuacan-balloon-ride-for-two/) compares those packages.
 
 ## Volare's published morning, step by step
 
-Volare publishes the clearest example of how a short flight fills a morning. This is the sample schedule on its {{< tour-link tour="171986P1" >}}shared balloon flight{{< /tour-link >}} page for the first flight turn:
+[Volare publishes](https://volare.com.mx/en/shared-balloon-flight/) the clearest example of how a short flight fills a morning. This is the sample schedule on its {{< tour-link tour="171986P1" >}}shared balloon flight{{< /tour-link >}} page for the first flight turn:
 
 | Published time | What happens | What it means for you |
 |---|---|---|
@@ -94,7 +94,7 @@ Volare also says that when the first turn is full it opens a second one, which d
 
 ## We Fly's transfer and all-inclusive schedules
 
-We Fly publishes separate schedules for its packages, and they show how much the transfer and the ruins add. Its flight with transport from Mexico City, sold on GetYourGuide as the {{< tour-link tour="247495P2" >}}We Fly flight with La Gruta breakfast and pickup{{< /tour-link >}}, runs like this on the operator's page:
+We Fly publishes separate schedules for its packages, and they show how much the transfer and the ruins add. Its flight with transport from Mexico City, sold on GetYourGuide as the {{< tour-link tour="247495P2" >}}We Fly flight with La Gruta breakfast and pickup{{< /tour-link >}}, runs like this on the [operator's page](https://wefly.com.mx/en/tours/flight-transportation-cdmx/):
 
 | Published time | We Fly flight with transport |
 |---|---|
@@ -138,7 +138,7 @@ These are planned times; traffic back into the city is less predictable than the
 
 The archaeological zone is a separate site with its own admission and opening hours, and the balloon port is not at its entrance. The zone is open daily from 8:00 a.m. to 5:00 p.m., with last entry at 4:30 p.m.
 
-A package visit is short. We Fly's all-inclusive starts its guided visit at 9:30 a.m., and most combos give you 1 to 3 hours at the site. That is enough for a first walk along the Avenue of the Dead between the main pyramids. A fuller visit that takes in the site museum, the palaces and the Ciudadela usually needs about 3 to 5 hours on foot. Climbing the Pyramid of the Sun is not permitted, so plan to see it from the visitor paths.
+A package visit is short. [We Fly's all-inclusive](https://wefly.com.mx/en/tours/all-inclusive-flight/) starts its guided visit at 9:30 a.m., and most combos give you 1 to 3 hours at the site. That is enough for a first walk along the Avenue of the Dead between the main pyramids. A fuller visit that takes in the site museum, the palaces and the Ciudadela usually needs about 3 to 5 hours on foot. Climbing the Pyramid of the Sun is not permitted, so plan to see it from the visitor paths.
 
 If you want both the flight and an unhurried visit, book a flight-only ticket with your own transport, or an extended transfer; a shared shuttle leaves straight after breakfast. Our [balloon and pyramids packages guide](/guides/teotihuacan-balloon-ride-pyramids-tour-packages/) compares what each combo includes.
 
@@ -322,8 +322,6 @@ At some operators. Volare opens a second turn 1 to 1.5 hours after the first whe
 - [Teotihuacán sunrise balloon ride](/guides/teotihuacan-sunrise-hot-air-balloon-ride/)
 - [Balloon and pyramids tour packages compared](/guides/teotihuacan-balloon-ride-pyramids-tour-packages/)
 - [Teotihuacán balloon ride prices](/teotihuacan-balloon-ride-prices/)
-
-Operator schedules checked on 21 November 2026: [Volare shared flight](https://volare.com.mx/en/shared-balloon-flight/), [Volare FAQ](https://volare.com.mx/en/faqs-en/), [We Fly flight with transport](https://wefly.com.mx/en/tours/flight-transportation-cdmx/), [We Fly all-inclusive](https://wefly.com.mx/en/tours/all-inclusive-flight/), [We Fly schedules](https://wefly.com.mx/en/schedules/) and [We Fly policies](https://wefly.com.mx/en/politicas-y-restricciones/). Follow the times in your own booking confirmation.
 
 <!-- GK-AUDIT: teotihuacan-balloon-ride-duration
 Merge of queue article 13 (2026-11-21): Volare 5:45-8:40 first turn, 30-50 min, second turn 1-1.5 h later, lands away from launch, crew follows, reschedule/cancel no fee: volare.com.mx shared-balloon-flight + faqs-en (fetched 2026-11-21). WeFly transfer 4:30/6:00/6:30/7:30/8:30, 30-60 min, up to 8.5 h, back no later than 1:00 PM (FAQ): wefly.com.mx/en/tours/flight-transportation-cdmx/ (2026-11-21; article's 10-11 a.m. and 6-7 h outdated). WeFly all-inclusive 4:00/5:30/6:00/6:30/7:30/8:30/9:30, back no later than 3:00 PM: wefly.com.mx/en/tours/all-inclusive-flight/ (2026-11-21; article's noon-1 pm outdated). WeFly schedules page 5:30 check-in, ~5:00 meeting, 7-8 flight, 9:30-10:30 breakfast, approximate: wefly.com.mx/en/schedules/ (2026-11-21). WeFly policy 30-60 min (article said 35-50; wrong). INAH Quick/Family/Explorer trail durations dropped: INAH blocks fetch (HTTP 468), no secondary source confirmed them; 3-5 h fuller visit as already on day-trip page. Sky Balloons figures dropped (TLS error on fetch). Zone 8:00-17:00, last entry 16:30, Sun climbing prohibited: sitewide.

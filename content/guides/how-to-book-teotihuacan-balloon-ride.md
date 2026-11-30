@@ -166,7 +166,7 @@ A free new date is not the same as a full refund. An operator can offer another 
 
 ### Examples of different published 2026 policies
 
-| Operator / policy source | If weather prevents the flight | If you cancel |
+| Operator / policy page | If weather prevents the flight | If you cancel |
 |---|---|---|
 | **HappyFly**: [prices and FAQ](https://happyfly.mx/en/prices/) | A new date at no extra cost, or a full refund | Free up to 48 hours before the flight; 50% charge after that; no-shows not refunded |
 | **WE FLY**: [cancellation-policy page](https://wefly.com.mx/en/politica-de-cancelacion/) | A free new date (its preferred option), or a refund of the flight portion according to the package and services provided | More than 72 hours ahead: free new date, or a refund minus non-refundable fees; 72 to 24 hours: new date subject to seasonal charges, or credit; under 24 hours: no refund |
@@ -304,18 +304,6 @@ Before you confirm payment, you should be able to say yes to all five:
 A sunrise flight over Teotihuacán can be the high point of a Mexico City trip. Book the option that fits your budget, your schedule and how much a weather change would cost you, which is not always the lowest headline price.
 
 **Next step:** compare options in our [best Teotihuacán balloon rides guide](/best-teotihuacan-balloon-rides/), then check [current prices and what each package includes](/teotihuacan-balloon-ride-prices/) for your date, because availability and prices change by the day.
-
-## Sources and verification notes
-
-*Operator pages and published conditions reviewed on 2 November 2026. They are examples; confirm prices, eligibility and the version of the policy attached to your booking.*
-
-- [WE FLY Teotihuacán: 2026 balloon prices and inclusions](https://weflyteotihuacan.com/teotihuacan-balloon-prices/)
-- [WE FLY Teotihuacán: cancellation-policy page](https://wefly.com.mx/en/politica-de-cancelacion/)
-- [WE FLY Teotihuacán: policies and restrictions (different refund wording)](https://wefly.com.mx/en/politicas-y-restricciones/)
-- [WE FLY Teotihuacán: booking FAQ](https://wefly.com.mx/en/faq/)
-- [WE FLY Teotihuacán: sample sunrise-flight schedule](https://wefly.com.mx/en/schedules/)
-- [HappyFly: 2026 prices, booking process and cancellation FAQ](https://happyfly.mx/en/prices/)
-- [Vuelo en Globo: terms and transport arrangements (Spanish)](https://vueloenglobo.mx/teminos-y-condiciones)
 
 <!-- Source ledger (2026-11-02):
 WE FLY cancellation page s4: >72 h free reschedule or refund minus non-refundable fees; 72-24 h reschedule subject to seasonal charges or credit; <24 h non-refundable; s5 no-show non-refundable; s7 weather: free reschedule (preferred) or refund of flight component per package/services provided: wefly.com.mx/en/politica-de-cancelacion.

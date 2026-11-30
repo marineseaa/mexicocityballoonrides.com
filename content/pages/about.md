@@ -1,6 +1,6 @@
 ---
 title: "About Us and How We Choose Flights"
-description: "Who writes Mexico City Balloon Rides, how we compare Teotihuacán balloon flights, where our prices, ratings and facts come from, and how we stay independent."
+description: "Who writes Mexico City Balloon Rides, how we compare Teotihuacán balloon flights, and how we stay independent."
 noindex: false
 ---
 
@@ -25,21 +25,6 @@ For each flight we review, we look at:
 - Rating and number of reviews, plus what low-star reviews complain about.
 
 We then group flights by the kind of traveler they suit: first-timers without a car, self-drivers, history-first visitors, breakfast seekers and couples who want a private basket.
-
-## Where our numbers come from
-
-Prices are read from the operators' schedules on Viator and GetYourGuide, option by option, and each page says when we checked them. Viator schedules for Teotihuacán are priced in Mexican pesos, so dollar figures move with the exchange rate as well as with the date and season. We round to whole dollars and always say which option a price belongs to.
-
-Ratings and review counts are the platforms' own figures on the date we checked, rounded to one decimal place. We do not edit, select or write reviews to change a flight's score.
-
-Practical facts come from primary sources wherever we can find them, and we note the date we checked:
-
-- INAH, Mexico's national institute of anthropology and history, for the archaeological zone's hours, admission and visitor rules.
-- AFAC, the federal civil aviation agency, and press reports that quote it, for permits, inspections and incident investigations.
-- The national weather service (SMN, part of CONAGUA) for historical rainfall and temperature averages near the launch fields.
-- The operators' own websites and terms for pickup times, flight length, weather cancellations and restrictions, which we attribute to the operator by name.
-
-When sources disagree, we say so or give the range. When we cannot confirm something, we leave it out.
 
 ## What we will not do
 

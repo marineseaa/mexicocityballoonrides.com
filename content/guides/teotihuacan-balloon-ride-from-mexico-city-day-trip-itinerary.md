@@ -197,7 +197,7 @@ A cheap flight-only seat plus a separate round-trip car can end up costing more 
 
 ### 3. Drive yourself
 
-With a car you have the most freedom for the longer itinerary. Navigate to the operator's exact map pin, because "Teotihuacán pyramids" will not get you to a launch field, and leave a buffer for finding the field and checking in. The usual car routes use the Mexico–Pachuca highway (85D) and the Ecatepec–Pirámides highway (132D).
+With a car you have the most freedom for the longer itinerary. Navigate to the operator's exact map pin, because "Teotihuacán pyramids" will not get you to a launch field, and leave a buffer for finding the field and checking in. The [usual car routes](https://visitateotihuacan.inah.gob.mx/en/visit/) use the Mexico–Pachuca highway (85D) and the Ecatepec–Pirámides highway (132D).
 
 Be sure you are comfortable driving before dawn after a short night. If a 4 a.m. departure is not practical, a night near Teotihuacán can be easier; our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) compares the city and the valley.
 
@@ -233,7 +233,7 @@ The only time that counts is the one on your confirmation. If your hotel is outs
 
 Yes, you can, if your booking and transport leave enough time. The timing suits it: flights start around sunrise and the archaeological zone opens later.
 
-INAH lists the zone as open daily from 8:00 a.m. to 5:00 p.m., with last entry at 4:30 p.m. A visit takes three to five hours depending on your route. Admission is MXN 210 at the standard rate and MXN 105 for Mexican nationals and foreign residents of Mexico with ID. Entry to the site museums is included with admission.
+[INAH lists the zone](https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan) as open daily from 8:00 a.m. to 5:00 p.m., with last entry at 4:30 p.m. A visit takes three to five hours depending on your route. Admission is MXN 210 at the standard rate and MXN 105 for Mexican nationals and foreign residents of Mexico with ID. Entry to the site museums is included with admission.
 
 A sensible order for the day:
 
@@ -377,17 +377,6 @@ For a first visit with one free day, a shared sunrise flight, breakfast and a cl
 If the balloon is the main attraction, choose the flight-and-breakfast version and head back to Mexico City earlier. If the history is the main attraction, keep three to five hours for the site and arrange flexible transport, even if a driver costs more or the day runs longer.
 
 Whichever you choose, confirm the pickup time, launch field, ID rules, time on site, admission, return transport and weather policy before checkout, because those details change from one booking to the next. Our [best Teotihuacán balloon rides page](/best-teotihuacan-balloon-rides/) compares the main options.
-
-## Sources for times and prices
-
-Times, prices and policies were checked on the operators' and INAH's own pages in November 2026. They support the examples above but do not guarantee availability on any date.
-
-- [INAH, Teotihuacán archaeological zone](https://www.inah.gob.mx/zonas/23-zona-arqueologica-de-teotihuacan): hours, last entry, admission.
-- [INAH visitor site](https://visitateotihuacan.inah.gob.mx/en/visit/): routes by car and bus.
-- [Volare shared balloon flight](https://volare.com.mx/en/shared-balloon-flight/): fare, check-in timetable, flight length, transport and extended transport.
-- [Volare FAQ](https://volare.com.mx/en/faqs-en/): weather cancellations and booking ahead.
-- [WE FLY schedules](https://wefly.com.mx/en/schedules/): general check-in and meeting time.
-- [WE FLY all-inclusive flight](https://wefly.com.mx/en/tours/all-inclusive-flight/): pickup, flight, breakfast, admission, guide, price and return time.
 
 <!-- GK-AUDIT: teotihuacan-balloon-ride-from-mexico-city-day-trip-itinerary
 Checked 2026-11-15. USD at about MXN 18.25 (site convention).
