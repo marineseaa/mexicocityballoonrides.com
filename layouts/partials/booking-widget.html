@@ -86,25 +86,6 @@
     </div>
     {{ if not $viatorCard }}</article>{{ end }}
 
-    {{/* ── Social proof trust bar ── */}}
-    {{ $rating := $tour.rating | default 0 }}
-    {{ $reviewCount := $tour.reviewCount | default 0 }}
-    {{ if $rating }}
-    <div class="booking-social-proof fade-up">
-      <div class="social-proof-item">
-        <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" aria-hidden="true" class="social-proof-star">
-          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
-        </svg>
-        <strong>{{ printf "%.1f" $rating }}/5</strong> from {{ partial "review-count.html" $reviewCount }} verified reviews
-      </div>
-      <div class="social-proof-item">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true">
-          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-        </svg>
-        {{ with $tour.includes }}<strong>Includes</strong> {{ delimit (first 2 .) " · " | truncate 70 }}{{ else }}<strong>Instant confirmation</strong> · mobile voucher{{ end }}
-      </div>
-    </div>
-    {{ end }}
 
   </div>
 </section>

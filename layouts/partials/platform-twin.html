@@ -31,6 +31,14 @@
 {{- $name := cond (in . "getyourguide.com") "GetYourGuide" "Viator" -}}
 {{- $here := cond (in ($tour.url | default "") "getyourguide.com") "GetYourGuide" "Viator" -}}
 {{- $noun := $site.Params.twinNoun | default "tour" -}}
+{{- if eq $name "GetYourGuide" -}}
+{{- /* Marina 2026-12-02: the other listing is on GetYourGuide, so show its availability widget
+     (same order as before: the main booking surface first, this below it), not a link card. */ -}}
+<div class="platform-twin-widget fade-up" data-twin-provider="getyourguide" style="margin-top:24px">
+  <p class="platform-twin-label">Same {{ $noun }}, also on GetYourGuide</p>
+  {{ partial "availability-surface.html" (dict "Site" $site "tour" (merge $twin (dict "provider" "getyourguide"))) }}
+</div>
+{{- else -}}
 <div class="platform-twin fade-up" data-twin-provider="{{ lower $name }}">
   <div class="platform-twin-text">
     <p class="platform-twin-label">Same {{ $noun }}, also on {{ $name }}</p>
@@ -42,4 +50,5 @@
   </div>
   <a href="{{ . }}" {{ partial "aff-attr.html" (dict "url" .) }} class="btn-outline platform-twin-btn" target="_blank" rel="sponsored nofollow noopener noreferrer">Check {{ $name }} Availability</a>
 </div>
+{{- end -}}
 {{- end -}}
