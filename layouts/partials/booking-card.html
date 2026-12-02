@@ -39,6 +39,5 @@
       {{ with $price }}<span class="booking-card-price"><span class="price-from">From</span> <span class="price-amount">{{ . }}</span> <span class="price-per">{{ $tour.priceCategory | default "per person" }}</span></span>{{ end }}
       <a href="{{ $tour.url }}" {{ partial "aff-attr.html" (dict "url" $tour.url) }} class="btn-primary" target="_blank" rel="sponsored nofollow noopener noreferrer">Check {{ $provider }} Availability</a>
     </div>
-    <p class="booking-card-note">You'll choose your date and complete the booking on {{ $provider }}.{{ if $tour.freeCancellation }} Free cancellation up to 24 hours before departure.{{ end }}</p>
   </div>
 </div>
