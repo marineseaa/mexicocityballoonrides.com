@@ -113,7 +113,7 @@ The trade-off is cost, and operators usually fly only a few private baskets each
 | Is transport from Mexico City automatically included? | Not necessarily | Not necessarily |
 | Best reason to choose it | Value | Privacy and occasion |
 
-For the full comparison beyond couples, read our [shared vs private balloon rides guide](/guides/shared-vs-private-teotihuacan-balloon-rides/) and the [private Teotihuacán balloon rides page](/private-teotihuacan-balloon-rides/).
+For the full comparison beyond couples, read our [shared vs private balloon rides guide](/guides/shared-vs-private-teotihuacan-balloon-rides/) and the [private Teotihuacán balloon rides page](/private-teotihuacan-balloon-rides/). Travelling as a [group of three to six](/guides/teotihuacan-balloon-rides-groups-3-to-6/)? That guide adds up the totals for the whole party.
 
 ## Romantic balloon packages: what can you actually book?
 

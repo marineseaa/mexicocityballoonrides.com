@@ -136,7 +136,7 @@ Volare sells a [private family flight for groups of 3 to 12](https://volare.com.
 - you want a calmer group and freedom over your own photos
 - you want one basket confirmed for your family
 
-Private does not mean unrestricted. Children still follow every instruction, the capacity and weight limits still apply, and the pilot decides the flight and the landing. Our guide to [shared vs private balloon rides](/guides/shared-vs-private-teotihuacan-balloon-rides/) compares the two, and the [private balloon rides page](/private-teotihuacan-balloon-rides/) lists baskets reserved for your group.
+Private does not mean unrestricted. Children still follow every instruction, the capacity and weight limits still apply, and the pilot decides the flight and the landing. Our guide to [shared vs private balloon rides](/guides/shared-vs-private-teotihuacan-balloon-rides/) compares the two, and the [private balloon rides page](/private-teotihuacan-balloon-rides/) lists baskets reserved for your group. For a [family of five or six](/guides/teotihuacan-balloon-rides-groups-3-to-6/), our group guide works out private-basket totals with child fares.
 
 ## Keeping children safe in the basket
 
