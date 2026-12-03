@@ -2332,7 +2332,6 @@
    "2026-11-03..2027-10-16"
   ],
   "hasPage": false,
-  "offline": true,
   "lowStarReviews": [
    {
     "rating": 1,
@@ -2697,9 +2696,9 @@
   "pricePrefix": "From",
   "priceSuffix": "per person",
   "priceCategory": "per person",
-  "rating": 4.64182086063264,
+  "rating": 4.65,
   "formattedRating": "4.6",
-  "reviewCount": 1326,
+  "reviewCount": 1351,
   "ratingDistribution": [],
   "reviewerCategories": [],
   "reviewTags": [],
@@ -3386,6 +3385,7 @@
   "seasons": [
    "2026-10-25..open"
   ],
+  "offline": true,
   "hasPage": false
  },
  {
@@ -3793,8 +3793,8 @@
   "meetingPoint": "Travelers who choose the \"Balloon Flight Only\" option should arrive at the balloonport on their own. The location will be sent one day before the activity. Upon arrival, the Vive Vuela team will welcome you and provide assistance during registration.",
   "pickup": "PICKUP_AND_MEET_AT_START_POINT",
   "duration": "4-6 hours",
-  "rating": 4.9146667,
-  "reviewCount": 750,
+  "rating": 4.9,
+  "reviewCount": 848,
   "startingPrice": 136,
   "currency": "USD",
   "priceCategory": "per person",
