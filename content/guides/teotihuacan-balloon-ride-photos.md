@@ -82,7 +82,6 @@ Most flights do not include professional photos, and listings rarely print a pri
 |---|---|
 | {{< tour-link tour="247495P3" >}}We Fly, Teotihuacán Hot Air Balloons{{< /tour-link >}} | All-inclusive option (about $258) includes a photo shoot with 5 digital photos per booking |
 | {{< tour-link tour="247495P2" >}}We Fly, flight + breakfast at La Gruta{{< /tour-link >}} | "4K photos and video with drone available" |
-| {{< tour-link tour="394927P1" >}}Explora México Teotihuacan{{< /tour-link >}} | Shows drone and professional camera footage after landing |
 | {{< tour-link tour="357659P1" >}}Viaja Teotihuacan{{< /tour-link >}} | Photo and video packages excluded |
 | {{< tour-link tour="456146P3" >}}Visita Teotihuacan Mexico{{< /tour-link >}} | Professional photo and video package excluded; ask at their offices |
 | {{< tour-link tour="333644P5" >}}Excellentravel{{< /tour-link >}} | Photos during the flight excluded |
@@ -91,7 +90,7 @@ Most flights do not include professional photos, and listings rarely print a pri
 
 GA-MX, an operator not sold on these platforms, also shows guests their photographs after landing. Expect to pay on the day if you want the operator's pictures, and ask the price at check-in before the shoot starts.
 
-Is a package worth it? Mainly for one picture you cannot take yourself: your whole basket in the air against the sunrise, shot from the ground or another balloon. If you are travelling alone or as a couple, that is the frame you will otherwise be missing.
+Is a package worth it? Mainly for one picture you cannot take yourself: your whole basket in the air against the sunrise, shot from the ground or another balloon. If you are travelling alone or as a couple, that is the frame you will otherwise be missing. For everything you can shoot yourself, our [photography guide: settings and shot list](/guides/teotihuacan-balloon-ride-photography-guide/) covers the camera side.
 
 On dates we checked in late October 2026, {{< tour-link tour="247495P2" >}}We Fly's flight with breakfast at La Gruta{{< /tour-link >}} cost about $143 for the flight alone and about $203 with the cave breakfast, without transport. [Our review →](/tours/we-fly-teotihuacan-balloon-breakfast-la-gruta/) Our [prices page](/teotihuacan-balloon-ride-prices/) compares every option.
 
@@ -134,7 +133,7 @@ Bags not in basket: ledger s8 (GA-MX), TOURS-DIGEST 696822.
 SMP Jan mean min 1.7 C: ledger s6. GoPro rules not found: ledger s11.
 Tlatoani pilot moves passengers: TOURS-DIGEST 366381P1. Reviewer "5 people on our side": offers JSON 456146P3 sampleReviews. Basket capacities not published: offers JSON (none found).
 Volare "possibility of not flying over the archaeological site": TOURS-DIGEST 171986P1. Teotihuacan Feliz reviewer "right over the pyramids": offers JSON 5553640P2 sampleReviews.
-Photo table: TOURS-DIGEST (247495P3 TG1 $258 incl. 5 digital photos; 247495P2 description 4K/drone; 394927P1 drone footage; 357659P1, 456146P3, 333644P5, 696822 excludes; 1522004 extra cost).
+Photo table: TOURS-DIGEST (247495P3 TG1 $258 incl. 5 digital photos; 247495P2 description 4K/drone; Explora-digest drone footage; 357659P1, 456146P3, 333644P5, 696822 excludes; 1522004 extra cost).
 247495P2 TG6 $143, TG7 $203: TOURS-DIGEST.
 INAH drones prohibited (bulletin), commercial filming authorisation (third party): ledger s5, s11. Flash not allowed: TOURS-DIGEST 979732 notAllowed, 1241575 goodToKnow (inside temples).
 Zone opens 8:00: ledger s5. Sun pyramid not climbable as of spring 2026: ledger s5.

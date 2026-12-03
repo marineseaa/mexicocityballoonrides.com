@@ -28,7 +28,7 @@ Sometimes. Balloons launch from fields in the valley around the archaeological z
 
 ## Why the wind decides the route
 
-A hot air balloon has no engine pushing it forward and no rudder. Explora México spells it out on its listing: the pilot only controls the ascent and descent. By climbing or dropping, a pilot can look for air moving in a different direction, and that is what operators mean when they say they "seek currents" toward the archaeological zone. We Fly says this on its own website, and adds that reaching the zone depends on the day's wind and weather.
+A hot air balloon has no engine pushing it forward and no rudder. The pilot only controls the ascent and descent. By climbing or dropping, a pilot can look for air moving in a different direction, and that is what operators mean when they say they "seek currents" toward the archaeological zone. We Fly says this on its own website, and adds that reaching the zone depends on the day's wind and weather.
 
 The rest of the small print agrees. Volare's listing says the direction and speed of the flight depend on the wind, "so sometimes there is the possibility of not flying over the archaeological site." The Vuelo en globo Teotihuacán listings on GetYourGuide say the views of the pyramids depend on the weather and the direction of the wind. Globos Aerostáticos Teotihuacán goes furthest: its terms say it does not guarantee that the aircraft follows a direction or overflies a specific route. The reseller Civitatis puts it in five words: flying over the ruins isn't guaranteed.
 
@@ -84,7 +84,6 @@ We found no published rule either way. No INAH regulation, AFAC exclusion zone o
 | {{< tour-link tour="247495P2" >}}We Fly, flight + La Gruta breakfast{{< /tour-link >}} | Description talks of hovering over the Sun, Moon and Avenue of the Dead; the operator's own FAQ adds "when conditions allow" |
 | {{< tour-link tour="171986P1" >}}Volare{{< /tour-link >}} | Sometimes the flight does not pass over the archaeological site |
 | {{< tour-link tour="1522004" >}}Vuelo en globo Teotihuacán{{< /tour-link >}} | Views of the pyramids depend on weather and wind direction |
-| {{< tour-link tour="394927P1" >}}Explora México{{< /tour-link >}} | The pilot only controls the ascent and descent |
 | {{< tour-link tour="333644P5" >}}Excellentravel{{< /tour-link >}} | Views of the Sun and Moon pyramids; sunrise visibility subject to weather |
 
 Read marketing lines like "fly over the imposing pyramids" as the best-case morning. The caveat, where it exists, sits further down under good-to-know notes. We Fly's listing is one of the clearer ones once you read both halves, and [our We Fly review](/tours/we-fly-teotihuacan-balloon-breakfast-la-gruta/) covers its options. On dates we checked in late October 2026 it cost about $143 for the flight alone and $203 with breakfast at La Gruta; the [prices page](/teotihuacan-balloon-ride-prices/) compares every operator.
@@ -230,7 +229,7 @@ Not at the site. INAH bans drones inside the archaeological zone, and a licensed
 No. Tours are sold to visitors staying in Mexico City, but the balloons leave from fields in the Teotihuacán valley, about an hour away by road. Book transport or follow the operator's instructions for arriving on your own.
 
 <!-- GK-AUDIT: do-balloons-fly-over-teotihuacan-pyramids
-Pilot only controls ascent and descent: digest 394927P1 description. Seek currents, depends on wind: ledger s3 (WeFly home, Civitatis "flying over the ruins isn't guaranteed"). GA-MX no route guarantee: ledger s3. Volare wording: digest 171986P1 goodToKnow. Vuelo en globo views depend on wind; pyramids "in the distance": digest 1520860/1522004 goodToKnow + 1522004 description. Excellentravel views + sunrise subject to weather: digest 333644P5 description.
+Pilot only controls ascent and descent: digest Explora-digest description. Seek currents, depends on wind: ledger s3 (WeFly home, Civitatis "flying over the ruins isn't guaranteed"). GA-MX no route guarantee: ledger s3. Volare wording: digest 171986P1 goodToKnow. Vuelo en globo views depend on wind; pyramids "in the distance": digest 1520860/1522004 goodToKnow + 1522004 description. Excellentravel views + sunrise subject to weather: digest 333644P5 description.
 Wind 10-15 vs 20 km/h: ledger s3 (CONFLICTING, both attributed). Refund for missed route: no source offers it; GA-MX early landing not grounds for refund (ledger s2) - stated as "any policy we have seen".
 Launch fields SMP / valley around zone: ledger s1. Monuments Sun, Moon, Avenue of the Dead, Quetzalcoatl Temple: ledger s3 (Civitatis). WeFly drift over Sun/Moon/Avenue when conditions allow: ledger s3.
 April 2026 emergency landing next to Pyramid of the Sun on Avenue of the Dead, AFAC reported: ledger s3/s4c (operator not named).

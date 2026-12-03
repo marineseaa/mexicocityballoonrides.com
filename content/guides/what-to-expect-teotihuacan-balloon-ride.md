@@ -29,7 +29,7 @@ Expect a hotel pickup between about 4:00 and 5:30 a.m., check-in and coffee at t
 
 The morning starts the afternoon before. Most operators send the exact pickup time, or the balloon-port location if you are driving, in a message the day before. {{< tour-link tour="456146P3" >}}Visita Teotihuacan{{< /tour-link >}}, for example, sends its location and details one day prior, and Globos Aerostáticos Teotihuacán has a sales adviser confirm the time. Check that message, set two alarms and lay out warm layers and closed shoes; see our guide on [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/).
 
-Pickup times vary by operator and pickup point, but they cluster early. The reseller Civitatis lists pickups from 4:30 a.m. at Bellas Artes to 5:00 a.m. at the Ángel de la Independencia. Explora México collects between 4:30 and 4:50 a.m. to reach Teotihuacán around 5:30. Globos Aerostáticos Teotihuacán's shared transport leaves the Ángel at about 5:15 to 5:40. Arc Tours meets at the base of the Ángel and asks you to be there ten minutes early. Punctuality is not optional: Globos Aerostáticos Teotihuacán allows ten minutes' tolerance, after which the transport leaves without you and without a refund.
+Pickup times vary by operator and pickup point, but they cluster early. The reseller Civitatis lists pickups from 4:30 a.m. at Bellas Artes to 5:00 a.m. at the Ángel de la Independencia. Globos Aerostáticos Teotihuacán's shared transport leaves the Ángel at about 5:15 to 5:40. Arc Tours meets at the base of the Ángel and asks you to be there ten minutes early. Punctuality is not optional: Globos Aerostáticos Teotihuacán allows ten minutes' tolerance, after which the transport leaves without you and without a refund.
 
 The drive to the valley, about 45 to 50 km northeast by road on the Mexico-Pachuca motorway and the Ecatepec-Pirámides toll road, takes roughly 45 to 60 minutes in the empty pre-dawn streets. Pickup loops around several hotels add time; We Fly's guide tells drivers coming from Mexico City to leave by 4:30 a.m. to be at its field for 5:30. If you are staying in Teotihuacán itself, the trip to the field is about 15 minutes. Our guide on [getting to the balloon port](/guides/how-to-get-to-teotihuacan-balloon-port/) covers driving yourself.
 
@@ -55,7 +55,7 @@ Where you go is up to the wind. The pilot controls the ascent and descent, not t
 
 The balloon comes down in whatever field the wind allows, and the ground crew meets it there. Follow the pilot's instructions for the landing. Then a vehicle takes you back toward the base or on to breakfast.
 
-Every operator we cover marks the landing the same way: a sparkling-wine toast and a personalized flight certificate. Some show you footage too. Explora México shows drone and professional camera footage after landing, and Globos Aerostáticos Teotihuacán shows photographs, which you can buy. Photo and video packages are extra on most listings.
+Every operator we cover marks the landing the same way: a sparkling-wine toast and a personalized flight certificate. Some show you footage too. Globos Aerostáticos Teotihuacán shows photographs, which you can buy. Photo and video packages are extra on most listings.
 
 If you booked flight only, this is where your package ends, about two to three hours after check-in. Visita Teotihuacan's flight-only option lasts about 2 hours; Volare's runs about 3.
 
@@ -67,9 +67,9 @@ Many full packages then stop at a cooperative or workshop for a short talk on ob
 
 ## The ruins, and the ride back
 
-The archaeological zone opens at 8:00, so the ruins fit after breakfast. Full packages give you free time on foot, usually about 1 to 1.5 hours (Visita Teotihuacan allows 1.5 hours, Explora México 1 hour), and the entry ticket is extra on most of them: MX$210 for foreign visitors in 2026, paid at the entrance. Climbing the Pyramid of the Sun is prohibited, and access to the Pyramid of the Moon was closed after the April 2026 shooting with no reopening announced as of late April, so do not plan on climbing either, whatever an older listing says. Bring a hat, sunscreen and water, as INAH recommends.
+The archaeological zone opens at 8:00, so the ruins fit after breakfast. Full packages give you free time on foot, usually about 1 to 1.5 hours (Visita Teotihuacan allows 1.5 hours), and the entry ticket is extra on most of them: MX$210 for foreign visitors in 2026, paid at the entrance. Climbing the Pyramid of the Sun is prohibited, and access to the Pyramid of the Moon was closed after the April 2026 shooting with no reopening announced as of late April, so do not plan on climbing either, whatever an older listing says. Bring a hat, sunscreen and water, as INAH recommends.
 
-Then the ride back. Globos Aerostáticos Teotihuacán's immediate-return transport reaches Mexico City around 10:00 a.m.; with a Teotihuacán tour it leaves at 13:30 and arrives about 14:30. Explora México estimates arrival between 1:00 and 2:00 p.m., and Excellentravel returns you at about 1:00 p.m. Our guide on [what to do after the flight](/guides/what-to-do-after-teotihuacan-balloon-flight/) has ideas for the afternoon.
+Then the ride back. Globos Aerostáticos Teotihuacán's immediate-return transport reaches Mexico City around 10:00 a.m.; with a Teotihuacán tour it leaves at 13:30 and arrives about 14:30. Excellentravel returns you at about 1:00 p.m. Our guide on [what to do after the flight](/guides/what-to-do-after-teotihuacan-balloon-flight/) has ideas for the afternoon.
 
 ## A sample timeline
 
@@ -112,11 +112,11 @@ Around 10:00 a.m. on a flight-only transfer, and between about 1:00 and 2:30 p.m
 
 <!-- GK-AUDIT: what-to-expect-teotihuacan-balloon-ride
 Day-before message: digest 456146P3 ("sent one day prior"), 357659P1, 482323P1; GA-MX adviser confirms: ledger s2.
-Pickups: Civitatis 4:30 Bellas Artes to 5:00 Angel; GA-MX 5:15-5:40 Angel; GA-MX 10-min tolerance, no refund: ledger s2. Explora 4:30-4:50, arrive ~5:30, drone footage, 1 h ruins, return 1-2 pm, pilot controls ascent/descent: digest 394927P1. Arc Tours Angel base, 10 min early: digest 484176P1.
+Pickups: Civitatis 4:30 Bellas Artes to 5:00 Angel; GA-MX 5:15-5:40 Angel; GA-MX 10-min tolerance, no refund: ledger s2. Explora 4:30-4:50, arrive ~5:30, drone footage, 1 h ruins, return 1-2 pm, pilot controls ascent/descent: digest Explora-digest. Arc Tours Angel base, 10 min early: digest 484176P1.
 Road 45-50 km, route Mex-Pachuca + Ecatepec-Pirámides, 45-60 min: ledger s1. WeFly leave by 4:30 for 5:30 field arrival (wefly.com.mx guide, checked 2026-11-19), Teotihuacán hotel 15-minute transfer: ledger s2.
 WeFly reception 5:30, photo ID for insurance: ledger s2. Fly Teotihuacan 5:40, music on board: digest 1432828. Civitatis flight-only by 6:00: ledger s2.
 Government order name/weight/health: digest 5885P459. Weight threshold 95-100 kg: ledger s8. Lockers, bags not in basket, selfie sticks banned, objects inside basket: ledger s8, s11. Amigo notAllowed: digest 696822.
-Coffee and cookies: digest 394927P1, 456146P3. Welcome bonfire, toast during or at end, La Higuera: digest 377048P1. Inflation viewing: digest 482323P1, 333644P5, ledger s2 (WeFly). Briefing: digest 1520860, 1522004.
+Coffee and cookies: digest Explora-digest, 456146P3. Welcome bonfire, toast during or at end, La Higuera: digest 377048P1. Inflation viewing: digest 482323P1, 333644P5, ledger s2 (WeFly). Briefing: digest 1520860, 1522004.
 Inflation described only as watchable process (no method detail; not in ledger).
 Dawn lows: ledger s6/s10. Sunrise: ledger s2.
 Flight 30-60 / 45-60: ledger s2. Visita 30-50 min, flight-only 2 h, all-inclusive menu, 1.5 h ruins: digest 456146P3. Volare 3 h flight-only, breakfast at balloon port: digest 171986P1. Weight-balancing: digest 366381P1.

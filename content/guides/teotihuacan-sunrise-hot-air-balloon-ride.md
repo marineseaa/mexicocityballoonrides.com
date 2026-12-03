@@ -99,7 +99,7 @@ Compare the cost of transport in both directions. Our guide to [cheap Teotihuac√
 
 ### Is a private sunrise flight better for photos?
 
-It gives you more room and fewer people in the frame, but it does not change the wind or promise an angle. A shared basket is fine for most phone and camera photography. If you are filming a proposal or carrying larger equipment, check the operator's equipment rules first. Our [photo guide](/guides/teotihuacan-balloon-ride-photos/) covers settings, lenses and where to stand during the inflation.
+It gives you more room and fewer people in the frame, but it does not change the wind or promise an angle. A shared basket is fine for most phone and camera photography. If you are filming a proposal or carrying larger equipment, check the operator's equipment rules first. Our [photo guide](/guides/teotihuacan-balloon-ride-photos/) covers the light and where to stand during the inflation, and our guide on [how to photograph the flight](/guides/teotihuacan-balloon-ride-photography-guide/) covers settings and lenses.
 
 ## Adding the archaeological zone after the flight
 
@@ -161,7 +161,7 @@ The tourist flights are early-morning flights around first light. Some operators
 
 ### What time should I leave Mexico City for a sunrise balloon ride?
 
-Most pickups run between about 4:00 and 5:30 a.m.. Some use central meeting points instead of collecting from every hotel. Follow the time on your written confirmation.
+Most pickups run between about 4:00 and 5:30 a.m. Some use central meeting points instead of collecting from every hotel. Follow the time on your written confirmation.
 
 ### How long is the balloon flight itself?
 

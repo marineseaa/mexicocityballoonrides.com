@@ -127,7 +127,7 @@ La Gruta's website gives its hours as 8:00 a.m. to 6:00 p.m. every day and advis
 Most listings just say "breakfast". The ones that publish a menu:
 
 - {{< tour-link tour="456146P3" >}}Visita Teotihuacan's all-inclusive package{{< /tour-link >}}, about $231 with transport: seasonal water, fruit, coffee, artisan bread, and chilaquiles with chicken, steak or egg, or an omelet, with vegan options. [Our review →](/tours/visita-teotihuacan-balloon-ride-all-inclusive/)
-- {{< tour-link tour="394927P1" >}}Explora México's cave option{{< /tour-link >}}, about $219 with transport: chilaquiles, enchiladas or quesadillas, with orange juice, coffee, sweet bread and fruit. Its $203 option swaps the cave for a Mexican brunch at Huehueteotl restaurant.
+- {{< tour-link tour="487546P4" >}}Vive Vuela's all-in-one package{{< /tour-link >}} serves breakfast in a natural underground cave and includes round-trip transport from central Mexico City, with free time afterward to explore the archaeological zone.
 - {{< tour-link tour="377048P1" >}}Globo Tetris's all-inclusive option{{< /tour-link >}}, about $208, serves a buffet at La Higuera, which the listing places right in front of the pyramids, and includes the zone entry.
 - {{< tour-link tour="171986P1" >}}Volare{{< /tour-link >}} serves a Mexican breakfast at its own balloon port after landing, listed as included even with its $159 drive-yourself option. [Our review →](/tours/volare-teotihuacan-balloon-flight-from-mexico-city/)
 
@@ -143,15 +143,15 @@ With round-trip transport from Mexico City, the cave packages cluster between ab
 
 ## Which breakfast suits you
 
-Book We Fly if La Gruta itself is the draw and you can live with a possible wait. Book Skyteam or Tlatoani for a cave breakfast at a lower price, with or without transfer. Pick Visita Teotihuacan or Explora México if you want to know the menu in advance, and Volare if you would rather eat at the balloon port and keep the morning short. Whatever you book, dawn in the valley is cold, with average lows of about 2 to 4 °C from December to March, so read [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/). Our [best Teotihuacán balloon rides](/best-teotihuacan-balloon-rides/) page compares every flight.
+Book We Fly if La Gruta itself is the draw and you can live with a possible wait. Book Skyteam or Tlatoani for a cave breakfast at a lower price, with or without transfer. Pick Visita Teotihuacan if you want to know the menu in advance, and Volare if you would rather eat at the balloon port and keep the morning short. Whatever you book, dawn in the valley is cold, with average lows of about 2 to 4 °C from December to March, so read [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/). Our [best Teotihuacán balloon rides](/best-teotihuacan-balloon-rides/) page compares every flight.
 
 <!-- GK-AUDIT: teotihuacan-balloon-rides-with-breakfast
-Prices (TOURS-DIGEST / mcbr_offers priceOptions, 25 Oct 2026): 247495P2 TG7 $203, TG5 $274, TG1 $231, TG6 $143; 482323P1 TG3 $181, TG2 $137, TG1 $211; 366381P1 TG2 $201, TG3 $157, TG1 $240; 456146P3 TG3 $231; 394927P1 TG1 $219, TG4 $203; 377048P1 TG3 $208; 171986P1 TG3 $159; 484134P1 TG1 $217; 5491014P1 TG1 $228; 5553640P1 $231; 357659P1 TG1 $236; 193670P3 $350 (offers JSON USD).
+Prices (TOURS-DIGEST / mcbr_offers priceOptions, 25 Oct 2026): 247495P2 TG7 $203, TG5 $274, TG1 $231, TG6 $143; 482323P1 TG3 $181, TG2 $137, TG1 $211; 366381P1 TG2 $201, TG3 $157, TG1 $240; 456146P3 TG3 $231; Explora-digest TG1 $219, TG4 $203; 377048P1 TG3 $208; 171986P1 TG3 $159; 484134P1 TG1 $217; 5491014P1 TG1 $228; 5553640P1 $231; 357659P1 TG1 $236; 193670P3 $350 (offers JSON USD).
 Range $181-$274 and +$44 to +$60: arithmetic on the above. Rating 247495P2 4.9/4,824 (digest).
 We Fly waiting-time warnings, "subject to availability", "may be a timeout", "La Cueva" in TG1: digest 247495P2 option texts; We Fly moved package breakfasts to La Gruta as of 22 Aug 2026: https://wefly.com.mx/en/guia/la-cueva-restaurante/ (checked 2026-11-09). Review "breakfast at the cave wasn't provided" (Mar 2026): mcbr_offers sampleReviews 247495P2.
 La Gruta: natural volcanic cave, ~200 m from Puerta 5 behind Pyramid of the Sun, early 20th century, open 08:00-18:00 daily (https://www.lagruta.mx/index_en.php, checked 2026-11-09; replaces Chilango 2021 8:00-11:00), cool ~6 °C (Chilango, single-source, attributed): ledger s9. Not claimed buffet; not claimed all operators use it.
 WeFly sells La Gruta package: ledger s9. Paseos Olmedo La Gruta stop optional, food not included: digest 193670P3. Arc Tours buffet optional in Restaurant La Cueva: digest 484176P1.
 Operators' caves "decorated with pre-Hispanic art" (357659P1, 247495P2 descriptions), "Ancestral Cave" (366381P1): digest.
-Menus: digest 456146P3 TG3, 394927P1 TG1/TG4 (Huehueteotl), 377048P1 TG3 (La Higuera, entry incl.), 171986P1 (Mexican breakfast at balloon port; Breakfast in includes for all options).
+Menus: digest 456146P3 TG3, Explora-digest TG1/TG4 (Huehueteotl), 377048P1 TG3 (La Higuera, entry incl.), 171986P1 (Mexican breakfast at balloon port; Breakfast in includes for all options).
 Dawn mean minimum 2-4 °C Dec-Mar: ledger s10. Zone entry MX$210: ledger s5.
 -->

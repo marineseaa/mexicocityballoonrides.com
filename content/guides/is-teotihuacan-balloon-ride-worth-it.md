@@ -71,7 +71,7 @@ Add MX$210 per person (about $11) to the balloon packages if you plan to enter t
 
 On a flight that drifts toward the zone, operators and resellers describe the Pyramid of the Sun, the Pyramid of the Moon, the Avenue of the Dead and the Temple of Quetzalcóatl. You will also share the sky. AFAC's inspection on 29 March 2026 counted 46 balloons in operation in the valley, so the photographs of a sky full of balloons are an accurate picture of a busy morning.
 
-What you cannot count on is the route. Balloons go where the wind takes them; as Explora México's listing puts it, the pilot only controls the ascent and descent. Volare's listing says there is sometimes the possibility of not flying over the archaeological site, and the reseller Civitatis states plainly that flying over the ruins is not guaranteed. Some flights pass beside the pyramids, some well to one side. Our guide to [whether balloons fly over the pyramids](/guides/do-balloons-fly-over-teotihuacan-pyramids/) covers this in more detail.
+What you cannot count on is the route. Balloons go where the wind takes them; as operators put it on their listings, the pilot only controls the ascent and descent. Volare's listing says there is sometimes the possibility of not flying over the archaeological site, and the reseller Civitatis states plainly that flying over the ruins is not guaranteed. Some flights pass beside the pyramids, some well to one side. Our guide to [whether balloons fly over the pyramids](/guides/do-balloons-fly-over-teotihuacan-pyramids/) covers this in more detail.
 
 Remember too that the balloons fly over the Teotihuacán valley, about 45 to 50 km by road northeast of Mexico City. You will not see the city from the basket.
 
@@ -118,7 +118,7 @@ For most travelers, the 4:00 to 5:30 a.m. pickup and the chance that weather mov
 <!-- GK-AUDIT: is-teotihuacan-balloon-ride-worth-it
 Prices: TOURS-DIGEST 357659P1 TG2 $148, TG1 $236; 171986P1 TG1 $186; 366381P1 TG1 $240; flight-only range $136 (487546P4 TG1) to $159 (171986P1 TG3 / 484134P1 TG2). 34858 $68, includes transport, bilingual guide, entrance, tequila tasting; itinerary Teotihuacán 3 hours; 4.6/1,936: offers JSON/digest. 979732 $86, arrival around 8:00, back by midday, pyramid tickets: digest.
 Ratings: 357659P1 4.9/8,257; 366381P1 4.9/7,871: digest.
-Ruins time 1-1.5 h: digest 456146P3 / 401763P2 (1.5 h), 394927P1 (1 h), 366381P1 (up to 2 h / 1.5 h).
+Ruins time 1-1.5 h: digest 456146P3 / 401763P2 (1.5 h), Explora-digest (1 h), 366381P1 (up to 2 h / 1.5 h).
 MX$210 foreign admission (about $11 at FIX 18.667): ledger s5, s14. Entry excluded in most: digest excludes.
 Weight thresholds 95-100 kg: ledger s8 conflict wording.
 Restrictions pregnant/heart/spine/knee/recent surgery: digest 357659P1 goodToKnow; fear of heights: digest 1520860 notSuitableFor.
@@ -127,7 +127,7 @@ Views list (Sun, Moon, Avenue of the Dead, Quetzalcoatl Temple): ledger s3 (Civi
 No route guarantee; Volare "possibility of not flying over the archaeological site"; Civitatis not guaranteed: digest 171986P1, ledger s3.
 45-50 km road, northeast: ledger s1.
 Dawn lows 2-4 C Dec-Mar, frost possible: ledger s6/s10 (SMN).
-Tlatoani weight-distribution note: digest 366381P1 goodToKnow. Pilot controls only ascent/descent: digest 394927P1 description.
+Tlatoani weight-distribution note: digest 366381P1 goodToKnow. Pilot controls only ascent/descent: digest Explora-digest description.
 Weather triggers; 1 Feb 2026 cold front: ledger s3, s6.
 1 Apr 2023 fire; 2026 forced landings; AFAC inspections: ledger s4.
 Extras (photos, tips) excluded: digest excludes. -->

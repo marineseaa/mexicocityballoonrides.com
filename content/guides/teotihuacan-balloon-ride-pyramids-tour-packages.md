@@ -86,7 +86,7 @@ Check these details:
 - What happens if weather postpones the flight?
 - Does the vehicle stay with the group through the pyramids visit?
 
-WE FLY's All-Inclusive collects from hotels in areas such as Reforma, Polanco, the Historic Centre, Roma and Zona Rosa, and Gran Vuelo lists a shared transfer with pickup between 4:30 and 5:00 a.m. Most pickups fall between 4:00 and 5:30 a.m.. Your confirmation gives the real time.
+WE FLY's All-Inclusive collects from hotels in areas such as Reforma, Polanco, the Historic Centre, Roma and Zona Rosa, and Gran Vuelo lists a shared transfer with pickup between 4:30 and 5:00 a.m. Most pickups fall between 4:00 and 5:30 a.m. Your confirmation gives the real time.
 
 ### 3. Breakfast: buffet, cave restaurant or nothing
 
@@ -266,7 +266,7 @@ The zone has its own ticket. If your combo lists archaeological-zone admission, 
 
 ### How early do balloon and pyramids combos leave Mexico City?
 
-Most pickups fall between 4:00 and 5:30 a.m.. Your confirmed time depends on the operator, the pickup point and the season.
+Most pickups fall between 4:00 and 5:30 a.m. Your confirmed time depends on the operator, the pickup point and the season.
 
 ### How long is the whole tour?
 

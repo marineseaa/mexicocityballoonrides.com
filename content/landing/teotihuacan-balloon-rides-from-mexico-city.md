@@ -122,7 +122,7 @@ Transfers come in three shapes: a pickup at your hotel, a shuttle from a central
 
 ## How early you will leave
 
-Pickups typically run between about 4:00 and 5:30 a.m., and the exact time arrives in a message the day before; WE FLY's all-inclusive package collects earlier, at 4:00, and our [sample day-trip schedules](/guides/teotihuacan-balloon-ride-from-mexico-city-day-trip-itinerary/) compare operators. {{< tour-link tour="394927P1" >}}Explora México's listing{{< /tour-link >}}, for example, collects between 4:30 and 4:50 for a 5:30 arrival. With empty roads the drive is about 45 to 60 minutes, and Roma, Condesa and Polanco sit a little further from the northbound exit than Centro. One operator's terms allow only 10 minutes' grace before the van leaves, so be in the lobby early. One reviewer missed a pickup that had been moved to 3:45 a.m. by phone, which is why it pays to answer that day-before message and keep your phone on.
+Pickups typically run between about 4:00 and 5:30 a.m., and the exact time arrives in a message the day before; WE FLY's all-inclusive package collects earlier, at 4:00, and our [sample day-trip schedules](/guides/teotihuacan-balloon-ride-from-mexico-city-day-trip-itinerary/) compare operators. With empty roads the drive is about 45 to 60 minutes, and Roma, Condesa and Polanco sit a little further from the northbound exit than Centro. One operator's terms allow only 10 minutes' grace before the van leaves, so be in the lobby early. One reviewer missed a pickup that had been moved to 3:45 a.m. by phone, which is why it pays to answer that day-before message and keep your phone on.
 
 The public bus will not get you there in time. The ticket window at Terminal Norte opens at 6:00, and the buses stop at the archaeological zone's gates, not at the launch fields.
 
@@ -134,7 +134,7 @@ The simplest fix is a tour with a fixed meeting point. Amigo Tours and the other
 
 ## When you get back, with and without the ruins
 
-The return depends on the option. Volare puts its transport option at about six hours from hotel pickup to hotel drop-off, so a mid-morning return is realistic. One operator's own terms give 10:00 a.m. for an immediate return and about 2:30 p.m. if you add a ruins visit. With the pyramids added, Excellentravel returns you at about 1:00 p.m. and Explora México between 1:00 and 2:00. A Volare reviewer who chose the ruins option was given a 12:30 p.m. departure back to the city.
+The return depends on the option. Volare puts its transport option at about six hours from hotel pickup to hotel drop-off, so a mid-morning return is realistic. One operator's own terms give 10:00 a.m. for an immediate return and about 2:30 p.m. if you add a ruins visit. With the pyramids added, Excellentravel returns you at about 1:00 p.m.. A Volare reviewer who chose the ruins option was given a 12:30 p.m. departure back to the city.
 
 Ruins options do not usually cover the entry ticket. Volare's listing says the MX$210 fee is paid in cash at the gate, and the zone opens at 8:00. For packages with a guide, see the [balloon and pyramids tour](/teotihuacan-balloon-and-pyramids-tour/) page, and for a private car, [private balloon rides](/private-teotihuacan-balloon-rides/).
 
@@ -149,7 +149,7 @@ Volare: "Pickup from Mexico City in selected hotels", breakfast at balloon port,
 We Fly express: "exclusively Mexico City center area, Col Juarez, Condesa, Rome, Polanco", buffet breakfast, early return: digest 247495P3 TG3. We Fly pickup within 3 km of the Angel (Viator listing 247495P2, checked 2026-11-19: max 3 km of the Angel); Polanco not listed on its site: ledger s12. Sheraton María Isabel meeting point, branded vehicle: digest 247495P2 meeting/pickup. 3:45 a.m. pickup review: mcbr_offers sampleReviews 247495P2 (May 2026).
 Amigo Tours: Citibanamex at the Angel (5885P459 meeting point, twin of 696822); coach 57 min: 696822 itinerary.
 Excellentravel: lobby pickup, private vehicle, return ~1:00 pm: digest 333644P5. Viaja: round transport from hotel: digest 357659P1 TG1.
-Explora México 4:30-4:50 pickup, 5:30 arrival, return 1-2 pm: digest 394927P1 description.
+Explora México 4:30-4:50 pickup, 5:30 arrival, return 1-2 pm: digest Explora-digest description.
 Luxury Tours "hotel or house within Mexico City": digest 323089P1. "Pickup from your accommodation": digest 5553640P2.
 Geography (San Martín de las Pirámides, 45-50 km road, northeast): ledger s1. Drive 45-60 min, pre-dawn estimate, Roma/Condesa/Polanco further: ledger s1 (DERIVED, hedged). Pickup window 4:00-5:30 confirmed day before: ledger s2. GA-MX 10-minute tolerance, no Airbnb pickups, 10:00 / 14:30 returns: ledger s2, s12, s13 (operator named as Globos Aerostáticos Teotihuacán = GA-MX). Bus window 6:00, stops at gates: ledger s12. Zone opens 8:00: ledger s5. UTC-6: ledger s15.
 Viator 24 h free cancellation: ledger s7 (platform rule).

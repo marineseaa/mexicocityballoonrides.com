@@ -45,7 +45,7 @@ Most packages give you 1 to 1.5 hours of free time on site, which covers the Ave
 
 La Gruta is a restaurant inside a natural volcanic cave, about 200 m from Puerta 5, outside the pyramid core. It dates from the early 20th century (sources disagree on the year), seats around 700 according to Atlas Obscura, and its website lists it as open daily from 8:00 a.m. to 6:00 p.m. Reservations are advised at weekends, and the cave is cool inside, so keep a layer handy.
 
-Several balloon packages build the morning around it. We Fly sells a flight with breakfast at La Gruta, and warns on its listing that the wait outside the restaurant is beyond its control. Paseos Olmedo's {{< tour-link tour="193670P3" >}}balloon flight with a stop at La Gruta{{< /tour-link >}} includes the stop but not the food. Many other operators describe their breakfast as "in a natural cave" without naming the venue, and some use local restaurants instead: La Higuera, opposite the pyramids, on Globo Tetris's all-inclusive option, and Huehueteotl on one Explora México option.
+Several balloon packages build the morning around it. We Fly sells a flight with breakfast at La Gruta, and warns on its listing that the wait outside the restaurant is beyond its control. Paseos Olmedo's {{< tour-link tour="193670P3" >}}balloon flight with a stop at La Gruta{{< /tour-link >}} includes the stop but not the food. Many other operators describe their breakfast as "in a natural cave" without naming the venue, and some use local restaurants instead: La Higuera, opposite the pyramids, on Globo Tetris's all-inclusive option.
 
 If your package has no breakfast, the cave makes a good stop on foot between the landing and the gates. Our page on [balloon rides with cave breakfast](/teotihuacan-balloon-rides-with-breakfast/) lists which packages include it and what they cost, and our guide to [La Gruta vs La Cueva](/guides/teotihuacan-balloon-ride-cave-breakfast/) explains the two cave restaurants.
 
@@ -97,7 +97,6 @@ Your return time depends on what the package includes, not on how long the fligh
 | Flight with immediate return (GA-MX) | About 10:00 |
 | Flight, La Gruta stop and free time (Paseos Olmedo) | Tour ends about 12:00 |
 | Private transport and 2.5-hour guided site visit (Excellentravel) | About 1:00 p.m. |
-| Flight, cave breakfast, tasting and 1 hour at the ruins (Explora México) | About 1:00 to 2:00 p.m. |
 | Flight plus Teotihuacán tour (GA-MX) | About 2:30 p.m. |
 | Full day with the Basilica (Amigo Tours LATAM) | Afternoon; listed duration up to 12 hours |
 
@@ -130,10 +129,10 @@ Zone hours 8-17, last entry 16:30, museums 9-16:30: ledger s5. Fee MX$210 / MX$1
 Sun climbing prohibited since 2020, INAH March 2026 bulletin: ledger s5. Moon first tier reopened May 2025, closed after 20 Apr 2026 "until further notice", no reopening found: ledger s5, corrections 2. INAH digital guide 7 routes June 2026: ledger s5 (single source). Avenue of the Dead "couple of kilometres": ledger s5. Bag checks not repeated here.
 Lift-off at first light, 30-60 min flight: ledger s2.
 Volare cash at entrance: TOURS-DIGEST 171986P1. Free time 1-1.5 h: TOURS-DIGEST 247495P2 TG1 (1-1:30), 366381P1 (1.5 h), 401763P2 (1.5 h). Excellentravel 2.5 h guided, return ~1:00 pm: TOURS-DIGEST 333644P5. We Fly 247495P3 TG1 3 h: TOURS-DIGEST.
-La Gruta cave, ~200 m from Puerta 5, early 20th century (dates conflict), ~700 seats & reservations (Atlas Obscura), cool inside, breakfast 8-11 (2021): ledger s9. We Fly La Gruta + wait warning: TOURS-DIGEST 247495P2. Paseos Olmedo La Gruta stop, food not included, ends 12:00: TOURS-DIGEST 193670P3. La Higuera (Globo Tetris TG3), Huehueteotl (Explora TG4): TOURS-DIGEST 377048P1, 394927P1.
+La Gruta cave, ~200 m from Puerta 5, early 20th century (dates conflict), ~700 seats & reservations (Atlas Obscura), cool inside, breakfast 8-11 (2021): ledger s9. We Fly La Gruta + wait warning: TOURS-DIGEST 247495P2. Paseos Olmedo La Gruta stop, food not included, ends 12:00: TOURS-DIGEST 193670P3. La Higuera (Globo Tetris TG3), Huehueteotl (Explora TG4): TOURS-DIGEST 377048P1, Explora-digest.
 Workshops: TOURS-DIGEST 357659P1, 482323P1, 323089P1, 696822 itinerary (Artesanías El Quetzal 45 min); Civitatis list: ledger s13. Obsidian as volcanic glass worked at Teotihuacan: general knowledge.
 Acolman Museo Virreinal/ex-convent San Agustín, 9-17:30, MX$65 in 2022 (outdated), free Sundays for Mexicans etc., ~10 km SW straight line: ledger s13.
 Basilica ~37 km SW, near Insurgentes Norte, 6-20 (single outlet): ledger s13, s1.
 696822 Basilica option, drop-off/stay at Basilica, 4.6 from 1,326: TOURS-DIGEST, offers JSON. Same product 5885P459: TOURS-DIGEST. Duration 4.2-12 h: TOURS-DIGEST 5885P459.
 GYG no-balloon tours prices/ratings: TOURS-DIGEST/offers JSON (34858 $68 4.6/1,936, small group up to 15, starts Hostal Amigo; 979732 $86 5.0/57, pickup areas, ~8:00 arrival, back by midday; 429068 $29 4.0/102, listing mentions climbing the Sun; 1241575 $138 5.0/2, Tlatelolco).
-Return times: GA-MX 10:00 and 14:30 (ledger s2, s13); Explora 1-2 pm (TOURS-DIGEST 394927P1). Drive 45-60 min: ledger s1. Midday traffic remark: general, hedged. -->
+Return times: GA-MX 10:00 and 14:30 (ledger s2, s13); Explora 1-2 pm (TOURS-DIGEST Explora-digest). Drive 45-60 min: ledger s1. Midday traffic remark: general, hedged. -->

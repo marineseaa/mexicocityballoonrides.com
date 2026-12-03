@@ -70,7 +70,7 @@ Agree on a pickup point for after your visit as well. The zone has several gates
 
 ## How operators send you the location
 
-For flight-only bookings, most operators confirm the place and time the day before. Viaja Teotihuacan, on its {{< tour-link tour="357659P1" >}}balloon flight with cave breakfast{{< /tour-link >}}, says it sends a message one day ahead with the exact Google Maps location and your arrival time. Skyteam, Teotihuacan Adventures, Visita Teotihuacan, Explora México and Vive Vuela say the same on their listings. Globos Aerostáticos Teotihuacán has a sales adviser confirm the time the day before and allows only 10 minutes' tolerance: arrive later and you lose the transport without a refund.
+For flight-only bookings, most operators confirm the place and time the day before. Viaja Teotihuacan, on its {{< tour-link tour="357659P1" >}}balloon flight with cave breakfast{{< /tour-link >}}, says it sends a message one day ahead with the exact Google Maps location and your arrival time. Skyteam, Teotihuacan Adventures, Visita Teotihuacan and Vive Vuela say the same on their listings. Globos Aerostáticos Teotihuacán has a sales adviser confirm the time the day before and allows only 10 minutes' tolerance: arrive later and you lose the transport without a refund.
 
 That message comes from the operator, not from Viator or GetYourGuide, so check that the phone number on your booking works in Mexico and keep data roaming on. If nothing has arrived by the afternoon before your flight, message the operator through the booking platform straight away.
 
@@ -322,7 +322,7 @@ Whichever you choose, get the exact check-in location and time from your operato
 90% take off from SMP, land in Teotihuacan municipality: ledger s1 (Posta, Feb 2026, single-source, attributed to state official).
 GA-MX address Km 28.2 Ctra Mexico-Tulancingo SMP; 10-min tolerance, adviser confirms day before, late = transport lost no refund; no pickups from private homes/Airbnbs: ledger s1, s2, s12 (GA-MX T&C).
 Balloon's Paradise SMP 55850 for flight-only: digest 696822 goodToKnow / 5885P459 meeting. Av. de la Amistad s/n, San Francisco Mazapa: digest 1520860/1522004 meeting.
-Viaja 5 min from Pemex Piramides, Google Maps message day before: digest 357659P1. Visita Gran Vuelo Teotihuacan, day before: digest 456146P3. Skyteam/Teotihuacan Adventures/Explora/Vive Vuela day before: digest 482323P1, 5491014P1, 394927P1, 487546P4. We Fly reception 5 min from zone: digest 247495P2. Cielo Azteca secure parking: digest 484134P1. Volare 3 h from arrival: digest 171986P1 TG3.
+Viaja 5 min from Pemex Piramides, Google Maps message day before: digest 357659P1. Visita Gran Vuelo Teotihuacan, day before: digest 456146P3. Skyteam/Teotihuacan Adventures/Explora/Vive Vuela day before: digest 482323P1, 5491014P1, Explora-digest, 487546P4. We Fly reception 5 min from zone: digest 247495P2. Cielo Azteca secure parking: digest 484134P1. Volare 3 h from arrival: digest 171986P1 TG3.
 WeFly coordinates = Pyramid of the Sun: ledger s1 + CORRECTIONS 6.
 WeFly photo ID, insurance, reschedule; arrive 30 min before: ledger s2. WeFly free parking: ledger s12. WeFly hotel night + 15-min transfer: ledger s2.
 Merged 2026-11-19 from queue article 12 (launch sites from Mexico City). Checked live 2026-11-19:
