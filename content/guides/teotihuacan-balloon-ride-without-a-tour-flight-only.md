@@ -52,7 +52,7 @@ The examples below are each operator's own website price per person, checked in 
 |---|---:|---|---|---|
 | WE FLY, Monday–Friday shared flight | MXN 1,990 | Extra | Extra | Extra |
 | WE FLY, traditional shared flight (every day) | MXN 2,300 | Buffet, included | Extra (separate MXN 2,890 product) | Not included |
-| Volar en Globo, shared flight | From MXN 2,500 | Included, after the flight | Not mentioned on the listing | Not included |
+| Volar en Globo, shared flight | From MXN 2,500 | Included, after the flight | Extra (separate MXN 3,100 package) | Not included |
 | Volare, standard shared flight | MXN 2,900 | Mexican breakfast, included | Extra, MXN 500 per person round trip | Not included |
 | Sky Balloons, traditional shared flight | MXN 2,899 | Included, at Restaurante El Cielo | Not mentioned on the listing | Not included |
 

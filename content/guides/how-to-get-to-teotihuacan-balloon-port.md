@@ -208,7 +208,7 @@ Add it up the same way for your own booking: flight tickets, the ride there, the
 
 ## Pickup from Roma, Condesa, Reforma, Polanco or Centro Histórico
 
-These central neighborhoods appear on most pickup lists, but coverage depends on the operator and the package. A hotel on Reforma may get a door pickup while an apartment a few streets away has to meet the van at the Angel. "Mexico City hotel pickup" on a listing does not mean every address in the city.
+These central neighborhoods appear on most pickup lists, but coverage depends on the operator and the package. A hotel on Reforma may get a door pickup while an apartment a few streets away has to meet the van at the Angel. "Mexico City hotel pickup" on a listing does not mean every address in the city. Our [guide to hotel pickup from Roma, Condesa and Polanco](/guides/teotihuacan-balloon-ride-hotel-pickup-roma-condesa-polanco/) shows which rides name each area.
 
 - Roma or Condesa: compare a hotel pickup with a meeting point on Reforma, and count the separate ride you need to reach that point at 4 a.m.
 - Polanco: check that your package collects in Polanco; some all-inclusive flights do, while cheaper ones use a meeting point near Reforma.

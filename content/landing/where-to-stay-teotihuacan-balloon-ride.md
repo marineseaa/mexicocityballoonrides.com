@@ -83,7 +83,7 @@ keywords:
   - "teotihuacan balloon ride hotel pickup areas"
 ---
 
-Most people should sleep in Centro Histórico or Juárez, around the Angel of Independence. Those are the neighborhoods the shared hotel pickups collect from, and the van still needs about 45 to 60 minutes to reach the balloon ports, with pickups typically between 4:00 and 5:30 a.m. If you booked the flight only, with no transport, stay in San Juan Teotihuacán instead: the hotels there are minutes from the launch fields, and the ruins open at 8:00, right after you land. Roma and Condesa work as well as Juárez for the pickup and suit a longer city stay; Polanco is the splurge, but the free pickup radius of at least one operator stops short of it. The airport hotels are for a late arrival or an early flight out, not for the balloon morning.
+Most people should sleep in Centro Histórico or Juárez, around the Angel of Independence. Those are the neighborhoods the shared hotel pickups collect from, and the van still needs about 45 to 60 minutes to reach the balloon ports, with pickups typically between 4:00 and 5:30 a.m. If you booked the flight only, with no transport, stay in San Juan Teotihuacán instead: the hotels there are minutes from the launch fields, and the ruins open at 8:00, right after you land. Roma and Condesa work as well as Juárez for the pickup and suit a longer city stay; Polanco is the splurge, but at least one operator's pickup radius covers only part of it, so check [which balloon rides collect there](/guides/teotihuacan-balloon-ride-hotel-pickup-roma-condesa-polanco/). The airport hotels are for a late arrival or an early flight out, not for the balloon morning.
 
 Hotel facts, parking charges and prices were read on Booking.com on 25 October 2026; drive times are free-flow estimates and grow with traffic. We earn a commission if you book a hotel or a flight through our links, at no extra cost to you.
 
@@ -104,7 +104,7 @@ One hotel inside the city pickup zone, one beside the balloon ports, one splurge
 | [Polanco](#polanco) | 55–60 min (35 mi) | 7 min (2.5 mi) | 22 min (12 mi) | Some operators | upper to luxury | A luxury base |
 | [Airport (AICM)](#airport) | 45 min (30 mi) | 16 min (9.5 mi) | at the terminal | Not on the lists we read | mid-range | Arrival or departure night |
 
-Viaja Teotihuacan, Tlatoani tours, We Fly, Volare, Cielo Azteca and the other operators on this site all fly from the valley around San Martín de las Pirámides and San Juan Teotihuacán; balloons do not launch from Mexico City. In the city, We Fly offers free pickup within 3 km of the Angel (Reforma, Juárez, Zona Rosa, Centro Histórico, Roma, Condesa) and its express shuttle names Juárez, Condesa, Roma and Polanco; Volare collects from "selected hotels"; the private packages from Excellentravel and Teotihuacán Feliz say pickup from your accommodation.
+Viaja Teotihuacan, Tlatoani tours, We Fly, Volare, Cielo Azteca and the other operators on this site all fly from the valley around San Martín de las Pirámides and San Juan Teotihuacán; balloons do not launch from Mexico City. In the city, We Fly's La Gruta breakfast listing collects within 3 km of the Angel, and its express shuttle names Juárez, Condesa, Roma and Polanco; Volare collects from "selected hotels"; the private packages from Excellentravel and Teotihuacán Feliz say pickup from your accommodation.
 
 ## Centro Histórico: the value pick inside the pickup zone {#centro}
 
@@ -136,7 +136,7 @@ Roma and Condesa sit inside We Fly's free pickup radius and on its express shutt
 
 ## Polanco: the luxury base, with a pickup caveat {#polanco}
 
-Polanco has the city's big upscale hotels, and We Fly's express shuttle names it. Its free pickup radius around the Angel does not, so ask the operator before you book whether your hotel is covered and at what cost.
+Polanco has the city's big upscale hotels, and We Fly's express shuttle names it. Its La Gruta breakfast listing collects within 3 km of the Angel: the Hyatt Regency is in its pickup selector and Las Alcobas is not. Give the operator your hotel before you book.
 
 {{< hotel-link "hyatt_regency" >}}Hyatt Regency Mexico City{{< /hotel-link >}} (upper) scored 9.1 from 910+ reviews and has a heated indoor pool. {{< hotel-link "las_alcobas" >}}Las Alcobas{{< /hotel-link >}} (luxury) on Masaryk includes continental breakfast in the rate and lists free parking. {{< hotel-link "area_polanco" >}}See all stays in Polanco{{< /hotel-link >}}.
 
@@ -191,7 +191,7 @@ For the flights themselves, compare them on [the best Teotihuacán balloon rides
 Tour facts (SCRAPE/TOURS-DIGEST.md + data/mcbr_offers.json, read 25 Oct 2026):
 - 357659P1 Viaja Teotihuacan: rating 4.9412 -> 4.9, 8,257 reviews; TG2 flight only about $148 (MXN 2699); TG1 flight + cave breakfast + transport about $236 (MXN 4299); meeting point "5 minutes from the Pemex Pirámides gas station", location sent the day before; free cancellation True.
 - Arithmetic: (236-148) x 2 = $176 for two.
-- We Fly 247495P3 TG3 "SHUTTLE HOTELS IN DOWNTOWN ... COL JUAREZ, CONDESA, ROME, POLANCO ONLY". Ledger 12 + Viator 247495P2 (2026-11-19): We Fly free pickup within 3 km of the Angel (Reforma, Juarez, Zona Rosa, Centro Historico, Roma, Condesa); Polanco outside that list.
+- We Fly 247495P3 TG3 "SHUTTLE HOTELS IN DOWNTOWN ... COL JUAREZ, CONDESA, ROME, POLANCO ONLY". Ledger 12 + Viator 247495P2 (2026-11-19): We Fly free pickup within 3 km of the Angel (Reforma, Juarez, Zona Rosa, Centro Historico, Roma, Condesa); Polanco partly inside: 247495P2 selector has Hyatt Regency, not Las Alcobas; wefly.com.mx/faq names Polanco (2026-12-08).
 - Volare 171986P1 includes "Pickup from Mexico City in selected hotels". Excellentravel 333644P5, Teotihuacan Feliz 5553640P1/P2: "Pickup from your accommodation included".
 - GA-MX shared transport departs the Angel 5:15-5:40 (ledger 2); GA-MX does not collect from private homes or Airbnbs (ledger 12).
 - Pickups typically 4:00-5:30 am (ledger 2); pre-dawn drive 45-60 min Centro/Roma/Condesa/Polanco (ledger 1, DERIVED).

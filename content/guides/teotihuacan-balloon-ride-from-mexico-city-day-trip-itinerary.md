@@ -227,7 +227,7 @@ There is no single pickup time. One operator's hotel pickup can be earlier than 
 
 WE FLY's all-inclusive package picks up at about 4:00 a.m. in set central areas, while its general schedule gives about 5:00 a.m. for passengers with transport. Volare's balloon-port arrival is 5:45 a.m., with transport booked separately.
 
-The only time that counts is the one on your confirmation. If your hotel is outside the operator's area, ask about a nearby pickup point, a surcharge or a private vehicle. Volare's reservation instructions ask guests to confirm transport details and be punctual, and warn that a shared vehicle may not wait for latecomers.
+The only time that counts is the one on your confirmation. If your hotel is outside the operator's area, ask about a nearby pickup point, a surcharge or a private vehicle. Our [hotel pickup guide](/guides/teotihuacan-balloon-ride-hotel-pickup-roma-condesa-polanco/) lists the areas each operator covers. Volare's reservation instructions ask guests to confirm transport details and be punctual, and warn that a shared vehicle may not wait for latecomers.
 
 ## Visiting the pyramids after the balloon flight
 
