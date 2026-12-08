@@ -42,3 +42,13 @@ User-agent: Applebot-Extended
 Allow: /
 
 Sitemap: {{ "sitemap.xml" | absURL }}
+
+# SEO tool crawlers: blocked
+User-agent: AhrefsBot
+User-agent: SemrushBot
+User-agent: MJ12bot
+User-agent: DotBot
+User-agent: BLEXBot
+User-agent: DataForSeoBot
+User-agent: serpstatbot
+Disallow: /
