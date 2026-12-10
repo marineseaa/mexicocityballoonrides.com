@@ -63,38 +63,7 @@
         "validFrom": "{{ now.Format "2006-01-02" }}",
         "priceValidUntil": "{{ now.AddDate 1 0 0 | dateFormat "2006-01-02" }}",
         "availability": "https://schema.org/InStock",
-        "url": "{{ $tourURL }}",
-        "hasMerchantReturnPolicy": {
-          "@type": "MerchantReturnPolicy",
-          "applicableCountry": "{{ $site.Params.schemaCountry | default "NO" }}",
-          "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-          "merchantReturnDays": 1,
-          "returnMethod": "https://schema.org/ReturnByMail",
-          "returnFees": "https://schema.org/FreeReturn"
-        },
-        "shippingDetails": {
-          "@type": "OfferShippingDetails",
-          "shippingRate": {
-            "@type": "MonetaryAmount",
-            "value": "0",
-            "currency": "{{ $currency }}"
-          },
-          "shippingDestination": {
-            "@type": "DefinedRegion",
-            "addressCountry": "{{ $site.Params.schemaCountry | default "NO" }}"
-          },
-          "deliveryTime": {
-            "@type": "ShippingDeliveryTime",
-            "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
-            "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
-          }
-        }
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "{{ printf "%.2f" $rating }}",
-        "reviewCount": "{{ $reviewCount }}",
-        "bestRating": "5"
+        "url": "{{ $tourURL }}"
       }
     },
     {
@@ -146,12 +115,6 @@
   {{/* Merchant listings require "image": tours without photos fall back to the page's og:image (GSC 2026-12-10). */}}
   {{ with $imgResolved.src }}"image": {{ (cond (hasPrefix . "http") . (printf "%s%s" ($site.BaseURL | strings.TrimSuffix "/") .)) | jsonify | safeJS }},{{ else }}{{ with ($page.Params.ogImage | default $site.Params.ogImage) }}"image": {{ absURL . | jsonify | safeJS }},{{ end }}{{ end }}
   "brand": { "@type": "Brand", "name": {{ ($tour.supplier | default (cond (eq $tour.provider "viator") "Viator" "GetYourGuide")) | jsonify | safeJS }} },
-  {{ with $tour.rating }}"aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "{{ printf "%.2f" . }}",
-    "reviewCount": "{{ $tour.reviewCount }}",
-    "bestRating": "5"
-  },{{ end }}
   "offers": {
     "@type": "Offer",
     "price": "{{ printf "%.2f" ($tour.startingPrice | default 0.0) }}",
@@ -159,25 +122,7 @@
     "validFrom": "{{ now.Format "2006-01-02" }}",
     "priceValidUntil": "{{ now.AddDate 1 0 0 | dateFormat "2006-01-02" }}",
     "availability": "https://schema.org/InStock",
-    "url": {{ $tour.url | jsonify | safeJS }},
-    "hasMerchantReturnPolicy": {
-      "@type": "MerchantReturnPolicy",
-      "applicableCountry": "{{ $site.Params.schemaCountry | default "NO" }}",
-      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
-      "merchantReturnDays": 1,
-      "returnMethod": "https://schema.org/ReturnByMail",
-      "returnFees": "https://schema.org/FreeReturn"
-    },
-    "shippingDetails": {
-      "@type": "OfferShippingDetails",
-      "shippingRate": { "@type": "MonetaryAmount", "value": "0", "currency": "{{ $tour.currency | default "USD" }}" },
-      "shippingDestination": { "@type": "DefinedRegion", "addressCountry": "{{ $site.Params.schemaCountry | default "NO" }}" },
-      "deliveryTime": {
-        "@type": "ShippingDeliveryTime",
-        "handlingTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" },
-        "transitTime": { "@type": "QuantitativeValue", "minValue": 0, "maxValue": 0, "unitCode": "DAY" }
-      }
-    }
+    "url": {{ $tour.url | jsonify | safeJS }}
   }
 }
 </script>
