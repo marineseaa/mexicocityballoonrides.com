@@ -142,8 +142,9 @@
   "@type": "Product",
   "@id": "{{ $page.Permalink }}#tour",
   "name": {{ $tour.title | jsonify | safeJS }},
-  "description": {{ (index ($tour.fullDescription | default (slice $tour.abstract)) 0) | jsonify | safeJS }},
-  {{ with $imgResolved.src }}"image": {{ (cond (hasPrefix . "http") . (printf "%s%s" ($site.BaseURL | strings.TrimSuffix "/") .)) | jsonify | safeJS }},{{ end }}
+  "description": {{ (index ($tour.fullDescription | default (slice ($tour.abstract | default $tour.description | default $tour.title))) 0) | jsonify | safeJS }},
+  {{/* Merchant listings require "image": tours without photos fall back to the page's og:image (GSC 2026-12-10). */}}
+  {{ with $imgResolved.src }}"image": {{ (cond (hasPrefix . "http") . (printf "%s%s" ($site.BaseURL | strings.TrimSuffix "/") .)) | jsonify | safeJS }},{{ else }}{{ with ($page.Params.ogImage | default $site.Params.ogImage) }}"image": {{ absURL . | jsonify | safeJS }},{{ end }}{{ end }}
   "brand": { "@type": "Brand", "name": {{ ($tour.supplier | default (cond (eq $tour.provider "viator") "Viator" "GetYourGuide")) | jsonify | safeJS }} },
   {{ with $tour.rating }}"aggregateRating": {
     "@type": "AggregateRating",
