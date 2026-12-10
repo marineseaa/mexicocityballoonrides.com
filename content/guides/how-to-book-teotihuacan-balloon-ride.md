@@ -120,7 +120,7 @@ Before paying, find out who is selling the ticket, who runs the flight and whom 
 
 Balloon flights depend on the morning weather and on operator capacity. If you have several days in Mexico City, fly early in your trip, so a postponed flight still leaves you another morning.
 
-[WE FLY's FAQ](https://wefly.com.mx/en/faq/) recommends booking at least one or two weeks ahead, especially for weekends and holidays, and at least a month ahead for long weekends and 14 February. That is one operator's advice, not a rule for the valley. Last-minute bookings can work, but they leave you less room, and some operators do not allow date changes on bookings made within 72 hours of the flight.
+[WE FLY's FAQ](https://wefly.com.mx/en/faq/) recommends booking at least one or two weeks ahead, especially for weekends and holidays, and at least a month ahead for long weekends and 14 February. That is one operator's advice, not a rule for the valley. [Last-minute bookings](/guides/teotihuacan-balloon-ride-last-minute-booking/) can work, but they leave you less room, and some operators do not allow date changes on bookings made within 72 hours of the flight.
 
 For a short visit, a practical sequence is:
 

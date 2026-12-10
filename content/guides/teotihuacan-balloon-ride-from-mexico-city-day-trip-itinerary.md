@@ -336,7 +336,7 @@ Packages with transport usually pick up between about 4:00 and 5:30 a.m., depend
 
 ### Can I go to Teotihuacán on my own and take a hot air balloon ride?
 
-Yes, as long as you book the flight and reach the operator's reception before check-in. Driving or a pre-booked driver works. If you turn up without a booking there may be no seat; Volare asks guests to book at least 24 hours ahead.
+Yes, as long as you book the flight and reach the operator's reception before check-in. Driving or a pre-booked driver works. If you turn up without a booking there may be [no seat](/guides/teotihuacan-balloon-ride-last-minute-booking/); Volare asks guests to book at least 24 hours ahead.
 
 ### Do you need to stay near Teotihuacán the night before?
 
