@@ -29,13 +29,6 @@
         "opens": "09:00",
         "closes": "21:00"
       },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "{{ .Site.Params.reviewsAggregate }}",
-        "reviewCount": "{{ .Site.Params.reviewsTotalCount | replaceRE "[^0-9]" "" }}",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
       "priceRange": "{{ .Site.Params.schemaPriceRange }}",
       "image": "{{ .Site.Params.heroImage | absURL }}"
     },
@@ -56,12 +49,6 @@
         "priceValidUntil": "{{ now.AddDate 1 0 0 | dateFormat "2006-01-02" }}",
         "availability": "https://schema.org/InStock",
         "url": "{{ .Site.Params.gygAffiliateURL }}"
-      },
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "{{ .Site.Params.reviewsAggregate }}",
-        "reviewCount": "{{ .Site.Params.reviewsTotalCount | replaceRE "[^0-9]" "" }}",
-        "bestRating": "5"
       }
     },
     {
