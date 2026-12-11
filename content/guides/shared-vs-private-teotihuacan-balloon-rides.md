@@ -83,7 +83,7 @@ Worth it:
 
 - Proposals, anniversaries and honeymoons. A private basket keeps the moment free of an audience.
 - Photographers. You get the whole rim and no strangers in the frame; our [balloon photo guide](/guides/teotihuacan-balloon-ride-photos/) covers the rest.
-- Nervous flyers who would find a full basket stressful, and groups who want to fly together without strangers, if the operator can take your number.
+- [Nervous flyers](/guides/teotihuacan-balloon-ride-fear-of-heights/) who would find a full basket stressful, and groups who want to fly together without strangers, if the operator can take your number.
 
 Not worth it:
 

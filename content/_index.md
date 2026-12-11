@@ -70,7 +70,7 @@ The pilot decides each morning whether to launch, and balloons fly only in light
 
 ## Safety checks
 
-Star ratings tell you how a morning went, not whether the paperwork is in order. The federal aviation agency, AFAC, requires an operating permit, licensed pilots and passenger insurance, and the authorities advise travelers to confirm the permit before boarding. On 29 March 2026, AFAC inspected 23 of the 46 balloons operating in the valley and suspended three establishments for irregularities it did not specify. The worst accident on record here was the fire on 1 April 2023 that killed two passengers. Our [Teotihuacán balloon ride safety](/guides/teotihuacan-balloon-ride-safety/) guide lists what to ask an operator before you pay.
+Star ratings tell you how a morning went, not whether the paperwork is in order. The federal aviation agency, AFAC, requires an operating permit, licensed pilots and passenger insurance, and the authorities advise travelers to confirm the permit before boarding. On 29 March 2026, AFAC inspected 23 of the 46 balloons operating in the valley and suspended three establishments for irregularities it did not specify. The worst accident on record here was the fire on 1 April 2023 that killed two passengers. Our [Teotihuacán balloon ride safety](/guides/teotihuacan-balloon-ride-safety/) guide lists what to ask an operator before you pay, and if heights make you nervous, read [what the flight feels like with a fear of heights](/guides/teotihuacan-balloon-ride-fear-of-heights/) before you book.
 
 <!-- GK-AUDIT: homepage
 Location, 45-50 km road distance, NE bearing, San Martin de las Piramides launch fields, ~90% of take-offs (state official, Posta 2026-02-04, single-source, attributed): ledger s1.

@@ -47,7 +47,7 @@ Other good reasons to pass:
 
 - You have only one or two mornings in Mexico City. Flights are grounded by strong wind, fog or rain, and the usual remedy is a new date. Refunds depend on the operator. With no spare morning, a rescheduled flight is worth nothing to you.
 - You are pregnant, or have heart, back, spine or knee problems. These are listed restrictions, not suggestions, on several of the listings we review.
-- You are afraid of heights. One GetYourGuide listing names fear of heights as a reason the flight is not suitable.
+- You are [afraid of heights](/guides/teotihuacan-balloon-ride-fear-of-heights/). One GetYourGuide listing names fear of heights as a reason the flight is not suitable.
 - Your budget is tight. The difference between a flight package and a guided tour is about $120 to $170 per person.
 - You expect a promise that you will fly over the Pyramid of the Sun. No operator gives one.
 

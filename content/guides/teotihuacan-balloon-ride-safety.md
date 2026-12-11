@@ -169,7 +169,7 @@ A well-run morning is reassuring, but it does not replace the paperwork. These s
 
 1. Check-in: the company confirms who is flying and any restrictions. Bring the ID your confirmation asks for.
 2. Crew preparation: the crew prepares the balloon while passengers stay where they are told, clear of burners, fuel, vehicles and ropes.
-3. Safety briefing: before take-off, listen for how to climb in and out, where to hold on, how to behave in flight and the landing position. A short briefing is listed by several operators, and several listings name a safety briefing or insurance among their inclusions. Ask if anything is unclear, or not in a language you understand.
+3. Safety briefing: before take-off, listen for how to climb in and out, where to hold on, how to behave in flight and the [landing position](/guides/teotihuacan-balloon-ride-fear-of-heights/#landing). A short briefing is listed by several operators, and several listings name a safety briefing or insurance among their inclusions. Ask if anything is unclear, or not in a language you understand.
 4. In flight: keep your body inside the basket and follow the pilot's directions about moving and taking photos. Do not touch the controls or equipment.
 5. Landing and recovery: be ready for a firm landing and stay in the basket until the pilot tells you to climb out. The balloon often lands away from the launch field, and the chase crew collects you.
 

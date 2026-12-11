@@ -201,7 +201,7 @@ Early mornings in the Teotihuacán valley are cold, especially from November to 
 
 Bring a charged phone or camera on a secure strap, your booking confirmation, photo ID and water for later. Leave bulky bags and loose accessories behind. If you are carrying flowers, gifts or luggage, ask the operator where you can store them. Our [what to wear guide](/guides/what-to-wear-teotihuacan-balloon-ride/) has the full list.
 
-If one of you is nervous about heights, say so in advance. The basket has high sides and feels different from an exposed viewing deck, but it is still an outdoor flight with a landing spot nobody can fix in advance. The pilot's instructions come before any general advice online.
+If one of you is [nervous about heights](/guides/teotihuacan-balloon-ride-fear-of-heights/), say so in advance. The basket has high sides and feels different from an exposed viewing deck, but it is still an outdoor flight with a landing spot nobody can fix in advance. The pilot's instructions come before any general advice online.
 
 ## When should you book a balloon ride for two?
 
