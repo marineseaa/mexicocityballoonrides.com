@@ -41,7 +41,7 @@ Wind is the other factor, and it is not confined to summer. Winter cold fronts b
 
 The flight happens at the coldest moment of the day, in open country at about 2,300 m. The SMN station's average minimum temperatures, which are night-to-dawn lows, run from 1.7 °C in January and 2.0 °C in February to 3.7 °C in March, 5.9 °C in April, and 8.5 to 9.0 °C from May to September. October averages 6.5 °C, November 3.9 °C and December 2.5 °C.
 
-Those are averages. In December, January and February the average of each year's lowest reading is below zero, about minus 2 to minus 3 °C at the two stations, and the record lows are minus 8 or minus 9 °C. Frost on the launch field is possible in midwinter.
+Those are averages. In December, January and February the average of each year's lowest reading is below zero, about minus 2 to minus 3 °C at the two stations, and the record lows are minus 8 or minus 9 °C. Frost on the launch field is possible in midwinter. Our [December and January planning guide](/guides/teotihuacan-balloon-ride-december-january/) covers the winter dawns, sunrise times and the Christmas and New Year dates.
 
 The afternoons are another climate. Average highs at San Martín de las Pirámides are 24 to 29 °C year round, warmest in April and May, although the Acolman station reads several degrees cooler, so take the figures as a range. A December morning can start near freezing in the basket and finish in strong sun at the ruins. Dress in layers you can carry, and see our guide on [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/). INAH, which runs the archaeological zone, recommends a hat, sunscreen and water for the site.
 

@@ -29,7 +29,7 @@ Dress in layers you can peel off: a warm jacket over a sweater or fleece, long t
 
 The numbers come from Mexico's national weather service (SMN), which kept a station at San Martín de las Pirámides, the municipality where most balloons take off, at 2,306 m. Its record is old, roughly 1969 to 1988, but it is the closest official source to the launch fields. The average minimum, the figure that matters at dawn, is 2.5 °C in December, 1.7 °C in January, 2.0 °C in February and 3.7 °C in March. April rises to about 6 °C, May to September sits at 8 to 9 °C, October is 6.5 °C and November 3.9 °C.
 
-Averages hide the cold snaps. The typical coldest night of each winter month at that station falls below freezing from December to February, so frost on the field is possible.
+Averages hide the cold snaps. The typical coldest night of each winter month at that station falls below freezing from December to February, so frost on the field is possible. Our guide to [winter balloon rides in December and January](/guides/teotihuacan-balloon-ride-december-january/) covers the season in more detail.
 
 You feel those temperatures for a long time. Hotel pickups usually run between about 4:00 and 5:30 a.m., check-in at the balloon port is around 5:30, and you stand in an open field while the envelopes inflate before lift-off at first light.
 

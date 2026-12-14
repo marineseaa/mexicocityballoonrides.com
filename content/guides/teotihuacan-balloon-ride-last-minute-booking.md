@@ -293,7 +293,7 @@ Don't book a balloon flight before a flight out of Mexico City unless you have p
 
 ## Are Weekends, Holidays and 14 February Harder to Book? {#busy-dates}
 
-They can be. WE FLY recommends booking earlier for weekends and holidays, and allowing more notice for busy dates such as 14 February.
+They can be. WE FLY recommends booking earlier for weekends and holidays, and allowing more notice for busy dates such as 14 February. For the holidays, see our [Christmas and New Year balloon planning](/guides/teotihuacan-balloon-ride-december-january/) guide.
 
 Busy dates also mean more demand for private baskets, which can't be put together from spare single seats on shared balloons. Celebrations may need extras such as a banner, flowers, a photographer or a proposal package.
 
