@@ -112,3 +112,4 @@ hotels:
   area_polanco: { name: "Polanco stays", address: "Polanco, Mexico City, Mexico" }
   area_teotihuacan: { name: "San Juan Teotihuacán stays", address: "San Juan Teotihuacan, Mexico" }
   area_airport: { name: "Airport stays", address: "Mexico City International Airport, Mexico" }
+  area_sanmartin: { name: "San Martín de las Pirámides stays", address: "San Martin de las Piramides, Mexico" }
