@@ -335,7 +335,7 @@ Not always. Some operators keep the cost of transport you have already used. Our
 
 From Roma Norte, Condesa or Polanco, start with the rides that will collect you at your address, then compare breakfast, pyramids time and price. If you don't mind a short taxi ride before dawn, a Reforma or Ángel departure can cost less. Choose self-arrival only if you have a car or a driver booked both ways.
 
-Before you pay, get the pickup address, the time, the drop-off point and the total price in writing. Our guide to [booking a Teotihuacán balloon ride](/guides/how-to-book-teotihuacan-balloon-ride/) covers the ticket rules, and [where to stay for the balloon ride](/where-to-stay-teotihuacan-balloon-ride/) compares hotels in each neighborhood.
+Before you pay, get the pickup address, the time, the drop-off point and the total price in writing. Our guide to [booking a Teotihuacán balloon ride](/guides/how-to-book-teotihuacan-balloon-ride/) covers the ticket rules, and [where to stay for the balloon ride](/where-to-stay-teotihuacan-balloon-ride/) compares hotels in each neighborhood. Still deciding whether to [stay in the city or near the pyramids](/guides/teotihuacan-balloon-ride-stay-mexico-city-or-near-pyramids/)? We compare the start times and totals.
 
 <!-- GK-AUDIT: teotihuacan-balloon-ride-hotel-pickup-roma-condesa-polanco
 All marketplace pickup areas, options and MXN prices: Viator API products + availability schedules, read 2026-12-08: 366381P1 (TG1 4,500 / TG2 3,650 / TG3 2,850), 5491014P1 TG1 4,300, 357659P1 TG1 4,299, 487546P4 TG3 4,050, 247495P3 TG3 3,690, 108297P5 TG10/TG11 4,500-4,800, 8136P6 TG2 5,342 pp for 2, 171986P1 TG1 3,400.

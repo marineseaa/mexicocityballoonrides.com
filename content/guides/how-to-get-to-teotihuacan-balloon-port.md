@@ -220,7 +220,7 @@ A good confirmation gives the pickup spot's name, the street address or pin, the
 
 ## Staying in San Juan Teotihuacán instead
 
-The other route is to sleep near the field. A night near San Martín de las Pirámides or San Juan Teotihuacán removes the 4 a.m. departure from Mexico City and makes a flight-only ticket easier to use, which suits photographers, families with young children and anyone spending the afternoon at the ruins. We Fly sells a Teotihuacán hotel night with a 15-minute transfer to the field. Our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) lists hotels near the launch area.
+The other route is to sleep near the field. A night near San Martín de las Pirámides or San Juan Teotihuacán removes the 4 a.m. departure from Mexico City and makes a flight-only ticket easier to use, which suits photographers, families with young children and anyone spending the afternoon at the ruins. We Fly sells a Teotihuacán hotel night with a 15-minute transfer to the field. Our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) lists hotels near the launch area, and our guide to [what a night near the pyramids really costs](/guides/teotihuacan-balloon-ride-stay-mexico-city-or-near-pyramids/) compares it with a city pickup.
 
 Staying close does not mean you can walk to the field. Check the road distance from your hotel to the operator's reception, and ask the hotel to book a taxi for the morning, because a 5:30 check-in leaves no room to find one on the spot. If you are visiting the zone afterwards, ask whether you can leave your bags or car at the hotel and how you will get to the gate.
 

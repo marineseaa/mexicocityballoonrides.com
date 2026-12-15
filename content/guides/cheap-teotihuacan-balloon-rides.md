@@ -156,7 +156,7 @@ Sometimes, and only if getting there is easy.
 
 If you are staying in San Martín de las Pirámides, San Juan Teotihuacán or nearby, a flight-only ticket is the plain budget choice. Ask the hotel or operator for the route to the operator's own launch field, not to the entrance of the ruins.
 
-If you are in Mexico City, count everything before moving out for a night: the hotel, the ride out, the local transfer and the trip back to the capital. Saving on a pre-dawn driver means little if it adds a hotel night you did not want. Our [where to stay guide](/where-to-stay-teotihuacan-balloon-ride/) compares the two bases.
+If you are in Mexico City, count everything before moving out for a night: the hotel, the ride out, the local transfer and the trip back to the capital. Saving on a pre-dawn driver means little if it adds a hotel night you did not want. Our [where to stay guide](/where-to-stay-teotihuacan-balloon-ride/) compares the two bases, and our [hotel night versus transfer, in total](/guides/teotihuacan-balloon-ride-stay-mexico-city-or-near-pyramids/) comparison prices both for two people.
 
 Daytime buses run to Teotihuacán, but do not count on one to reach a balloon check-in before dawn. Check any schedule and the distance from the stop to the operator's field before relying on it.
 

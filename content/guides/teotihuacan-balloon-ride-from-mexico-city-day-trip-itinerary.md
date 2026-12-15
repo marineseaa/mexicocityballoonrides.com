@@ -199,7 +199,7 @@ A cheap flight-only seat plus a separate round-trip car can end up costing more 
 
 With a car you have the most freedom for the longer itinerary. Navigate to the operator's exact map pin, because "Teotihuacán pyramids" will not get you to a launch field, and leave a buffer for finding the field and checking in. The [usual car routes](https://visitateotihuacan.inah.gob.mx/en/visit/) use the Mexico–Pachuca highway (85D) and the Ecatepec–Pirámides highway (132D).
 
-Be sure you are comfortable driving before dawn after a short night. If a 4 a.m. departure is not practical, a night near Teotihuacán can be easier; our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) compares the city and the valley.
+Be sure you are comfortable driving before dawn after a short night. If a 4 a.m. departure is not practical, a night near Teotihuacán can be easier; our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) compares the city and the valley, and our guide to choosing a [city hotel or a night near the pyramids](/guides/teotihuacan-balloon-ride-stay-mexico-city-or-near-pyramids/) adds the costs and sample plans.
 
 ### 4. Public transport after the balloon ride
 
