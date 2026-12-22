@@ -1,0 +1,31 @@
+{{/* (Sunrise, not sunset: balloons fly at dawn; mexicocityballoonrides.com 2026-12-22.) month-strip.html - month-by-month weather + crowds strip for best-time / what-to-expect pages
+     (Marina 2026-11-17, mitaivillage.com). Static; every figure sourced in data/months.yaml.
+     Data: {title,subtitle,legendBusy,unit (C|F, default C),months[{m,high,low,guests,sunrise,start,line}],sources (record only, not rendered)}.
+     Busy bar = guests / busiest month; drawn only when months carry `guests` (without them it divided by zero and failed the build: halongbay-overnight-cruise.com 2026-11-18, first fixed locally on atacamastargazingtour). Used via the shortcode {{< month-strip >}}. */}}
+{{ $notitle := eq (string .notitle) "true" }}{{ with hugo.Data.months }}
+{{/* unit: "F" for US sites (whole degrees, NOAA normals as published); default "C" (one decimal). The values in
+     months[].high/low must already be in that unit. (snoqualmiefallsfromseattle.com 2026-11-20: the strip printed °C
+     only, so a US site had to convert NOAA °F and lead its prose with a different unit from its cells.) */}}
+{{ $unit := upper (.unit | default "C") }}{{ $tfmt := cond (eq $unit "F") "%.0f" "%.1f" }}{{ if .whole }}{{ $tfmt = "%.0f" }}{{ end }}
+{{ $startLabel := .startLabel | default "Starts" }}{{ $startMissing := .startMissing | default "Start: check your booking" }}
+{{ $max := 0 }}{{ range .months }}{{ if gt (.guests | default 0) $max }}{{ $max = .guests }}{{ end }}{{ end }}
+<div class="month-strip"{{ if not $notitle }} id="month-by-month"{{ end }}>
+  {{ if not $notitle }}{{ with .title }}<h2 class="month-strip-title">{{ . }}</h2>{{ end }}{{ end }}
+  {{ with .subtitle }}<p class="month-strip-subtitle">{{ . }}</p>{{ end }}
+  <ol class="month-grid">
+    {{ range .months }}
+    <li class="month-cell">
+      <p class="month-name">{{ .m }}</p>
+      <p class="month-temp"><span class="month-high">{{ printf $tfmt (cond (eq $tfmt "%.0f") (math.Round .high) (float .high)) }}°</span> <span class="month-low">/ {{ printf $tfmt (cond (eq $tfmt "%.0f") (math.Round .low) (float .low)) }}°{{ $unit }}</span>{{ if eq $unit "C" }}<br><span class="month-low">{{ printf "%.0f" (add (mul (math.Round .high) 1.8) 32) }}° / {{ printf "%.0f" (add (mul (math.Round .low) 1.8) 32) }}°F</span>{{ end }}</p>
+      {{ if gt $max 0 }}{{ $pct := math.Round (mul (div (float (.guests | default 0)) $max) 100) }}<p class="month-busy-label">{{ $.busyLabel | default "Visitors at the ruins" }}</p>
+      <span class="month-busy" role="img" aria-label="{{ $pct }}% of the busiest month"><span style="width: {{ $pct }}%"></span></span>{{ end }}
+      <p class="month-meta">Sunrise {{ .sunrise }}<br>{{ with .sunset }}Sunset {{ . }}<br>{{ end }}{{ with .start }}{{ $startLabel }} {{ . }}{{ else }}{{ $startMissing }}{{ end }}</p>
+      <p class="month-line">{{ .line }}</p>
+    </li>
+    {{ end }}
+  </ol>
+  {{ with .legendBusy }}<p class="month-legend">{{ . }}</p>{{ end }}
+  {{/* No sources line (Marina 2026-11-30): `sources` in data/months.yaml is the research record and is
+       never rendered. Link the met service / statistics office in the prose sentence that uses the figures. */}}
+</div>
+{{ end }}

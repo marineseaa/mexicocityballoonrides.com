@@ -19,7 +19,7 @@
     <p class="side-card__title" role="heading" aria-level="2">{{ $page.Params.quickFactsTitle | default $site.Params.quickFactsTitle | default "Quick facts" }}</p>
     <dl>
       {{ range . }}
-      <div class="quick-facts__row"><dt>{{ .label }}</dt><dd>{{ .value }}</dd></div>
+      <div class="quick-facts__row"><dt>{{ .label }}<span class="sr-only">:&nbsp;</span></dt><dd>{{ .value }}</dd></div>
       {{ end }}
     </dl>
   </div>

@@ -1,0 +1,134 @@
+{{/* besttime-device: date checker for /guides/best-time-teotihuacan-balloon-ride/ (best-time-page kit, visual
+     result card; ported 2026-12-22). Usage: {{< besttime-device >}}
+     Reads data/mcbr_besttime.json (SMN 1991-2020 normals, holidays, CTA tour by offers id) and the BUILD-TIME
+     snapshot data/conditions_snapshot.json (MET Norway, 5 to 9 a.m. local at San Martín de las Pirámides, about nine
+     mornings; scripts/update_conditions.py). NO browser call to any forecast API. Beyond the snapshot the card says it
+     shows long-term averages. Sunrise is computed (NOAA algorithm, 19.6925 N 98.8438 W, UTC-6, no daylight saving).
+     Order follows what decides the flight: wind, fog, rain, then the cold, sunrise and holidays. The static markup
+     names NO date (DEV-NOSCRIPTDATE). US page: month-day dates, 12-hour clock, Celsius first with Fahrenheit. */}}
+{{- $site := .Site -}}
+{{- $d := index hugo.Data "mcbr_besttime" | default dict -}}
+{{- $fcd := dict -}}{{- $fcAt := "" -}}
+{{- with hugo.Data.conditions_snapshot -}}{{- with .forecast -}}{{- $fcd = .daily | default dict -}}{{- $fcAt = .takenAtLocal -}}{{- end -}}{{- end -}}
+{{- $url := "" -}}
+{{- range (index hugo.Data $site.Params.offersDataKey) -}}
+  {{- if eq (string .id) (string $d.cta.id) -}}{{- $url = index (split .url "?") 0 -}}{{- end -}}
+{{- end -}}
+<div class="cvd-card" id="check-dates">
+  <div class="cvd-pick">
+    <label for="cvd-date">Your flight date</label>
+    <input type="date" id="cvd-date" name="cvd-date">
+  </div>
+  <div class="cvd-verdict" id="cvd-out" aria-live="polite">
+    {{ range $d.static }}<p>{{ . }}</p>
+    {{ end }}
+  </div>
+  <p class="cvd-source" id="cvd-source">Averages are long-term figures from the hills just north of Teotihuacán. For the day itself, check the <a href="https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios" target="_blank" rel="noopener">national weather service forecast</a>.</p>
+  <p class="cvd-cta"><a class="btn-primary" id="cvd-cta-main" href="{{ $url }}" {{ partial "aff-attr.html" (dict "url" $url) }} target="_blank" rel="sponsored nofollow noopener noreferrer">{{ $d.cta.label }}</a></p>
+</div>
+<script>
+(function () {
+  var LAT = 19.6925, LON = -98.8438, R = Math.PI / 180;
+  var DATA = {{ $d | jsonify | safeJS }};
+  var FC = {{ $fcd | jsonify | safeJS }};
+  var FC_AT = {{ $fcAt | jsonify | safeJS }};
+  var SMN = "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios";
+  var MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  var DAYS = ["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"];
+  function svg(p) { return "<svg class=\"cvd-ico\" viewBox=\"0 0 24 24\" aria-hidden=\"true\" focusable=\"false\"><path d=\"" + p + "\"/></svg>"; }
+  var ICON = {
+    fly: svg("M12 3a7 7 0 0 1 7 7c0 4-4 6-5 8h-4c-1-2-5-4-5-8a7 7 0 0 1 7-7zM10 21h4"),
+    cal: svg("M4 6h16v14H4zM4 10h16M8 3v5M16 3v5"),
+    temp: svg("M10 4a2 2 0 0 1 4 0v10a4 4 0 1 1-4 0zM12 9v7"),
+    rain: svg("M12 3s6 7 6 11a6 6 0 0 1-12 0c0-4 6-11 6-11z"),
+    air: svg("M3 8h11a3 3 0 1 0-3-3M3 12h15a3 3 0 1 1-3 3M3 16h7"),
+    sun: svg("M4 18h16M7 14a5 5 0 0 1 10 0M12 4v3M5 8l2 2M19 8l-2 2"),
+    cloud: svg("M7 18h10a4 4 0 0 0 0-8a6 6 0 0 0-11.5 1.5A3.5 3.5 0 0 0 7 18z"),
+    check: svg("M5 12l4 4L19 6")
+  };
+  var el = document.getElementById("cvd-date");
+  var out = document.getElementById("cvd-out");
+  var src = document.getElementById("cvd-source");
+  var cta = document.getElementById("cvd-cta-main");
+  if (!el || !out || !DATA.months) { return; }
+  function pad(n) { return (n < 10 ? "0" : "") + n; }
+  function f(c) { return Math.round(Math.round(c) * 9 / 5 + 32); }
+  function dow(y, m, d) { return new Date(Date.UTC(y, m - 1, d)).getUTCDay(); }
+  function holiday(y, m, d) {
+    var md = pad(m) + "-" + pad(d), v = y + "-" + md, H = DATA.holidays || {};
+    if (H.dated && H.dated[v]) { return H.dated[v]; }
+    if (H.fixed && H.fixed[md]) { return H.fixed[md]; }
+    var rg = H.ranges || [];
+    for (var i = 0; i < rg.length; i++) {
+      var a = rg[i].from, b = rg[i].to;
+      if ((a <= b && md >= a && md <= b) || (a > b && (md >= a || md <= b))) { return rg[i].text; }
+    }
+    return "";
+  }
+  function sunrise(y, m, d) {
+    var n = Math.round((Date.UTC(y, m - 1, d) - Date.UTC(y, 0, 1)) / 86400000) + 1;
+    var days = (y % 4 === 0) ? 366 : 365, g = 2 * Math.PI / days * (n - 1 + 0.5);
+    var dec = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+    var eot = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+    var c = (Math.cos(90.833 * R) - Math.sin(LAT * R) * Math.sin(dec)) / (Math.cos(LAT * R) * Math.cos(dec));
+    var ha = Math.acos(Math.max(-1, Math.min(1, c))) / R;
+    var t = Math.round(720 - 4 * (LON + ha) - eot - 360);
+    return Math.floor(t / 60) + ":" + pad(t % 60) + " a.m.";
+  }
+  function setSource(text) {
+    if (!src) { return; }
+    src.textContent = text + " For the day itself, check the ";
+    var a = document.createElement("a");
+    a.setAttribute("href", SMN);
+    a.setAttribute("target", "_blank");
+    a.setAttribute("rel", "noopener");
+    a.textContent = "national weather service forecast";
+    src.appendChild(a);
+    src.appendChild(document.createTextNode("."));
+  }
+  function tile(cls, ico, lab, val, sub) {
+    return "<div class=\"cvd-stat " + cls + "\"><span class=\"cvd-stat__lab\">" + ICON[ico] + lab + "</span><span class=\"cvd-stat__val\">" + val + "</span><span class=\"cvd-stat__sub\">" + sub + "</span></div>";
+  }
+  function render() {
+    var v = el.value;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(v)) { return; }
+    var y = +v.slice(0, 4), m = +v.slice(5, 7), d = +v.slice(8, 10);
+    var label = DAYS[dow(y, m, d)] + ", " + MONTHS[m - 1] + " " + d + ", " + y;
+    var mo = DATA.months[m - 1] || {}, hol = holiday(y, m, d), fc = FC && FC[v];
+    var html = "<div class=\"cvd-head\"><div><p class=\"cvd-day\">" + label + "</p><p class=\"cvd-kind\">" + (fc ? "Forecast for this morning" : "The usual pattern for this month") + "</p></div><span class=\"cvd-badge\">" + mo.season + "</span></div>";
+    /* Inside the forecast window the status line follows the forecast, not the month. */
+    var windy = fc && fc.wind >= 15, foggy = fc && typeof fc.fog === "number" && fc.fog >= 30, wet = fc && (fc.rain >= 0.5 || fc.storm);
+    var bad = [];
+    if (windy) { bad.push("wind"); }
+    if (foggy) { bad.push("fog"); }
+    if (wet) { bad.push("rain"); }
+    var st = fc ? (bad.length ? "The forecast shows " + bad.join(" and ") + " around sunrise, which can cancel a flight. Ask your operator the evening before." : "No strong wind or rain is forecast around sunrise. The pilot still decides on the morning.") : DATA.availability[mo.kind];
+    html += "<p class=\"cvd-status" + ((fc ? bad.length : mo.kind === "wet") ? " cvd-status--busy" : "") + "\">" + ICON.fly + "<span><strong>Balloon flights:</strong> " + st + "</span></p><div class=\"cvd-stats\">";
+    if (fc) {
+      html += tile(windy ? "cvd-stat--flag" : "", "air", "Wind", fc.wind + " km/h (" + Math.round(fc.wind * 0.621) + " mph)", "strongest average, 5 to 9 a.m.; gusts not included");
+      if (typeof fc.fog === "number") { html += tile(foggy ? "cvd-stat--flag" : "", "cloud", "Fog", foggy ? "Possible" : "Unlikely", "around sunrise"); }
+      html += tile(wet ? "cvd-stat--flag" : "", "rain", "Rain", fc.rain < 0.2 ? "None expected" : fc.rain + " mm", fc.storm ? "thunder possible" : "early morning");
+      html += tile("", "temp", "Dawn low", Math.round(fc.tmin) + "°C (" + f(fc.tmin) + "°F)", "at the launch fields");
+      setSource("Forecast data from MET Norway (CC BY 4.0) for San Martín de las Pirámides, taken " + FC_AT + ".");
+    } else {
+      html += tile("", "rain", "Days with rain", "About " + mo.wet, "in an average " + MONTHS[m - 1]);
+      html += tile("", "temp", "Average low", Math.round(mo.low) + "°C (" + f(mo.low) + "°F)", "overnight in " + MONTHS[m - 1]);
+      setSource("Long-term averages from the hills just north of Teotihuacán, not a forecast. " + DATA.forecast.window_note);
+    }
+    html += tile("", "sun", "Sunrise", sunrise(y, m, d), "balloons fly around this time");
+    html += tile(hol ? "cvd-stat--flag" : "", "cal", "Holiday", hol || "None", hol ? "book early" : "no major holiday");
+    html += "</div><p class=\"cvd-line\"><strong>A typical " + MONTHS[m - 1] + ":</strong> " + mo.line + "</p>";
+    var steps = [[ICON.cal, fc ? "Forecasts change, so check again the evening before and follow your operator’s message." : DATA.forecast.far], [ICON.check, DATA.forecast["plan_" + mo.kind]]];
+    html += "<ul class=\"cvd-steps\">";
+    for (var i = 0; i < steps.length; i++) { html += "<li>" + steps[i][0] + "<span>" + steps[i][1] + "</span></li>"; }
+    out.innerHTML = html + "</ul>";
+    if (cta) { cta.textContent = "Check flight dates for " + MONTHS[m - 1] + " " + d; }
+  }
+  var t = new Date();
+  el.value = t.getFullYear() + "-" + pad(t.getMonth() + 1) + "-" + pad(t.getDate());
+  var fk = Object.keys(FC || {}).sort();
+  if (fk.length && !FC[el.value] && fk[0] > el.value && fk[fk.length - 1] >= el.value) { el.value = fk[0]; }
+  el.addEventListener("change", render);
+  render();
+})();
+</script>
