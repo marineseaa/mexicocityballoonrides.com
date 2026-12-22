@@ -1,0 +1,1216 @@
+{
+ "checked": "2026-12-22",
+ "auditor": "independent subagent (sonnet)",
+ "gates": {
+  "HON-CURRENTPOLICY": {
+   "verdict": "pass",
+   "note": "\"zone opens at 8 a.m.\" and \"normal MX$210\" match scrape/ledger.md lines 99-102 (INAH zone page, accessed 2026-10-25); read date is in the ledger, not in this page's research record. Fee should be re-read after January 1, 2027.",
+   "where": "Crowds section, last paragraph"
+  },
+  "PROSE-EVENPAIR": {
+   "verdict": "pass",
+   "note": "February is set against March (drier, quieter, colder) and November against March (similar rain, cooler dawns, more airport fog); December-January and April each get one trait and its contrast.",
+   "where": "box paragraph 3"
+  },
+  "PROSE-ALARMSCALE": {
+   "verdict": "pass",
+   "note": "Disruption is written as \"can cancel\" / \"can call one off\" / \"can ground\"; no frequency word is attached to the cancellation itself.",
+   "where": "deck, box, body"
+  },
+  "PROSE-NEXTSTEP": {
+   "verdict": "pass",
+   "note": "After the wind constraint the reader is told to book the first or second morning, keep a later one free, check the San Martín forecast and ask for the next free morning.",
+   "where": "box last paragraph; #wind-fog"
+  },
+  "PROSE-OFFSEASONAPPEAL": {
+   "verdict": "pass",
+   "note": "Body opens on \"mild dawns, a green valley and ... the quietest ruins\" before rain days; the box paragraph says rain falls after landing before the wet-dawn risk.",
+   "where": "#rainy-season, box paragraph 4"
+  },
+  "VOICE-BLEND": {
+   "verdict": "pass",
+   "note": "The deck now has a sense-of-place line, \"You lift off around sunrise and drift over farmland and, when the wind allows, the ancient city\", with the city view made conditional; no brochure word.",
+   "where": "deck"
+  },
+  "STAT-CONSEQUENCE": {
+   "verdict": "pass",
+   "note": "Rain-day and low figures carry a consequence (choose March, what to wear, rain falls after landing, keep a spare morning).",
+   "where": "box, FAQ, #winter, #rainy-season"
+  },
+  "STAT-NOUNSTACK": {
+   "verdict": "pass",
+   "note": "Densest sentence is \"about 3 days in November, 1 in December and 2 each in January and February\", one measure; no paragraph mixes several measures into a table in prose, and the monthly figures sit in the table.",
+   "where": "#winter, #march"
+  },
+  "WARMTH-SCOPE": {
+   "verdict": "na",
+   "note": "No warm or cosy adjective is applied to a class of places; \"green valley\" and \"mild dawns\" are descriptions backed by the season figures.",
+   "where": "whole page"
+  },
+  "LOCALE-DESTINATION": {
+   "verdict": "pass",
+   "note": "Rendered byline now reads \"checked October 25, 2026\", matching the month-day dates elsewhere.",
+   "where": "byline"
+  },
+  "TERM-GLOSSFIRST": {
+   "verdict": "pass",
+   "note": "Only near-terms are \"equinox\" (given with its dates) and \"rainy season\" (defined as May to October); no trade term is used unglossed.",
+   "where": "deck and box"
+  },
+  "SAFETY-OWNPARA": {
+   "verdict": "pass",
+   "note": "Wind hazard has its own closing paragraph, scoped \"even in the dry season\", with the action (spare morning). No authority alert levels exist for balloon wind to quote.",
+   "where": "box last paragraph"
+  },
+  "LABEL-WARM": {
+   "verdict": "pass",
+   "note": "\"Little rain, if you can take cooler dawns\", \"Dry, if you can take the coldest dawns\", \"Milder dawns, but more showers\" each name a priority and its cost.",
+   "where": "decision list"
+  },
+  "HAZARD-CLASSNOTINSTANCE": {
+   "verdict": "pass",
+   "note": "February 1 and mid-March 2026 are presented as instances of the class \"winter cold fronts can bring gusts\"; deck and box name wind, fog and rain as the causes and \"cancel\" as the outcome.",
+   "where": "#wind-fog"
+  },
+  "NOREQ-BESTBET": {
+   "verdict": "na",
+   "note": "No recommendation rests on something an authority did not designate; crowd rows rest on INAH counts.",
+   "where": "decision list"
+  },
+  "AUTHORITY-AVOIDDATES": {
+   "verdict": "na",
+   "note": "No authority asks visitors to avoid any date; the 2027 list is the page's own \"likely to be busier\".",
+   "where": "holiday list"
+  },
+  "TENSE-CURRENTCALENDAR": {
+   "verdict": "pass",
+   "note": "2027 dates use present and future forms (\"are likely to be busier\"), 2026 events use past (\"canceled\", \"flew in October 2026\").",
+   "where": "#crowds, #march"
+  },
+  "CHOOSER-NOTTAUTOLOGY": {
+   "verdict": "pass",
+   "note": "March and February each get their own facts (milder dawns; drier and quieter), not restatements of the choice.",
+   "where": "box paragraphs 2-3"
+  },
+  "DATA-REGIMECHANGE": {
+   "verdict": "pass",
+   "note": "Visitor means 2022-2025 and fog 2022-2026 are labelled with their years; no fee or cap changed the counted series. The 1969-1988 rain graphic is handled under DATA-RIVALSERIES.",
+   "where": "month strip, table"
+  },
+  "PROSE-GLOSSLOCAL": {
+   "verdict": "pass",
+   "note": "No unglossed local institution or warning system in the short answer; \"spring equinox\" and \"pyramids\" are plain English.",
+   "where": "box"
+  },
+  "SRC-ABSENCELIVE": {
+   "verdict": "pass",
+   "note": "\"No independent record shows how many flights are canceled in each month\" rests on the dated search and the We Fly page in the record. Doubtful: the record does not log a Spanish-language search for monthly cancellation figures.",
+   "where": "#wind-fog"
+  },
+  "ANS-ACTFIRST": {
+   "verdict": "pass",
+   "note": "First sentence gives availability and the weather-cancel risk, the one thing the reader must plan around; flights are not capacity-release based.",
+   "where": "box paragraph 1"
+  },
+  "DEV-DECISIONORDER": {
+   "verdict": "pass",
+   "note": "Cancelling variables come first in row and card. The deck still lists \"usual rain, the dawn temperature, the sunrise and any holiday\", which is what later dates show; forecast dates show forecast tiles instead.",
+   "where": "deck, row, device"
+  },
+  "ADVICE-INDOORREFUGE": {
+   "verdict": "na",
+   "note": "No indoor sight or hot-day refuge is recommended.",
+   "where": "whole page"
+  },
+  "PROSE-TRADEOFFNOTASSIGN": {
+   "verdict": "pass",
+   "note": "Viaja and Volare are offered by trade-off (\"if you have a car\", \"if you would rather warm up right after landing\"), not assigned to one reader type.",
+   "where": "#which-flight"
+  },
+  "PROSE-POSITIVEMECHANISM": {
+   "verdict": "pass",
+   "note": "Mechanisms are stated positively (\"Cold air sinks to the valley floor at night\", \"rain usually comes in the afternoon\"); no \"the only X that does not\" form.",
+   "where": "whole page"
+  },
+  "PROSE-ONEHEDGE": {
+   "verdict": "pass",
+   "note": "Hedges are single (\"a wet or foggy dawn can still stop a flight\"; \"so treat them as a guide\"), no stacked negative tails.",
+   "where": "box, #wind-fog"
+  },
+  "RULE-EDGEINSTANCE": {
+   "verdict": "pass",
+   "note": "Checked first and last cases: March 1-12 weekdays clear both the equinox weekend (20-21) and Holy Week (from 21/22); June 5:55 and January 7:10 match the strip's 5:56 and 7:12.",
+   "where": "#march, #sunrise, FAQ"
+  },
+  "SWEEP-CONSEQUENCE": {
+   "verdict": "pass",
+   "note": "Grep for \"steadi\" returns nothing in content, faq.yaml or hugo.toml; both lines now say \"far less rain\".",
+   "where": "content/_index.md, data/faq.yaml"
+  },
+  "WIDERTRIP-NOCHANGE": {
+   "verdict": "na",
+   "note": "season_proof is false; weather changes the flight.",
+   "where": "record"
+  },
+  "PHENOM-MULTIDRIVER": {
+   "verdict": "pass",
+   "note": "Mist and fog are written conditionally (\"A thin mist can make\", \"Foggy mornings are most common\"); no season is said to deliver a phenomenon.",
+   "where": "#winter"
+  },
+  "NUISANCE-UPSIDE": {
+   "verdict": "pass",
+   "note": "\"A thin mist can make a beautiful sunrise from the air, but thick fog keeps the balloons on the ground\" names the upside and the real problem. No source exists for the upside; the record marks mist as day-level and possible only.",
+   "where": "#winter"
+  },
+  "FRONT-EXCEPTIONNAMED": {
+   "verdict": "na",
+   "note": "No anonymous exception count (\"only one\", \"two of three\") appears on the front.",
+   "where": "deck and box"
+  },
+  "FRONT-CURRENTSCHEDULE": {
+   "verdict": "na",
+   "note": "No operator timetable pattern is stated on the front surfaces.",
+   "where": "deck and box"
+  },
+  "ANS-TACTICBODY": {
+   "verdict": "pass",
+   "note": "The box ends on a tactic every reader can use (early morning in the stay, one spare); no multi-condition switching tactic.",
+   "where": "box last paragraph"
+  },
+  "FRONT-PORTSCOPE": {
+   "verdict": "na",
+   "note": "No departure-port date range and no exception needing an owner; same rule text as FRONT-EXCEPTIONNAMED.",
+   "where": "deck and box"
+  },
+  "ANS-PAIRREASONS": {
+   "verdict": "pass",
+   "note": "March and February each carry their own reason and cost.",
+   "where": "box paragraphs 2-3"
+  },
+  "DOCS-OPERATORRULE": {
+   "verdict": "na",
+   "note": "No boarding or entry document requirement is stated (residency condition for free Sundays is INAH's fee rule, attributed to the zone).",
+   "where": "whole page"
+  },
+  "SEE-VS-VISIT": {
+   "verdict": "pass",
+   "note": "New sentence \"Only some packages include time at the archaeological zone, and whether your balloon passes near the pyramids depends on the wind\" separates visiting from seeing.",
+   "where": "#which-flight"
+  },
+  "PHENOM-RELIABLEWINDOW": {
+   "verdict": "na",
+   "note": "No natural-phenomenon viewing window is recommended (no foliage, wildlife or bloom window).",
+   "where": "whole page"
+  },
+  "PROSE-GENERATEDTELLS": {
+   "verdict": "pass",
+   "note": "Read both: no announcing clause, no weather-as-agent verb, no trailing list; the cleft-like sentences are in body sections and are charged under PROSE-VOICE.",
+   "where": "deck and box"
+  },
+  "REVIEW-REGRESSION": {
+   "verdict": "pass",
+   "note": "Earlier charges stay answered: February ranks ahead of November, the row says \"Dry\", and the first paragraph gives a direction (\"dawns are noticeably milder by March\").",
+   "where": "box, decision list"
+  },
+  "ROW-DATEDWINDOW": {
+   "verdict": "na",
+   "note": "No row concerns a named product's dated window.",
+   "where": "decision list"
+  },
+  "HERO-SEASONDEFINED": {
+   "verdict": "pass",
+   "note": "\"May to October is the rainy season\" is followed by what changes: rain later in the day, possible wet or foggy dawn.",
+   "where": "box paragraph 4"
+  },
+  "FRONT-PATTERNNOTGAP": {
+   "verdict": "na",
+   "note": "No service pattern, pause or weekday exception is on the front; the header's rule (dated product window) has no subject.",
+   "where": "deck and box"
+  },
+  "PANEL-CREEP": {
+   "verdict": "pass",
+   "note": "Box is 230 words, the same size as the first judged version; edits swapped claims and added duration and package contents, no chain of timetable completions.",
+   "where": "box"
+  },
+  "PROSE-FEATUREHEDGE": {
+   "verdict": "na",
+   "note": "No marketed feature with an operator hedge (no icebreaker-type term) is named.",
+   "where": "whole page"
+  },
+  "PROSE-NOABSOLUTECOMFORT": {
+   "verdict": "pass",
+   "note": "\"The months still work\" has been removed; rain timing is hedged with \"usually\" and followed by the dawn-shower caveat.",
+   "where": "#rainy-season, #which-flight"
+  },
+  "PROSE-EFFECTNOTIMAGE": {
+   "verdict": "pass",
+   "note": "Weather is given by effect (cancels, keeps balloons on the ground, muddy ground); no colour-and-light image replaces a consequence.",
+   "where": "#winter, #wind-fog"
+  },
+  "EXAMPLE-SPECIFIC": {
+   "verdict": "na",
+   "note": "No departure-specific timing risk is illustrated; every flight is at sunrise.",
+   "where": "whole page"
+  },
+  "SHOULDER-FREQUENCYCOST": {
+   "verdict": "na",
+   "note": "No shoulder period with reduced departures; flights run all year.",
+   "where": "box"
+  },
+  "CHECKS-ROWFULL": {
+   "verdict": "pass",
+   "note": "Row now reads \"Wind · fog · rain · cold\", covering every weather variable the card shows.",
+   "where": "decision list"
+  },
+  "AVAIL-PRACTICAL": {
+   "verdict": "pass",
+   "note": "\"available year-round, although wind, fog or rain can cancel\" rests on 365-day bookable listings and We Fly flying all year, per the record.",
+   "where": "box paragraph 1"
+  },
+  "SEAS-GROUPALLFACTORS": {
+   "verdict": "pass",
+   "note": "December and January are both dry with the coldest hill-station dawns; May to October all have 7 or more rain days.",
+   "where": "box, decision list"
+  },
+  "PANEL-PAUSEFACT": {
+   "verdict": "pass",
+   "note": "The one recorded factual note (7°C station warmer than the launch fields) has since been answered structurally on the figure strip.",
+   "where": "judge history"
+  },
+  "ANS-NOPRODUCT": {
+   "verdict": "pass",
+   "note": "No operator, product, price or listing count appears in the short answer.",
+   "where": "deck and box"
+  },
+  "ANS-NOSNAPSHOT": {
+   "verdict": "pass",
+   "note": "No inventory or calendar snapshot in the box.",
+   "where": "box"
+  },
+  "PROSE-STANDARDSTAT": {
+   "verdict": "pass",
+   "note": "\"days with rain\" and \"average overnight low\" are used throughout; the device tile shortens to \"Average low\" and the deck says \"dawn temperature\". No non-standard term such as \"usual daily low\".",
+   "where": "figures, table, device"
+  },
+  "DECK-ANGLECONTRAST": {
+   "verdict": "pass",
+   "note": "\"You lift off around sunrise and drift over farmland and, when the wind allows, the ancient city\" sets the flight apart from a pyramid visit or a sure pass overhead. Doubtful: the box no longer mentions the cold launch field and no sentence draws the contrast outright.",
+   "where": "deck"
+  },
+  "ANS-WIDERANSWER": {
+   "verdict": "na",
+   "note": "wider_trip is null; the page only tells readers with fixed trip dates to keep them and makes no claim about city months.",
+   "where": "record"
+  },
+  "ANS-FACTSFIRST": {
+   "verdict": "pass",
+   "note": "Now gives when (year-round, around sunrise), length (\"up to about an hour\"), what it includes (\"many packages add breakfast and time at the pyramids\") and conditions (rain, dawn temperature).",
+   "where": "box paragraph 1"
+  },
+  "ADVICE-DAYSHAPE": {
+   "verdict": "na",
+   "note": "There is one departure time, sunrise; no visit-time choice exists.",
+   "where": "whole page"
+  },
+  "SEAS-PROOFBENEFIT": {
+   "verdict": "na",
+   "note": "Checked the record: season_proof is false, with rain days from 1.2 to 13.7 and dawn lows from 3.6 to 9.7°C changing an open-air flight. Read deck, box, decision list and FAQ: none sells the balloon as weather-proof or a bad-day plan; every surface says wind, fog or rain can cancel.",
+   "where": "record season_proof and deck, box, FAQ"
+  },
+  "ANS-ROWADVICE": {
+   "verdict": "pass",
+   "note": "No row merely restates a timetable; wording of the November and April rows is charged under LABEL-WARM.",
+   "where": "decision list"
+  },
+  "SRC-RENDERJS": {
+   "verdict": "pass",
+   "note": "The unread \"Gusts stopped flights again in the middle of March\" sentence is gone from the page; the remaining dated event links the El Universal article.",
+   "where": "#wind-fog"
+  },
+  "SEAS-ODDSNOTNOISE": {
+   "verdict": "pass",
+   "note": "The \"keep them\" hand-off follows the rain-day and dawn figures that size the season. Doubtful: the hand-off sentence itself does not size it.",
+   "where": "end of #march"
+  },
+  "ANS-PEROPERATOR": {
+   "verdict": "na",
+   "note": "No two operators with different figures are compared on the page.",
+   "where": "deck and box"
+  },
+  "SRC-ALLPAGES": {
+   "verdict": "pass",
+   "note": "Amigo schedule split comes from its listing data and We Fly's booking lead time from its FAQ, both recorded. Doubtful: no log that other first-party pages of either operator were read for the same facts.",
+   "where": "#sunrise, FAQ"
+  },
+  "OWNER-FACTCHECK": {
+   "verdict": "na",
+   "note": "No owner review of this rebuild exists yet.",
+   "where": "record"
+  },
+  "PROSE-CATEGORYLABEL": {
+   "verdict": "pass",
+   "note": "\"Foggy mornings\", \"days with rain\", \"visitors ... at the ruins\" each match what was counted (FG reports, rain days, zone visitors).",
+   "where": "table, crowds"
+  },
+  "SEASON-SCOPE": {
+   "verdict": "pass",
+   "note": "\"dry season\" is defined by contrast with \"May to October is the rainy season\"; FAQ ties \"midwinter\" to December to February.",
+   "where": "box, FAQ"
+  },
+  "DEV-MATERIALORDER": {
+   "verdict": "pass",
+   "note": "Row order wind, fog, rain, cold follows the card's tile order (wind, fog, rain, dawn low).",
+   "where": "decision list, device"
+  },
+  "ANS-READERSEQUENCE": {
+   "verdict": "pass",
+   "note": "Order of decisions: availability, month, alternatives, rainy season, then booking the early morning with a spare.",
+   "where": "box"
+  },
+  "FRONT-SECONDHANDCOUNT": {
+   "verdict": "pass",
+   "note": "Front figures (3 and 14 rain days, 7°C and 4°C) come from the SMN station file itself; no press-quoted count.",
+   "where": "figures"
+  },
+  "VENUE-PARTS": {
+   "verdict": "na",
+   "note": "The only venue, the archaeological zone, is given one opening time; no mixed venue with staggered closures.",
+   "where": "whole page"
+  },
+  "RULE-CHANGEDNOTE": {
+   "verdict": "pass",
+   "note": "\"Mexico City no longer changes its clocks\" states the changed rule once; record cites the October 2022 decree.",
+   "where": "#sunrise"
+  },
+  "OFFSEASON-WHOFOR": {
+   "verdict": "pass",
+   "note": "\"These months suit travelers with a second morning free, or anyone who wants quieter ruins in September\" names who and why.",
+   "where": "#rainy-season last sentence"
+  },
+  "DECK-FRAMEONLY": {
+   "verdict": "pass",
+   "note": "Three sentences: verdict with reason, availability with hazard, invitation to the checker; no rival period argued.",
+   "where": "deck"
+  },
+  "GEO-REFERENCELABEL": {
+   "verdict": "pass",
+   "note": "\"average March low in the hills to the north ... the launch fields are usually colder\" labels the reference and gives the direction.",
+   "where": "figure strip"
+  },
+  "WINDOW-CLOSESECOND": {
+   "verdict": "pass",
+   "note": "One best month (March) and February as \"a close second\" with its cost (colder dawns).",
+   "where": "box paragraph 3"
+  },
+  "WINDOW-RECOMMENDFIRST": {
+   "verdict": "na",
+   "note": "No specialist event window with start-date variability.",
+   "where": "whole page"
+  },
+  "ADVICE-CHOICECONDITIONAL": {
+   "verdict": "na",
+   "note": "No time-of-day choice; flights are all at sunrise.",
+   "where": "whole page"
+  },
+  "LIVECHECK-ORDER": {
+   "verdict": "pass",
+   "note": "window_note now reads \"A forecast appears here for dates covered by the latest update\" and is in the built page; the intro matches what each date mode shows.",
+   "where": "checker intro and card"
+  },
+  "OFFSEASON-PRODUCTTRADEOFF": {
+   "verdict": "pass",
+   "note": "Balloon-specific trade-offs (afternoon rain, soft ground, spare morning) and ends on who it suits.",
+   "where": "#rainy-season"
+  },
+  "HAZARD-MECHANISMLIMITS": {
+   "verdict": "pass",
+   "note": "Who decides (\"the pilot decides\", \"the weather that morning\"), what it limits (the flight) and the conditional next step (next free morning) are stated; no area closure is claimed.",
+   "where": "#wind-fog, device static"
+  },
+  "OWNER-CLAIMSOURCED": {
+   "verdict": "na",
+   "note": "Checked the research record: there is no owner_reviews key and no owner rewrite; provided_files holds only the pre-build website plan, and its unsupported \"fewer cancellations\" point is listed as not used. This round's wording changes came from the audit, not the owner.",
+   "where": "record owner_reviews"
+  },
+  "ANS-SOURCEVISIBLE": {
+   "verdict": "pass",
+   "note": "Front facts (rain days, lows, equinox, year-round) rest on the SMN file, INAH and several listings, not on one undated or image source.",
+   "where": "front surfaces"
+  },
+  "ANS-EXCEPTIONFIRST": {
+   "verdict": "na",
+   "note": "No paragraph about reduced service or per-site opening patterns.",
+   "where": "whole page"
+  },
+  "DATA-NEXTDATES": {
+   "verdict": "pass",
+   "note": "Exact 2027 dates are given (Easter March 28, November 13-15), checked against the Mexican first/third Monday rules.",
+   "where": "holiday list, #march"
+  },
+  "SEAS-STRONGESTWINDOW": {
+   "verdict": "na",
+   "note": "No authority publishes a core and wider window for this activity; only an operator does.",
+   "where": "whole page"
+  },
+  "PROSE-PLAINATTRIB": {
+   "verdict": "pass",
+   "note": "Deck and box state patterns plainly; \"Mexico's national weather service counts\" and \"Visitor counts from INAH\" sit in the body.",
+   "where": "front surfaces"
+  },
+  "ANS-GOALOPENER": {
+   "verdict": "na",
+   "note": "The box has no specialist-goal paragraphs; it is a single decision (which month).",
+   "where": "box"
+  },
+  "PROSE-SEASONSUBJECT": {
+   "verdict": "pass",
+   "note": "\"The rainy months bring\" and \"These months suit travelers\" use plain verbs with concrete objects.",
+   "where": "#rainy-season"
+  },
+  "PANEL-OWNERRECORD": {
+   "verdict": "na",
+   "note": "No owner corrections have been received for this page.",
+   "where": "record"
+  },
+  "SEAS-PREDICTORLABEL": {
+   "verdict": "pass",
+   "note": "\"Even in a dry month, the weather that morning decides\" infers no dawn probability from day counts; \"Rain is uncommon from November to March\" matches 1.2 to 3.4 rain days.",
+   "where": "#wind-fog, box"
+  },
+  "SEAS-HAZARDDURABLE": {
+   "verdict": "pass",
+   "note": "\"Strong wind can ground every balloon in the valley, even in the dry season\" is durable; the dated 2026 events are in the body.",
+   "where": "box last paragraph"
+  },
+  "ADVICE-SHAPENOTRANGE": {
+   "verdict": "pass",
+   "note": "Prose gives mid-month anchors (7:10, 6:45, 5:55) and leaves exact-date times to the checker; no stitched range a reader must recompute.",
+   "where": "#sunrise"
+  },
+  "PROSE-COINEDHEDGE": {
+   "verdict": "pass",
+   "note": "No invented qualifier props up a superlative; \"dry season\" qualifiers are ordinary.",
+   "where": "whole page"
+  },
+  "SEAS-SAMPLESEASON": {
+   "verdict": "pass",
+   "note": "Year-round claim matches operators and listings; no sample window is presented as the season.",
+   "where": "deck, box"
+  },
+  "SEAS-SPECIALISTMAIN": {
+   "verdict": "na",
+   "note": "No season is the sole time the experience exists.",
+   "where": "whole page"
+  },
+  "RULE-GEOSCOPE": {
+   "verdict": "pass",
+   "note": "The one rule on the page (free Sunday entry) is scoped to the archaeological zone and to citizens and residents.",
+   "where": "#crowds"
+  },
+  "SWEEP-NATIVESOURCE": {
+   "verdict": "na",
+   "note": "No sibling rule was deleted or narrowed on an English summary; climate and fee sources are Spanish-language originals.",
+   "where": "record"
+  },
+  "ANS-MARKETPLACE": {
+   "verdict": "pass",
+   "note": "No listing-label or platform observation in the short answer.",
+   "where": "box"
+  },
+  "ANS-READERBEST": {
+   "verdict": "pass",
+   "note": "\"March is the best overall month for a first flight\" names its reader and keeps \"best overall\"; no specialist season competes.",
+   "where": "box paragraph 2"
+  },
+  "ANS-PHANTOMCOMPARE": {
+   "verdict": "pass",
+   "note": "All comparisons (March against December-February, July, January) use figures the page prints.",
+   "where": "box, figures"
+  },
+  "PROSE-PLACEHOURS": {
+   "verdict": "pass",
+   "note": "\"The archaeological zone opens at 8 a.m.\" gives hours to the ticketed zone, not to the valley.",
+   "where": "#crowds"
+  },
+  "ADVICE-NUISANCESCALE": {
+   "verdict": "pass",
+   "note": "Rain is sized to a sunrise balloon (afternoon rain, down by breakfast) and cold to the open launch field.",
+   "where": "#rainy-season"
+  },
+  "ANS-PROXYSUPER": {
+   "verdict": "pass",
+   "note": "\"coldest dawns of the year\" and \"busiest month at the pyramids\" hold on the source used and are not proxy-only weather superlatives such as sunniest.",
+   "where": "box"
+  },
+  "ANS-OPTIONALDETAIL": {
+   "verdict": "pass",
+   "note": "Duration and package contents change no month choice but say what the visit is, as the facts-first opening requires.",
+   "where": "box"
+  },
+  "ANS-SPECIALISTFRAME": {
+   "verdict": "pass",
+   "note": "April is framed as a priority (\"if you feel the cold more than you mind a shower\"), not an order.",
+   "where": "box paragraph 3, #march"
+  },
+  "SEAS-ELEVATION": {
+   "verdict": "na",
+   "note": "Searched the text for altitude-dependent scenery (snow, autumn colour, cloud inversion, alpine flowers): none. \"green valley\", \"farmland\" and dawn mist describe the valley floor; the only height statement is the colder launch-field low against the hill station.",
+   "where": "deck, box, sections, image alt text"
+  },
+  "TITLE-INTENT": {
+   "verdict": "pass",
+   "note": "Three titles are recorded with evidence and a decision for each.",
+   "where": "record title_intent.options"
+  },
+  "ANS-PEAKADVANTAGE": {
+   "verdict": "na",
+   "note": "No season in which the product solves a problem (such as heat relief) exists here.",
+   "where": "whole page"
+  },
+  "ADVICE-ISSUER": {
+   "verdict": "na",
+   "note": "The page cites no official alert or warning level; it only points to the national weather service forecast.",
+   "where": "#wind-fog"
+  },
+  "PROSE-DEFARTICLE": {
+   "verdict": "pass",
+   "note": "After \"many packages\"/\"most\" claims no \"the X\" reasserts a universal; \"a package with hotel transport\" is indefinite.",
+   "where": "#wind-fog, FAQ"
+  },
+  "SEAS-TOPOGRAPHY": {
+   "verdict": "pass",
+   "note": "The valley-floor cold exception is now on the figure strip and in the winter section.",
+   "where": "figure strip, #winter"
+  },
+  "ANS-PRODUCTSCARCITY": {
+   "verdict": "na",
+   "note": "No \"mainly X\" or \"only on X\" availability claim about products.",
+   "where": "whole page"
+  },
+  "DATA-OPERATORSPREAD": {
+   "verdict": "na",
+   "note": "No category figure spread across operators is printed (success rates deliberately withheld).",
+   "where": "whole page"
+  },
+  "ANS-ROUTEFIRST": {
+   "verdict": "na",
+   "note": "One route: launch fields beside Teotihuacán; packages differ in transport, not weather behaviour.",
+   "where": "whole page"
+  },
+  "SCOPE-OBSERVATION": {
+   "verdict": "pass",
+   "note": "Row is now \"Little rain, if you can take cooler dawns\" with no fog claim; the box says \"more fog at the nearest airport\".",
+   "where": "November row and box paragraph 3"
+  },
+  "ANS-VALUEMONTH": {
+   "verdict": "na",
+   "note": "No price or fee changeover falls inside the recommended period.",
+   "where": "whole page"
+  },
+  "ANS-GREENSEASON": {
+   "verdict": "pass",
+   "note": "The rainy season is a season with its cost and payoff, not a \"fewest people\" row.",
+   "where": "box paragraph 4, #rainy-season"
+  },
+  "SEAS-FAVOURABLE": {
+   "verdict": "na",
+   "note": "No per-park or per-area best-month list.",
+   "where": "whole page"
+  },
+  "ANS-CHECKSOURCE": {
+   "verdict": "pass",
+   "note": "\"Wind · fog · rain\" are all fields the device reads from the MET Norway snapshot.",
+   "where": "decision list"
+  },
+  "PROSE-NAMEMEMBERS": {
+   "verdict": "na",
+   "note": "No wildlife or other category that needs its members named.",
+   "where": "whole page"
+  },
+  "FRONT-INVENTORY": {
+   "verdict": "pass",
+   "note": "Promises the balloon flight plus breakfast and pyramid time on \"many packages\", all sold by operators on the site's own list.",
+   "where": "deck, box"
+  },
+  "ANS-BESTAXIS": {
+   "verdict": "pass",
+   "note": "\"best overall month\" is a trade-off across rain, dawn cold and fog with the crowd cost stated, not a one-axis win.",
+   "where": "deck, box"
+  },
+  "ANS-ONEMONTH": {
+   "verdict": "na",
+   "note": "Header rule is the price-changeover row; no changeover exists.",
+   "where": "whole page"
+  },
+  "ANS-CROWDINFER": {
+   "verdict": "pass",
+   "note": "\"busiest month at the pyramids\" and \"quieter at the pyramids\" rest on INAH counts at that site and say \"at the pyramids\".",
+   "where": "box"
+  },
+  "SEAS-COREEDGE": {
+   "verdict": "na",
+   "note": "No authority core-and-wider window to order.",
+   "where": "whole page"
+  },
+  "ANS-SEASONGROUP": {
+   "verdict": "pass",
+   "note": "Grouped months (December+January, May to October) allow the same activity and share the same advice; October's lower rain is shown in the table.",
+   "where": "decision list"
+  },
+  "OFFSEASON-HONEST": {
+   "verdict": "na",
+   "note": "The product is not unavailable at any season.",
+   "where": "whole page"
+  },
+  "ANS-SIDEROW": {
+   "verdict": "pass",
+   "note": "Every row bears on choosing or booking the flight; no aurora-style side bonus.",
+   "where": "decision list"
+  },
+  "EVID-VERBMATCH": {
+   "verdict": "pass",
+   "note": "\"dawns are noticeably milder by March\" is a level comparison the lows support (January 3.6, February 4.9, March 7.1°C at Maquixco) and claims no turning month; \"Rain is uncommon from November to March\" matches 1.2 to 3.4 rain days.",
+   "where": "box paragraph 1"
+  },
+  "ANS-HIERARCHY": {
+   "verdict": "pass",
+   "note": "No bare month-against-day ranking; the box gives the month's rain and dawns and the morning's wind separately.",
+   "where": "box"
+  },
+  "ANS-GROUPMAINFACTOR": {
+   "verdict": "pass",
+   "note": "December and January checked against rain and fog (top factor): 1.2 and 2.3 rain days; May-October all carry the wet-morning caveat.",
+   "where": "decision list"
+  },
+  "ANS-INSIGHT": {
+   "verdict": "pass",
+   "note": "The decision-changing fact, rain falls after the balloons have landed, is kept in the box.",
+   "where": "box paragraph 4"
+  },
+  "ANS-ALTPROMINENCE": {
+   "verdict": "pass",
+   "note": "February gets its own plain sentence with one cost.",
+   "where": "box paragraph 3"
+  },
+  "SEAS-SAFETYFIRST": {
+   "verdict": "pass",
+   "note": "Grounding by wind is in the deck and box and has a dated 2026 instance linked.",
+   "where": "box last paragraph, #wind-fog"
+  },
+  "SEAS-EDGEWORDING": {
+   "verdict": "pass",
+   "note": "April and October are described as edges (\"more showers\", \"rains ease\"), neither dismissed.",
+   "where": "#march, #rainy-season"
+  },
+  "ADVICE-OFFSEASONFRAME": {
+   "verdict": "pass",
+   "note": "Draw, rain cost, precautions and the closing \"These months suit travelers...\" sentence are all present.",
+   "where": "#rainy-season"
+  },
+  "PANEL-REDRAFT": {
+   "verdict": "pass",
+   "note": "Two failed panel rounds are logged (1 and 3), short of the three that force a redraft. The judge record on disk still describes the earlier box, so no verdict on the current text is assumed here.",
+   "where": "record rewrites"
+  },
+  "ADVICE-OPTIONAL": {
+   "verdict": "na",
+   "note": "No tactic that can backfire is suggested; booking early with a spare is the safe default.",
+   "where": "whole page"
+  },
+  "ADVICE-RULESCOPE": {
+   "verdict": "pass",
+   "note": "Sunday rule is labelled for Sundays and for citizens and residents; the 8 a.m. opening is daily.",
+   "where": "#crowds"
+  },
+  "PROC-UNIVERSAL": {
+   "verdict": "pass",
+   "note": "Breakfast and pickup are tied to packages (\"a package with ...\"). Minor: \"the balloons are down by breakfast time\" and \"straight in after breakfast\" assume the usual morning shape.",
+   "where": "#rainy-season, #which-flight"
+  },
+  "ADVICE-SPLITREASON": {
+   "verdict": "na",
+   "note": "No time-of-day recommendation with a disputed light window.",
+   "where": "whole page"
+  },
+  "ANS-DERIVEDVERDICT": {
+   "verdict": "pass",
+   "note": "No clock time computed by the page on title, deck, box or decision list; FAQ sunrise times are checkable sunset-table values.",
+   "where": "front surfaces"
+  },
+  "SLOT-MIX": {
+   "verdict": "na",
+   "note": "No claim about the widest choice of departure times.",
+   "where": "whole page"
+  },
+  "ANS-SEASONUSE": {
+   "verdict": "pass",
+   "note": "Each season line is about flying (dry, cold dawns, showers, wet or foggy dawn), not a city fact.",
+   "where": "box paragraph 3"
+  },
+  "ANS-REASONRANK": {
+   "verdict": "pass",
+   "note": "\"April is a good choice if you feel the cold\" and \"February is the pick\" rest on rank 1-3 factors.",
+   "where": "#march, #winter"
+  },
+  "PROSE-OPTERM": {
+   "verdict": "pass",
+   "note": "\"cold front\" is kept as the operator and press term with its plain effect.",
+   "where": "#wind-fog"
+  },
+  "SEAS-WIDERTRIP": {
+   "verdict": "pass",
+   "note": "\"If the rest of your trip already sets your dates, keep them. Balloons fly in every month, so put your effort into choosing the morning\" says whose calendar the month belongs to.",
+   "where": "end of #march"
+  },
+  "PROSE-AMBIGAXIS": {
+   "verdict": "pass",
+   "note": "No axis word (direction, range, level) is used in an ambiguous physical sense.",
+   "where": "whole page"
+  },
+  "ANS-COMPUTABLEROW": {
+   "verdict": "pass",
+   "note": "No row asks what the checker computes exactly (no sunrise row).",
+   "where": "decision list"
+  },
+  "DATA-BANDRANK": {
+   "verdict": "pass",
+   "note": "On the page's rain-day basis no excluded month outranks December or January; February only ties January.",
+   "where": "decision list"
+  },
+  "ANS-FIGUSE": {
+   "verdict": "pass",
+   "note": "Both figures (rain days, dawn low) are actionable and match months.yaml; the July comparator is the wettest month.",
+   "where": "figure strip"
+  },
+  "ANS-DRAWBACK": {
+   "verdict": "pass",
+   "note": "March's stated drawback is crowds at the pyramids, which packages with a zone visit feel.",
+   "where": "box paragraph 2"
+  },
+  "AIO-CONSIST": {
+   "verdict": "pass",
+   "note": "Title has no number; meta \"only about 3 days with rain\" matches the body.",
+   "where": "title, meta"
+  },
+  "DEV-STATE": {
+   "verdict": "pass",
+   "note": "With a forecast the status follows wind, fog and rain; otherwise the month normal, and the card says which. Doubtful: December 25-31 rest on one time step but the wind tile says \"strongest average, 5 to 9 a.m.\".",
+   "where": "device"
+  },
+  "DEV-NOSCRIPT": {
+   "verdict": "pass",
+   "note": "JS-off card shows two real sentences, the date input and the CTA.",
+   "where": "device static markup"
+  },
+  "DEV-FACTORS": {
+   "verdict": "pass",
+   "note": "Temperature and rain show in both modes; wind and fog are material to balloons; gusts and go/no-go verdict rejections are recorded.",
+   "where": "device"
+  },
+  "DATA-SOURCE": {
+   "verdict": "pass",
+   "note": "Temperatures and rain days are SMN/CONAGUA 1991-2020 normals; the MET Norway feed is forecast only.",
+   "where": "months.yaml, table"
+  },
+  "HON-MECHANISM": {
+   "verdict": "pass",
+   "note": "Sunday rule restated with who gets free entry and who pays; flight decision left to the pilot on the morning.",
+   "where": "#crowds, #wind-fog"
+  },
+  "STR-OVERFLOW": {
+   "verdict": "pass",
+   "note": "Re-measured with the new two-line temperatures, external requests blocked: scrollWidth equals clientWidth at 390, 768 and 1280.",
+   "where": "rebuilt page"
+  },
+  "ADVICE-MECHANISM": {
+   "verdict": "pass",
+   "note": "\"February is the pick of these four months\" gives ranked reasons (rain, fog, visitors) and its exceptions hold within the period.",
+   "where": "#winter"
+  },
+  "STR-CYCLE": {
+   "verdict": "pass",
+   "note": "Month-by-month describes dawn mist, fog months, rain build-up, soft ground and green valley, sourced to SMN and airport reports.",
+   "where": "#winter, #rainy-season, #month-by-month"
+  },
+  "PROSE-VOICE": {
+   "verdict": "pass",
+   "note": "Now \"November is a little cooler than March, while...\" and \"Even in a dry month, the weather that morning decides whether you fly\"; re-read the body, no announcing clause or definitional sentence left.",
+   "where": "#winter, #wind-fog"
+  },
+  "ANS-DEADLINEROW": {
+   "verdict": "pass",
+   "note": "\"Your first or second morning\" is a choice, not a deadline.",
+   "where": "decision list"
+  },
+  "PROSE-COMPARATIVE": {
+   "verdict": "pass",
+   "note": "Comparisons are plain (\"a little drier than March\", \"milder but has more showers\"), no delivery-verb superlative.",
+   "where": "box"
+  },
+  "SITE-OUTSIDEADVICE": {
+   "verdict": "na",
+   "note": "No owner or outside correction has been applied; same rule text as OWNER-FACTCHECK.",
+   "where": "record"
+  },
+  "HON-CROWD": {
+   "verdict": "pass",
+   "note": "Now \"highest in March and lowest in September. November can be busy too, and in 2025 it was busier than March\" (258,712 against 190,057); \"almost as many visitors\" is gone from box and FAQ.",
+   "where": "#crowds, box"
+  },
+  "SEAS-CURRENTCLOSURE": {
+   "verdict": "pass",
+   "note": "Dated search of 2026-12-22 found no current suspension; the March 2026 suspension of three firms is recorded.",
+   "where": "record current_status_snapshot"
+  },
+  "SITE-ECHO": {
+   "verdict": "pass",
+   "note": "\"up to about an hour\" agrees with 45-60 minutes in hugo.toml and the duration page and with the 30-60 on sibling guides.",
+   "where": "box, quick facts, duration guide"
+  },
+  "SEAS-DAYWEATHER": {
+   "verdict": "pass",
+   "note": "The morning's weather decides whether the flight goes; the month's rain and dawns are stated as tendencies.",
+   "where": "box, #wind-fog"
+  },
+  "SEAS-DURATION": {
+   "verdict": "pass",
+   "note": "Exposure is the pre-dawn wait plus a 30-60 minute flight, so dawn cold is weighted and afternoon heat is not.",
+   "where": "record visit_profile"
+  },
+  "SEAS-LEAD": {
+   "verdict": "pass",
+   "note": "After availability and the visit facts, the paragraph closes on rain and dawn temperature, the two top factors.",
+   "where": "box paragraph 1"
+  },
+  "SEAS-CANON": {
+   "verdict": "pass",
+   "note": "Rain, cold, fog and wind are checked against SMN, airport reports and dated cancellations; no borrowed attraction schedule.",
+   "where": "factor_weights"
+  },
+  "SEAS-SPLIT": {
+   "verdict": "na",
+   "note": "Archetype B with a winner, not C.",
+   "where": "record"
+  },
+  "SCOPE-WIDERTRIP": {
+   "verdict": "na",
+   "note": "wider_trip is null, so the two-question rule does not fire.",
+   "where": "record"
+  },
+  "DATA-BRITTLECOUNT": {
+   "verdict": "pass",
+   "note": "No derived clock time or year-stamped count in deck, box or decision list; airport fog appears only in words.",
+   "where": "front surfaces"
+  },
+  "DATA-DERIVEDUNIT": {
+   "verdict": "pass",
+   "note": "Fog column is explained (hourly reports 6 to 8 a.m.); other words like \"cold\" are paired with temperatures.",
+   "where": "#month-by-month"
+  },
+  "PROSE-NOTHAPPEN": {
+   "verdict": "na",
+   "note": "No natural phenomenon is denied because it falls outside hours.",
+   "where": "whole page"
+  },
+  "PROSE-PROMO": {
+   "verdict": "pass",
+   "note": "No \"no bad season\" style absolute; \"Balloons fly in every month\" is a plain availability fact.",
+   "where": "whole page"
+  },
+  "PROSE-EVENTVERB": {
+   "verdict": "pass",
+   "note": "\"whether a holiday falls on it\" is plain dated English; no \"visit lands/sits\" wording.",
+   "where": "box, body"
+  },
+  "PROSE-FLOURISH": {
+   "verdict": "pass",
+   "note": "No personification or colour image standing in for a consequence; \"thick fog keeps the balloons on the ground\" is literal.",
+   "where": "#winter"
+  },
+  "SEAS-GENERALWINDOW": {
+   "verdict": "pass",
+   "note": "Year-round operation and the page's own best month are stated as two separate claims.",
+   "where": "deck, box"
+  },
+  "SCOPE-UNIVERSAL": {
+   "verdict": "pass",
+   "note": "\"Some operators move their start with the sun\" and \"usually between\" keep scope.",
+   "where": "#sunrise"
+  },
+  "PROSE-STACK": {
+   "verdict": "pass",
+   "note": "The November sentence now draws on two places (Maquixco dawns and rain, airport fog); the visitor clause is gone.",
+   "where": "box paragraph 3"
+  },
+  "SCOPE-ROW": {
+   "verdict": "pass",
+   "note": "Each row answers one question (best, alternative, season, when to book, what to check).",
+   "where": "decision list"
+  },
+  "MEAS-BASELINE": {
+   "verdict": "pass",
+   "note": "query_family (five queries) and lanes (box CTA, checker CTA, availability card, alternatives grid) are now frozen with the metrics.",
+   "where": "data/baseline"
+  },
+  "MEAS-FREEZE": {
+   "verdict": "na",
+   "note": "Not yet deployed; no read window has started.",
+   "where": "record"
+  },
+  "SEAS-SHAREDSUPER": {
+   "verdict": "pass",
+   "note": "Row is now \"Dry, if you can take the coldest dawns\". Doubtful: \"coldest dawns of the year\" holds for both on the hill station, not on the old valley record (February 2.0 is colder than December 2.5).",
+   "where": "December-January row and box"
+  },
+  "SEAS-ABSENTEDGE": {
+   "verdict": "pass",
+   "note": "\"the rains have not started\" for March matches 3.4 rain days; April's rise is stated next.",
+   "where": "#march"
+  },
+  "PROSE-DRAMATISE": {
+   "verdict": "pass",
+   "note": "No ruin/spoil/destroy verbs; \"ground every balloon\" is the literal aviation sense.",
+   "where": "whole page"
+  },
+  "HON-NUISANCEABSOLUTE": {
+   "verdict": "pass",
+   "note": "April fog is \"none recorded\" and May-June \"very rare\", not \"no fog at all\".",
+   "where": "table"
+  },
+  "HON-MOSTCOUNT": {
+   "verdict": "pass",
+   "note": "\"where most of the balloons take off\" rests on the ledger's official figure of about 90% (single source); \"most rain falls in the afternoon\" is a forecast-pattern statement.",
+   "where": "#date-checker"
+  },
+  "SEAS-PRACTICALWINDOW": {
+   "verdict": "pass",
+   "note": "Windows are practical months (March; May to October), not physical envelopes.",
+   "where": "box, decision list"
+  },
+  "ANS-IRRELEVANTCOST": {
+   "verdict": "pass",
+   "note": "Costs attached to rows (crowds, cold, fog) bear on the flight morning or the bundled visit.",
+   "where": "decision list"
+  },
+  "SCOPE-ROWHAZARD": {
+   "verdict": "na",
+   "note": "No row carries a safety hazard for an activity the page does not cover.",
+   "where": "decision list"
+  },
+  "PANEL-BRIEFFULL": {
+   "verdict": "pass",
+   "note": "Brief now states We Fly's November-February ranking and why it is not used, the November 2025 outlier, the earlier charges, station gaps and the absent cancellation rate.",
+   "where": "scratchpad/mcbr_judge_prompt.md"
+  },
+  "SEAS-SPLITTERSE": {
+   "verdict": "pass",
+   "note": "All four values are bare: March, March, February, sunrise.",
+   "where": "record verdict_split"
+  },
+  "SRC-DRIFT": {
+   "verdict": "pass",
+   "note": "SMN, We Fly season and news sources read 2026-12-22. Doubtful: INAH fee and the mud review were read 2026-10-25, not on publish day.",
+   "where": "record sources"
+  },
+  "STR-STATPLACE": {
+   "verdict": "pass",
+   "note": "Section openers say what changes; the specialist fog shares are in the table.",
+   "where": "#winter, #rainy-season"
+  },
+  "STR-PLAINLABEL": {
+   "verdict": "pass",
+   "note": "Bar label now reads \"Visitors at the ruins\", legend \"Visitor bar\".",
+   "where": "month strip"
+  },
+  "PROSE-HAZARDNAME": {
+   "verdict": "pass",
+   "note": "Hazards are named (strong wind, fog, rain) with effect; no \"bad weather\" filler.",
+   "where": "deck, #wind-fog"
+  },
+  "PROSE-NOGATEBEND": {
+   "verdict": "pass",
+   "note": "New wording reads as traveller language; no word looks inserted for a checker.",
+   "where": "box, decision list"
+  },
+  "AVAIL-MECHANISM": {
+   "verdict": "na",
+   "note": "No year-stamped closure count; flights run all year.",
+   "where": "front surfaces"
+  },
+  "HON-CAUSEEVIDENCE": {
+   "verdict": "pass",
+   "note": "Wind, fog and rain are all published cancellation triggers (GA-MX terms, ledger lines 57 and 135).",
+   "where": "deck"
+  },
+  "ADVICE-SEASONREASON": {
+   "verdict": "pass",
+   "note": "The spare-morning advice has a reason that holds all year (wind can ground balloons even in the dry season).",
+   "where": "box last paragraph"
+  },
+  "SWEEP-DATALANG": {
+   "verdict": "pass",
+   "note": "Now \"has far less rain\"; site is English only.",
+   "where": "data/faq.yaml:21"
+  },
+  "PROSE-SWEEPREGISTER": {
+   "verdict": "pass",
+   "note": "The repeated spare-morning advice is worded differently (box, row, body, FAQ); no one connective copied across surfaces.",
+   "where": "whole page"
+  },
+  "ANS-CLARITYFIRST": {
+   "verdict": "pass",
+   "note": "230 words; re-read the shortened \"keep a later one free in case you need it\": \"one\" and \"it\" both point to the morning.",
+   "where": "box"
+  },
+  "INTRO-SAMENESS": {
+   "verdict": "pass",
+   "note": "The opening gives the verdict; it does not labor that the flight is the same all year.",
+   "where": "deck"
+  },
+  "ANS-TRADEOFF": {
+   "verdict": "pass",
+   "note": "March, February and April are named with their costs in the same paragraph or clause.",
+   "where": "box paragraphs 2-3, #march"
+  },
+  "DATA-BANDBOUNDARY": {
+   "verdict": "pass",
+   "note": "May to October and November to April meet without overlap or a one-day gap.",
+   "where": "#rainy-season"
+  },
+  "SEAS-AUTHORITYREASON": {
+   "verdict": "na",
+   "note": "No authority publishes a monthly programme or reason for balloon months, and the page draws no silence-based inference.",
+   "where": "record"
+  },
+  "AVAIL-FEEEXCEPTION": {
+   "verdict": "pass",
+   "note": "Free Sunday entry names who still pays (\"other visitors pay the normal MX$210\") in the same sentence.",
+   "where": "#crowds"
+  },
+  "ADVICE-CHANNELSCOPE": {
+   "verdict": "pass",
+   "note": "\"first or second morning of your stay\" holds wherever the reader stays.",
+   "where": "box last paragraph"
+  },
+  "TITLE-FACETEVIDENCE": {
+   "verdict": "pass",
+   "note": "\"Month by Month\" is evidenced by the 12-month strip and table.",
+   "where": "title"
+  },
+  "OWNER-SOURCECLASS": {
+   "verdict": "na",
+   "note": "Checked for a reviewer conclusion backed by a source class the page had refused (operator success rates, gust figures): no owner review exists, and neither refused class was brought in by the edits; success rates are still not printed.",
+   "where": "record owner_reviews, factors_not_ranked"
+  },
+  "PROSE-CLEFTREACH": {
+   "verdict": "pass",
+   "note": "No phrase was removed for being a cleft, so there is no repair to re-check; existing clefts are charged under PROSE-VOICE.",
+   "where": "judge history and record"
+  },
+  "DATA-DROPPEDSERIES": {
+   "verdict": "pass",
+   "note": "Monthly millimetres were replaced by rain days; the surviving comparisons (December vs July graphic, dry season) are supported by both.",
+   "where": "rain figures"
+  },
+  "PROSE-REVIEWERSHORTER": {
+   "verdict": "pass",
+   "note": "Counted the adopted audit replacements: the wind sentence went from \"A dry month has fewer rainy days, but the weather that morning decides whether you fly\" (17 words) to \"Even in a dry month, the weather that morning decides whether you fly\" (13), dropping a true-by-definition clause; the winter sentence lost the 4-word lead \"The cold differs more\"; \"Driest\" became \"Dry\" at equal length. In each case the longer form was carrying filler or an overclaim, and none of the cuts removed a hedge or a noun.",
+   "where": "#wind-fog, #winter, December-January row"
+  },
+  "SELF-ECHO": {
+   "verdict": "pass",
+   "note": "The box sentence now agrees with the table (January 4°C, February 5°C, March 7°C); duration and Fahrenheit conflicts stay fixed.",
+   "where": "box paragraph 1 against the table and strip"
+  },
+  "SWEEP-WORDNOTPHRASE": {
+   "verdict": "pass",
+   "note": "\"steadi\" grep is clean and site_sweep.fixed records the pages reworded.",
+   "where": "content, data"
+  },
+  "GEO-PRODUCTPLACE": {
+   "verdict": "pass",
+   "note": "The front figure says the launch fields are usually colder and #winter gives the 2-4°C record. Doubtful: the month strip and table lows carry no station label.",
+   "where": "figure strip, #winter"
+  },
+  "GEO-UNITRANK": {
+   "verdict": "pass",
+   "note": "The row rests on the Maquixco dawn low; airport fog appears only as context with its unit named.",
+   "where": "November row"
+  },
+  "GEO-BAREPLACE": {
+   "verdict": "pass",
+   "note": "\"the valley\", \"the pyramids\", \"the ruins\" each refer to one place; figures name Maquixco, San Martín or the airport where it matters.",
+   "where": "whole page"
+  },
+  "EV-BOTHSIDES": {
+   "verdict": "pass",
+   "note": "Each comparative (drier, quieter, more fog, less fog) has figures for both months.",
+   "where": "box, #winter"
+  },
+  "EV-KEEPHEDGE": {
+   "verdict": "pass",
+   "note": "\"most rain falls later in the day\" keeps \"most\"; body keeps \"usually comes in the afternoon or evening\"; \"We Fly ... suggests\" intact.",
+   "where": "box paragraph 4, FAQ"
+  },
+  "EV-OPERATORPAGE": {
+   "verdict": "pass",
+   "note": "We Fly advice is from its own FAQ; Volare breakfast and Amigo schedules are product facts from their listings, not secondary write-ups.",
+   "where": "FAQ, #which-flight"
+  },
+  "EV-ADVICEPREMISE": {
+   "verdict": "pass",
+   "note": "Spare-morning advice states its premise (wind can ground every balloon), documented by February 1, 2026.",
+   "where": "box last paragraph"
+  },
+  "BUILD-FIXATSOURCE": {
+   "verdict": "pass",
+   "note": "Page is built from content and data files; rendered text matches the source, so fixes belong in the .md, months.yaml and templates.",
+   "where": "Hugo source"
+  },
+  "PANEL-RECONCILE": {
+   "verdict": "pass",
+   "note": "Round 1 had one charge; it was acted on, not pasted as a judge rewrite, and a new panel ran.",
+   "where": "judge history"
+  },
+  "ANS-WEAKESTREASON": {
+   "verdict": "pass",
+   "note": "FAQ and meta now put milder dawns before the rain days, matching box paragraph 2.",
+   "where": "FAQ answer 1, meta description, box"
+  },
+  "DATA-SAMPLEORDER": {
+   "verdict": "pass",
+   "note": "Busiest and quietest come from full 12-month series; no superlative rests on a two-member sample.",
+   "where": "#crowds, #winter"
+  },
+  "DATA-RIVALSERIES": {
+   "verdict": "pass",
+   "note": "Prose above the graphic now says \"An older record from the launch area\", and the alt says older station record; no other millimetre series is printed on the page.",
+   "where": "#rainy-season graphic"
+  },
+  "TITLE-SEARCHWORD": {
+   "verdict": "pass",
+   "note": "\"Best Time for a Teotihuacán Balloon Ride (Month by Month)\" uses the search phrasing.",
+   "where": "title"
+  },
+  "PROSE-CONDITIONADJ": {
+   "verdict": "pass",
+   "note": "Costs are things that happen (showers, fog, cancellation), not \"unsettled\" or \"variable\".",
+   "where": "box"
+  },
+  "EDIT-COMPRESSSCOPE": {
+   "verdict": "na",
+   "note": "No compression review has been requested.",
+   "where": "record"
+  },
+  "REVIEW-VERBATIM": {
+   "verdict": "pass",
+   "note": "The record now logs the audit rounds and panel round 3 with what changed and why; the three lines that brought faults are repaired.",
+   "where": "record rewrites"
+  },
+  "DEV-THRESHOLDCOPY": {
+   "verdict": "pass",
+   "note": "Flags at wind 15 km/h, fog 30% and rain 0.5 mm produce labels consistent with the prose; no prose value was reframed against them.",
+   "where": "device script"
+  }
+ }
+}

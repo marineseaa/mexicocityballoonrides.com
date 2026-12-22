@@ -1,129 +1,186 @@
 ---
 title: "Best Time for a Teotihuacán Balloon Ride (Month by Month)"
-h1: "Best Time for a Teotihuacán Balloon Ride: Months, Sunrise and Weather"
+h1: "Best Time for a Teotihuacán Balloon Ride: Month by Month"
 navTitle: "Best time to fly"
-description: "November to April is the dry season for Teotihuacán balloon flights. Monthly rain and dawn temperatures from SMN, sunrise times, weekends and when to book."
-deck: "December averages 8 mm of rain at San Martín de las Pirámides and July 120 mm. Here is how the months, the dawn cold and the sunrise times compare."
+description: "March is the best month for a Teotihuacán balloon ride: milder dawns than midwinter and only about 3 days with rain. Fog, wind, crowds and a date checker."
 cardTag: "Planning"
-cardMeta: "Months, sunrise, weather · 7 min read"
+cardMeta: "Months, sunrise, weather · date checker"
 keywords:
   - "best time teotihuacan balloon ride"
   - "best month hot air balloon teotihuacan"
   - "teotihuacan balloon rainy season"
   - "teotihuacan balloon sunrise time"
-  - "teotihuacan weather december balloon"
+  - "teotihuacan weather by month"
 type: "guides"
+layout: besttime
 date: 2026-10-25
-featuredTourId: "171986P1"
+dateModified: "December 2026"
+dateModifiedISO: "2026-12-22"
+featuredTourId: "357659P1"
+ctaTour: "357659P1"
+ctaLabel: "Check balloon flight dates"
 ogImage: "/images/best-time-teotihuacan-balloon-ride-hook.webp"
 cardImage: "/images/best-time-teotihuacan-balloon-ride-hook.webp"
+autoWidgetAfterSections: 2
+availabilityHeading: "Check dates for a Teotihuacán balloon flight"
+availabilityIntro: "Viaja Teotihuacan sells the flight on its own, or with Mexico City hotel transport and breakfast in a cave. Choose your date to see what is open."
+autoWidgetIntro: "Other balloon flights over Teotihuacán, with different breakfasts, pickups and group sizes."
+ctaTitle: "Pick your morning"
+ctaBody: "Balloons fly all year. Book an early morning in your stay, so a weather cancellation still leaves you time."
+ctaButton: "Check Availability"
+toc:
+  - { id: "date-checker", label: "Check your date" }
+  - { id: "march", label: "Why March" }
+  - { id: "winter", label: "November to February" }
+  - { id: "rainy-season", label: "Rainy season" }
+  - { id: "month-by-month", label: "Month by month" }
+  - { id: "wind-fog", label: "Wind and fog" }
+  - { id: "crowds", label: "Crowds and holidays" }
+  - { id: "which-flight", label: "Which flight" }
+deck:
+  - "March is the best overall month for a hot air balloon ride at Teotihuacán, when dawns are milder than in midwinter and rain is still uncommon. You lift off around sunrise and drift over farmland and, when the wind allows, the ancient city. Flights run in every month, but strong wind, fog or rain at dawn can call one off at any time of year."
+  - "If your dates are fixed, [check the usual rain, the dawn temperature, the sunrise and any holiday for your morning](#check-dates)."
+answer:
+  - "Teotihuacán balloon rides are available year-round, although wind, fog or rain can cancel a flight on the day. You fly around sunrise for up to about an hour, and many packages add breakfast and time at the pyramids. Rain is uncommon from November to March, and dawns are noticeably milder by March."
+  - "If your dates are flexible, March is the best overall month for a first flight. Dawns are milder than from December to February, and it still rains on only about 3 days. It is also the busiest month at the pyramids, especially around the spring equinox on March 20 or 21, so choose a weekday early in the month."
+  - "February is a close second: a little drier and quieter at the pyramids, but with colder dawns. November has similar rain to March, but cooler dawns. December and January are dry, with the coldest dawns of the year. All three have more fog than March at the nearest airport. April is milder but has more showers."
+  - "May to October is the rainy season. Most rain falls later in the day, after the balloons have landed, but a wet or foggy dawn can still stop a flight."
+  - "Strong wind can ground every balloon in the valley, even in the dry season. Book for the first or second morning of your stay and keep a later one free in case you need it."
+decide:
+  - label: "Best overall, but busy at the pyramids"
+    answer: "March"
+  - label: "Drier and quieter than March, but colder"
+    answer: "February"
+  - label: "Little rain, if you can take cooler dawns"
+    answer: "November"
+  - label: "Dry, if you can take the coldest dawns"
+    answer: "December and January"
+  - label: "Milder dawns, but more showers"
+    answer: "April"
+  - label: "Rainy season; keep a spare morning"
+    answer: "May to October"
+  - label: "When to book it in your trip"
+    answer: "Your first or second morning"
+  - label: "Checks the evening before"
+    answer: "Wind · fog · rain · cold"
+figures:
+  - { value: "About 3", label: "days with rain near Teotihuacán in an average March, against about 14 in July" }
+  - { value: "About 7°C (45°F)", label: "average March low in the hills to the north, against about 4°C (39°F) in January; the launch fields are usually colder" }
+faq:
+  - q: "What is the best month for a Teotihuacán balloon ride?"
+    a: "March is the best overall month: dawns are milder than in midwinter, and it rains on only about 3 days. February is a close second, a little drier and quieter but colder, and November has similar rain with cooler dawns. The pyramids are busiest in March, so choose a weekday in the first two weeks."
+  - q: "Can you fly in a balloon at Teotihuacán in the rainy season?"
+    a: "Yes. Flights run from May to October, and most of the rain falls in the afternoon or evening, after the balloons have landed. A wet, foggy or windy dawn can still cancel a flight, so keep another morning free."
+  - q: "What time is sunrise at Teotihuacán?"
+    a: "From about 5:55 a.m. in June to about 7:10 a.m. in January. In mid-March it is about 6:45 a.m. The clocks do not change during the year. Your operator sets the meeting time, usually well before sunrise."
+  - q: "How cold is it at dawn?"
+    a: "Close to freezing on many midwinter mornings, so wear a warm jacket, a hat and gloves from December to February. March is usually a little milder, though still cold enough for a jacket. From May to September the average low in the hills nearby is about 9°C (48°F), when a sweater and a light jacket are usually enough."
+  - q: "Should you book a weekday or a weekend?"
+    a: "A weekday, if you plan to visit the pyramids after the flight. Entry on Sundays is free for Mexican citizens and residents, so more local visitors may come. We Fly, one of the operators, suggests booking one or two weeks ahead for weekends, and at least a month ahead for long weekends and Valentine’s Day."
 ---
 
-<img class="hook-image" src="/images/best-time-teotihuacan-balloon-ride-hook.webp" alt="Average December rainfall of 8 mm against 120 mm in July at San Martín de las Pirámides, from SMN station data" width="1200" height="630">
+## Check your date {#date-checker}
 
-The best time for a Teotihuacán balloon ride is the dry season, November to April, when every month averages under about 31 mm of rain at the San Martín de las Pirámides weather station. December to February are the driest and the coldest: dawn lows average about 2 °C, so dress for frost. Fly on a weekday early in your trip, so that a weather cancellation can move to another morning before you leave Mexico City.
+Pick your morning to see the sunrise time and any Mexican holiday. For dates covered by the latest forecast, the card also shows wind, rain and the dawn low at San Martín de las Pirámides, where most of the balloons take off. For later dates it shows how often it rains in that month and the average overnight low.
 
-<!--more-->
+{{< besttime-device >}}
 
-## Dry season or rainy season: what the records show
+## Why March is the best month {#march}
 
-Mexico's national weather service, the SMN, kept a station at San Martín de las Pirámides, the municipality where most balloons take off, at about 2,300 m. Its monthly averages are an old record, roughly 1969 to 1988, but the neighboring Acolman station, still operating, shows the same shape. The valley has a long dry season and a summer rainy season.
+By March the coldest mornings are usually over and the rains have not started. Mexico's national weather service counts [about 3 days with rain in an average March](https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt) at Maquixco, a village in the hills about 10 km (6 miles) north of the pyramids. April has about 6, and the number keeps climbing until July.
 
-From November to April, average rainfall stays low: 12.5 mm in November, 8.1 mm in December, 9.4 mm in January, 6.5 mm in February, 19.5 mm in March and 30.9 mm in April. Then it climbs fast. May averages 73.1 mm, June 106.4 mm, July 120.4 mm and August 110.5 mm, before September (69.0 mm) and October (46.1 mm) fall back. At Acolman September is wetter, at 112.7 mm, so treat September as a full rainy-season month.
+Dawn is easier too. The average overnight low there is about 7°C (45°F) in March, against 4°C (39°F) in December and January. You will still want a jacket on the launch field, but you can take it off by breakfast. Fog is also rare: at the nearest airport, only about 1 morning in 40 was foggy in March, against about 1 in 7 in November.
 
-The balloon operators say the same thing in their own words. We Fly Teotihuacan describes the dry season, roughly November to April, as bringing the clearest skies and the most reliable launches.
+<figure><img src="/images/balloon-above-pyramid-of-the-moon-avenue-of-the-dead.webp" alt="A yellow and white hot air balloon in a clear blue sky above the Pyramid of the Moon, with dry golden fields and hills behind" width="1200" height="663" loading="lazy" decoding="async"></figure>
 
-Rain does not rule out the rainy season. Weather reports for the Valley of Mexico, relaying the SMN, describe the summer rain as mostly afternoon and evening storms, and balloons fly at dawn. We Fly says summer mornings are often fine, while a rainy dawn can ground the flights. No one publishes cancellation rates by month. The dry season gives you better odds, and a summer flight is a reasonable gamble if you have a spare morning.
+March is also the busiest month at the archaeological zone, and [thousands of people come for the spring equinox](https://www.inah.gob.mx/boletines/mas-de-192-000-visitantes-disfrutaron-nuestro-patrimonio-arqueologico-este-equinoccio-de-primavera-2025). In 2027 the equinox weekend is March 20 and 21, and Holy Week follows straight after, until Easter Sunday on March 28. A weekday in the first two weeks avoids both.
 
-Wind is the other factor, and it is not confined to summer. Winter cold fronts bring strong gusts. On 1 February 2026 the operators cancelled every flight in the valley because of cold front number 32.
+April is a good choice if you feel the cold more than you mind a shower. Overnight lows average about 9°C (48°F) and the afternoons are the warmest of the year, at about 27°C (81°F).
 
-## How cold the dawn is, month by month
+If the rest of your trip already sets your dates, keep them. Balloons fly in every month, so put your effort into choosing the morning.
 
-The flight happens at the coldest moment of the day, in open country at about 2,300 m. The SMN station's average minimum temperatures, which are night-to-dawn lows, run from 1.7 °C in January and 2.0 °C in February to 3.7 °C in March, 5.9 °C in April, and 8.5 to 9.0 °C from May to September. October averages 6.5 °C, November 3.9 °C and December 2.5 °C.
+## November to February: dry, cold and sometimes foggy {#winter}
 
-Those are averages. In December, January and February the average of each year's lowest reading is below zero, about minus 2 to minus 3 °C at the two stations, and the record lows are minus 8 or minus 9 °C. Frost on the launch field is possible in midwinter. Our [December and January planning guide](/guides/teotihuacan-balloon-ride-december-january/) covers the winter dawns, sunrise times and the Christmas and New Year dates.
+These four months get little rain: about 3 days in November, 1 in December and 2 each in January and February. November is a little cooler than March, while December and January have the coldest dawns of the year.
 
-The afternoons are another climate. Average highs at San Martín de las Pirámides are 24 to 29 °C year round, warmest in April and May, although the Acolman station reads several degrees cooler, so take the figures as a range. A December morning can start near freezing in the basket and finish in strong sun at the ruins. Dress in layers you can carry, and see our guide on [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/). INAH, which runs the archaeological zone, recommends a hat, sunscreen and water for the site.
+Dress for a colder morning than the averages suggest. Cold air sinks to the valley floor at night, and an older record kept at San Martín de las Pirámides, down among the launch fields, shows average lows of about 2 to 4°C (36 to 39°F) from December to March, with frost possible in midwinter. Our guide to [what to wear](/guides/what-to-wear-teotihuacan-balloon-ride/) has a full packing list, and there is a separate guide to [flying in December and January](/guides/teotihuacan-balloon-ride-december-january/).
 
-{{< tour-link tour="171986P1" >}}Volare{{< /tour-link >}} serves its Mexican breakfast at the balloon port after the flight, which helps on a cold morning. Several of the other flights we review take you to a cave restaurant, where the air stays cool.
+<figure><img src="/images/teotihuacan-balloons-sunrise-valley.webp" alt="Balloons over the Teotihuacán valley at sunrise, with a thin layer of mist lying over the trees and houses" width="1200" height="663" loading="lazy" decoding="async"></figure>
 
-## The year at a glance
+A thin mist can make a beautiful sunrise from the air, but thick fog keeps the balloons on the ground. At the nearest airport, foggy mornings are most common from October to December and become less frequent by February.
 
-| Month | Avg rain (SMP) | Avg dawn low (SMP) | Sunrise (computed) | Notes |
-|---|---|---|---|---|
-| January | 9.4 mm | 1.7 °C | about 7:05 to 7:13 | Driest stretch; frost possible; cold fronts |
-| February | 6.5 mm | 2.0 °C | | Driest month; all flights cancelled 1 Feb 2026 (cold front) |
-| March | 19.5 mm | 3.7 °C | 6:38 (21 March) | Dry; spring equinox crowds at the zone |
-| April | 30.9 mm | 5.9 °C | | Dry; warmest afternoons |
-| May | 73.1 mm | 8.5 °C | | Rain starts mid-May |
-| June | 106.4 mm | 9.0 °C | 5:57 (21 June) | Rainy season; earliest sunrise |
-| July | 120.4 mm | 8.8 °C | | Wettest month |
-| August | 110.5 mm | 8.6 °C | | Rainy season |
-| September | 69.0 mm | 8.4 °C | 6:24 (22 September) | Wet at Acolman (112.7 mm) |
-| October | 46.1 mm | 6.5 °C | 6:33 (25 October) | Rains easing |
-| November | 12.5 mm | 3.9 °C | | Dry season begins |
-| December | 8.1 mm | 2.5 °C | 6:53 (1 Dec), 7:05 (21 Dec) | Dry and cold |
+February is the pick of these four months. It has little rain, less fog than the three before it, and fewer people at the pyramids than January or March. The exceptions are the Constitution Day weekend, January 30 to February 1 in 2027, and Valentine's Day, when balloon flights are in demand.
 
-Rain and temperature are SMN monthly averages for the San Martín de las Pirámides station (SMP). Sunrise times are calculated for Teotihuacán's coordinates in local time, which is UTC-6 all year because Mexico abolished daylight saving time in 2022 (outside some northern border areas).
+## Rainy season: May to October {#rainy-season}
 
-## Sunrise times and what they mean for your alarm
+The rainy months bring mild dawns, a green valley and, in September, the quietest ruins of the year. Rain builds through May, and from June to September it falls on about 12 to 14 days a month. Summer rain in the Valley of Mexico usually comes in the afternoon or evening, and the balloons are down by breakfast time. An older record from the launch area, below, shows how far July is from December.
 
-Balloons lift off at first light, so your start time follows the sun. In late December sunrise at Teotihuacán is about 7:05, with civil twilight from 6:41. On 21 March it is 6:38, on 22 September 6:24 and on 21 June 5:57, with twilight from 5:33. On 25 October 2026 the sun rose at 6:33. Operators' published launch windows are in our guide to [sunrise balloon ride times](/guides/teotihuacan-sunrise-hot-air-balloon-ride/).
+<img class="hook-image" src="/images/best-time-teotihuacan-balloon-ride-hook.webp" alt="Average rainfall at San Martín de las Pirámides: 8 mm in December against 120 mm in July, from the older station record" width="1200" height="630" loading="lazy">
 
-You would expect winter pickups to be later than summer ones, and some operators do change their hours: Amigo Tours' GetYourGuide listing says start times vary by season, with separate schedules for October to March and April to September. Others publish one check-in time year round, such as 5:30 a.m. at We Fly's reception or 5:40 a.m. on the Fly Teotihuacan listing. The exact time comes in the confirmation message the day before. Our [what to expect guide](/guides/what-to-expect-teotihuacan-balloon-ride/) goes through the morning hour by hour.
+The ground can be soft after a wet night. One traveler who flew in October 2026 wrote of cars stuck in the mud after landing, so wear shoes you do not mind getting dirty.
 
-## Weekdays, weekends and holidays
+Keep a spare morning in this season. A shower at dawn, low cloud or fog can stop the flights, and the forecast can change overnight. These months suit travelers with a second morning free, or anyone who wants quieter ruins in September.
 
-There are no published figures on how many balloons fly on a weekday against a Saturday, and listing prices move with the date and the season. Two calendar facts at the archaeological zone are worth knowing, though, because most packages end there.
+## Teotihuacán weather month by month {#month-by-month}
 
-- Sundays: entry is free for Mexican nationals and foreign residents with ID, so the zone may be busier with local visitors. Foreign tourists without residency still pay MX$210.
-- The spring equinox, around 21 March: INAH runs a special operation for the crowds, with a list of banned items, parking that closes when full and, in 2026, the site museums closed for the weekend.
+Balloons lift off around sunrise, so the low matters more for your clothes than the high. You will feel the high later, if you walk around the pyramids. These are long-term averages, not a forecast, and any single morning can be colder or wetter.
 
-If your dates are flexible and you want a quieter zone after the flight, avoid Sundays and the equinox weekend.
+{{< month-strip notitle="true" >}}
 
-## Why to book early in your trip
+The next table shows how the early mornings compare. The fog column comes from hourly weather reports between 6 and 8 a.m. at Felipe Ángeles airport, about 20 km (12 miles) west of the pyramids, from 2022 to 2026. The launch fields can be clearer or foggier than the airport on the same morning.
 
-The pilot, and since 2026 an AFAC commission on site each morning, decides whether conditions allow a flight. If they do not, operators such as We Fly and Globos Aerostáticos Teotihuacán move you to another morning at no cost, and refund terms vary from company to company. A rescheduled flight only helps if you are still in Mexico City.
+| Month | Foggy mornings at the airport | Days with rain (about) | Average overnight low |
+| --- | --- | --- | --- |
+| January | about 1 in 9 | 2 | 4°C (39°F) |
+| February | about 1 in 16 | 2 | 5°C (41°F) |
+| March | about 1 in 40 | 3 | 7°C (45°F) |
+| April | none recorded | 6 | 9°C (48°F) |
+| May | very rare | 9 | 9°C (48°F) |
+| June | very rare | 12 | 10°C (50°F) |
+| July | about 1 in 11 | 14 | 9°C (48°F) |
+| August | about 1 in 10 | 13 | 9°C (48°F) |
+| September | about 1 in 19 | 13 | 9°C (48°F) |
+| October | about 1 in 6 | 7 | 7°C (45°F) |
+| November | about 1 in 7 | 3 | 5°C (41°F) |
+| December | about 1 in 7 | 1 | 4°C (39°F) |
 
-So book your flight for your first or second morning, and leave at least one free morning later in the stay. On Viator, listings marked free cancellation can be cancelled for a full refund up to 24 hours before the start time, which gives you a second exit if the forecast looks poor. Our [weather and cancellations guide](/guides/teotihuacan-balloon-weather-cancellations/) explains each operator's policy, and our [comparison of the best flights](/best-teotihuacan-balloon-rides/) helps you choose one.
+## Wind, fog and cancellations {#wind-fog}
 
-## Frequently asked questions
+Even in a dry month, the weather that morning decides whether you fly. Balloons need light, steady wind, and winter cold fronts can bring gusts to a valley with no rain in sight. On February 1, 2026, [operators canceled every flight](https://www.eluniversal.com.mx/metropoli/suspenden-vuelos-en-globo-en-teotihuacan-frente-frio-32-provoca-vientos-peligrosos/) because of strong wind behind a cold front.
 
-### What is the best month for a Teotihuacán balloon ride?
+No independent record shows how many flights are canceled in each month. Operators quote success rates, but they count their own flights, so treat them as a guide.
 
-February is the driest month on the SMN record, at 6.5 mm, with December and January close behind. November to April as a whole is the dry season. The trade-off is cold: dawn lows average about 2 °C in midwinter.
+<figure><img src="/images/teotihuacan-balloons-morning-haze-over-zone.webp" alt="Hot air balloons above green fields and low morning mist beside the Ciudadela at Teotihuacán" width="1200" height="663" loading="lazy" decoding="async"></figure>
 
-### Can you fly in the rainy season?
+The evening before, look up San Martín de las Pirámides in the [national weather service forecast](https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios) and read any message from your operator. If your flight is called off, ask for the next free morning. What you are offered depends on the company and on where you booked, so read our guide to [weather cancellations and refunds](/guides/teotihuacan-balloon-weather-cancellations/) before you pay.
 
-Yes. Flights run all year when conditions allow. Summer rain in the Valley of Mexico usually falls in the afternoon and evening, while a wet or very windy dawn grounds the balloons. Keep a backup morning.
+## Sunrise and your pickup time {#sunrise}
 
-### What time is sunrise at Teotihuacán?
+The sun rises at about 7:10 a.m. in mid-January, 6:45 in mid-March and 5:55 in mid-June. Mexico City no longer changes its clocks, so those times hold every year.
 
-About 7:05 in late December, 6:38 at the March equinox, 5:57 in late June and 6:33 in late October, local time. Mexico City stays on UTC-6 all year.
+A summer flight can therefore mean an even earlier alarm. Some operators move their start with the sun: {{< tour-link tour="696822" >}}Amigo Tours{{< /tour-link >}} has one schedule for October to March and another for April to September. Hotel pickups in Mexico City are usually between about 4:00 and 5:40 a.m., confirmed the day before. Our guide to [sunrise flights](/guides/teotihuacan-sunrise-hot-air-balloon-ride/) covers the launch times.
 
-### How cold is it at dawn?
+## Crowds and holidays {#crowds}
 
-Average lows are about 2 to 4 °C from December to March, about 6 °C in April and October, and 8 to 9 °C from May to September. Frost is possible in winter.
+The month makes little difference to how many people share your basket. It does change how busy the pyramids are when you walk around them afterward. [Visitor counts from INAH](https://datos.inah.gob.mx/datos-abiertos/visitantes-zonas-arqueologicas), which runs the site, are highest in March and lowest in September. November can be busy too, and in 2025 it was busier than March.
 
-### Is it busier at weekends?
+These dates are likely to be busier than usual in 2027:
 
-There is no published data on balloon numbers by day. At the archaeological zone, Sundays draw more Mexican visitors because entry is free for nationals and residents.
+- **January 30 to February 1:** Constitution Day weekend
+- **February 14:** Valentine's Day, for balloon flights
+- **March 13 to 15:** Benito Juárez weekend
+- **March 20 to 28:** spring equinox and Holy Week
+- **November 13 to 15:** Revolution Day weekend
+- **December 24 to January 2:** Christmas and New Year
 
-<!-- GK-AUDIT: best-time-teotihuacan-balloon-ride
-Rainfall SMP Jan 9.4 ... Dec 8.1; Acolman Sep 112.7; dry Nov-Apr under ~31 mm; station 15097 altitude 2306 m, record ~1969-1988, suspended; Acolman operating: ledger s6 (SMN mes15097/mes15263).
-~90% of balloons take off from SMP: ledger s1 (Posta) - phrased "where most balloons take off".
-Mean minima SMP (all months); extreme minima averages below 0 Dec-Feb (-1.9/-2.7/-2.1 SMP; -2.4/-3.2/-1.5 Acolman); absolute lows -8/-9: ledger s6.
-Mean max SMP 24-29.2; Acolman cooler, conflicting: ledger s6.
-Afternoon/evening rain pattern Valley of Mexico, rain from mid-May: ledger s6 (press relaying SMN).
-WeFly dry season quote, summer mornings often fine, rainy dawn grounds: ledger s6.
-No monthly cancellation stats: ledger s6 (UNVERIFIED, so not given).
-1 Feb 2026 cold front 32 cancellation: ledger s3/s6.
-Sunrise 21 Dec 07:05 (twilight 06:41), 1 Dec 06:53, 21 Mar 06:38, 21 Jun 05:57 (twilight 05:33), 22 Sep 06:24, 25 Oct 06:33; late Dec-mid Jan 7:05-7:13: ledger s2, s15 (computed).
-UTC-6, DST abolished 2022, northern border exceptions: ledger s15.
-Seasonal schedules Oct-Mar / Apr-Sep: offers JSON 696822 goodToKnow. WeFly check-in 5:30: ledger s2. Fly Teotihuacan 5:40: digest 1432828.
-Volare breakfast at balloon port: digest 171986P1. Cave cool: ledger s9.
-INAH hat/sunscreen/water: ledger s5.
-Free Sundays nationals/residents; MX$210 foreigners: ledger s5. Equinox operation, banned items, parking closes when full, museums closed equinox weekend 2026: ledger s5, s13.
-AFAC commission decides if weather allows flights, daily presence: ledger s4a. Pilot decides: ledger s2 (GA-MX).
-WeFly/GA-MX reschedule free: ledger s7. Viator 24 h: ledger s7.
-Not sourced, so not stated: weekday vs weekend balloon numbers (page says no data); holiday-period demand. -->
+The archaeological zone opens at 8 a.m., and you can go straight in after breakfast, while the paths are still cool. On Sundays entry is free for Mexican citizens and residents, and other visitors pay the normal MX$210.
+
+## Which balloon flight suits your dates {#which-flight}
+
+In the cold months, a package with hotel transport and an indoor breakfast makes the early start easier. {{< tour-link tour="357659P1" >}}Viaja Teotihuacan's flight{{< /tour-link >}} offers both, or the flight alone if you have a car, and it has the most reviews of any balloon ride we cover: 4.9 out of 5 from more than 8,000 travelers.
+
+Only some packages include time at the archaeological zone, and whether your balloon passes near the pyramids depends on the wind.
+
+If you would rather warm up right after landing, {{< tour-link tour="171986P1" >}}Volare{{< /tour-link >}} serves breakfast at its own balloon port, so there is no drive to a restaurant first. For everything else, see our [comparison of the best Teotihuacán balloon rides](/best-teotihuacan-balloon-rides/).
+
+<!-- GK-AUDIT: best-time-teotihuacan-balloon-ride (rebuilt 2026-12-22, best-time-page kit). Every figure and its source: data/research_best-time-teotihuacan-balloon-ride.json. -->

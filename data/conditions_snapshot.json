@@ -1,0 +1,94 @@
+{
+ "takenAt": "2026-12-22T08:07:59+00:00",
+ "forecast": {
+  "name": "San Martín de las Pirámides",
+  "source": "MET Norway locationforecast 2.0 (CC BY 4.0)",
+  "takenAtLocal": "December 22",
+  "hours": [
+   5,
+   9
+  ],
+  "daily": {
+   "2026-12-22": {
+    "tmin": 9.9,
+    "wind": 11,
+    "fog": 7,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 5
+   },
+   "2026-12-23": {
+    "tmin": 9.6,
+    "wind": 10,
+    "fog": 50,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 5
+   },
+   "2026-12-24": {
+    "tmin": 10.2,
+    "wind": 9,
+    "fog": 0,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 5
+   },
+   "2026-12-25": {
+    "tmin": 8.7,
+    "wind": 3,
+    "fog": null,
+    "rain": 0.2,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-26": {
+    "tmin": 8.3,
+    "wind": 1,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-27": {
+    "tmin": 6.3,
+    "wind": 3,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-28": {
+    "tmin": 8.5,
+    "wind": 7,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-29": {
+    "tmin": 7.2,
+    "wind": 3,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-30": {
+    "tmin": 7.4,
+    "wind": 1,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   },
+   "2026-12-31": {
+    "tmin": 7.8,
+    "wind": 3,
+    "fog": null,
+    "rain": 0.0,
+    "storm": false,
+    "steps": 1
+   }
+  }
+ }
+}

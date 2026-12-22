@@ -1,0 +1,99 @@
+{
+ "slug": "guides/best-time-teotihuacan-balloon-ride",
+ "checked": "2026-12-22",
+ "answer_sha1": "d57a14edc4e1e4303ee6fe398fbbbbd1451cf5c4",
+ "panel": [
+  {
+   "judge": "1 (opus)",
+   "verdict": "PASS",
+   "charges": [],
+   "note": "'All three' takes a moment to resolve but is recoverable; no sunrise clock time in the box."
+  },
+  {
+   "judge": "2 (sonnet)",
+   "verdict": "FAIL",
+   "charges": [
+    "PLAIN"
+   ],
+   "note": "'All three have more fog' follows four named months; suggests 'All four have more morning fog than March at the nearest airport.'"
+  },
+  {
+   "judge": "3 (opus)",
+   "verdict": "PASS",
+   "charges": [],
+   "note": "'All three' makes the reader pause briefly; February's fog (6% against 3%) goes unmentioned, minor."
+  }
+ ],
+ "outcome": "PASS 2/3 (round 6)",
+ "rewrites": 5,
+ "history": [
+  {
+   "round": 1,
+   "answer_sha1": "6745b807233ec4c8af6778236b003a46bf3d0cb2",
+   "verdicts": [
+    "PASS",
+    "PASS",
+    "FAIL"
+   ],
+   "charges": [
+    "OVERCLAIM: November ranked ahead of February"
+   ],
+   "action": "order changed"
+  },
+  {
+   "round": 2,
+   "answer_sha1": "d9bc850588b1efc3399cdbb2b52eb9eac2718d50",
+   "verdicts": [
+    "PASS",
+    "PASS",
+    "PASS"
+   ],
+   "charges": [],
+   "action": "superseded: box rewritten after the manual audit"
+  },
+  {
+   "round": 3,
+   "answer_sha1": "9b89fa99bee24d0a655eb83e71e9e15e75796d85",
+   "verdicts": [
+    "FAIL",
+    "FAIL",
+    "PASS"
+   ],
+   "charges": [
+    "OVERCLAIM x2: 'Driest' row for December and January",
+    "TAUTOLOGY x1: opening line gave no direction"
+   ],
+   "action": "row and opening line changed"
+  },
+  {
+   "round": 4,
+   "answer_sha1": "22ef3ff62962f42097922fab15dd5f41260c5a90",
+   "verdicts": [
+    "PASS",
+    "FAIL",
+    "PASS"
+   ],
+   "charges": [
+    "OVERCLAIM: 'dawns start to warm up in March'"
+   ],
+   "action": "sentence corrected"
+  },
+  {
+   "round": 5,
+   "answer_sha1": "fe87402fdde73fc0eecf159487570b5a2ccf146e",
+   "verdicts": [
+    "PASS",
+    "FAIL",
+    "PASS"
+   ],
+   "charges": [
+    "OVERCLAIM: fog named for November only"
+   ],
+   "action": "fog stated for November, December and January"
+  }
+ ],
+ "panel_flagged_uncharged": [
+  "'All three' (November, December, January) is slow to resolve: charged by one judge, noted by the other two",
+  "No sunrise clock time in the box: given in the checker, strip, sunrise section and FAQ"
+ ]
+}

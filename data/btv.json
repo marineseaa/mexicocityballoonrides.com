@@ -1,0 +1,16 @@
+{
+ "partner": "viator.com",
+ "partner_id": "P00285896",
+ "cmp_prefix": "mexicocityballoonrides",
+ "attribution": "runtime",
+ "slug_attr": "data-affiliate-href",
+ "pos_attr": "data-affiliate-pos",
+ "reserved_lane": "a",
+ "placement_param": "",
+ "slot_attr": "",
+ "default_booking_url": "",
+ "site_root": "C:/Users/Marina/AppData/Local/Temp/claude/s/511400034810/scratchpad/mcbr_build",
+ "dst_months": [],
+ "dst_note": "Mexico City and Teotihuacán have no daylight saving time (abolished October 2022); UTC-6 all year.",
+ "note": "Mixed provider site, Viator primary. Links carry a bare href plus data-affiliate-href (Viator) or data-gyg-href (GYG, partner GLBKRID, cmp mexicocityballoonrides); static/js/main.js adds the parameters at runtime. site_root is a scratch build (hugo -d), never public/."
+}

@@ -1,0 +1,723 @@
+{
+ "slug": "best-time-teotihuacan-balloon-ride",
+ "checked": "2026-12-22",
+ "prose_locale": "en_US",
+ "prose_locale_note": "hugo.toml locale en-US: US spelling, 12-hour clock, month-day dates, Celsius first with Fahrenheit in brackets.",
+ "autocomplete_run": {
+  "date": "2026-12-22",
+  "tool": "tools/demand_probe.py",
+  "queries": [
+   "best time teotihuacan balloon ride",
+   "teotihuacan weather",
+   "teotihuacan balloon"
+  ],
+  "reading": "154 completions: WEATHER 30 (by month, tomorrow, hourly, fahrenheit, sunrise), MONTH 6 (Dec, Feb, Jul, Nov, Oct), PRICE 8, NOW 7, WORTH 5, OTHER 96 (balloon festival, safe, accident). 'best time teotihuacan balloon ride' itself returns none, so the page also answers weather by month, sunrise and forecast."
+ },
+ "top_attractors": [
+  {
+   "name": "teotihuacan weather (by month, hourly, fahrenheit)",
+   "size": 30
+  },
+  {
+   "name": "teotihuacan balloon ride price",
+   "size": 8
+  },
+  {
+   "name": "weather now / tomorrow",
+   "size": 7
+  },
+  {
+   "name": "teotihuacan in <month>",
+   "size": 6
+  }
+ ],
+ "spokes": [
+  {
+   "name": "teotihuacan balloon december / january",
+   "disposition": "built",
+   "url": "/guides/teotihuacan-balloon-ride-december-january/"
+  },
+  {
+   "name": "teotihuacan sunrise time / sunrise balloon",
+   "disposition": "built",
+   "url": "/guides/teotihuacan-sunrise-hot-air-balloon-ride/"
+  },
+  {
+   "name": "balloon cancelled weather",
+   "disposition": "built",
+   "url": "/guides/teotihuacan-balloon-weather-cancellations/"
+  },
+  {
+   "name": "teotihuacan balloon ride price",
+   "disposition": "built",
+   "url": "/teotihuacan-balloon-ride-prices/"
+  },
+  {
+   "name": "is it safe / accident",
+   "disposition": "built",
+   "url": "/guides/teotihuacan-balloon-ride-safety/"
+  },
+  {
+   "name": "is it worth it",
+   "disposition": "built",
+   "url": "/guides/is-teotihuacan-balloon-ride-worth-it/"
+  },
+  {
+   "name": "teotihuacan balloon festival",
+   "disposition": "rejected",
+   "reason": "2026 dates differ between operator pages and press, no organiser or 2027 date found; nothing verifiable to publish yet"
+  }
+ ],
+ "existing_page": {
+  "searched": [
+   "content/ (Hugo content/**/*.md) via tools/find_existing.py 2026-12-22"
+  ],
+  "found": true,
+  "path": "content/guides/best-time-teotihuacan-balloon-ride.md",
+  "action": "rebuild",
+  "note": "Rebuilt in place, same slug. Layout moved from guides/single.html to layout: besttime. The hook/OG stat graphic (8 mm December, 120 mm July) is kept: both values re-read in the SMN file and still true.",
+  "old_claims": [
+   {
+    "claim": "The best time is the dry season, November to April",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt; https://datos.inah.gob.mx/datos-abiertos/visitantes-zonas-arqueologicas",
+    "new": "March best overall; February close second (drier, quieter, colder); November similar rain but foggier and busy; December-January driest and coldest; April milder with twice March's rain days"
+   },
+   {
+    "claim": "Monthly rain at San Martín de las Pirámides: 12.5/8.1/9.4/6.5/19.5/30.9 mm Nov-Apr, 73.1/106.4/120.4/110.5/69.0/46.1 May-Oct",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt",
+    "new": "Days with rain from the 1991-2020 normals at Maquixco replace the older San Martín totals as the headline; December 8 mm and July 120 mm kept on the graphic (re-read in https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/mex/mes15097.txt)"
+   },
+   {
+    "claim": "Acolman September 112.7 mm, treat September as a full rainy-season month",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt",
+    "new": "September about 13 days with rain, inside the May-October rainy season"
+   },
+   {
+    "claim": "We Fly says the dry season has the clearest skies and most reliable launches",
+    "disposition": "dropped",
+    "reason": "one operator's statement; its own page gives success rates that do not agree with its annual figure, so the page says only that operators quote their own rates",
+    "note": "one operator's statement; its own page gives success rates that do not agree with its annual figure, so the page says only that operators quote their own rates"
+   },
+   {
+    "claim": "Summer rain in the Valley of Mexico is mostly afternoon and evening",
+    "disposition": "kept",
+    "source": "site ledger s6 (press relaying SMN forecasts); We Fly guide page (rain between 3 and 7 p.m.)"
+   },
+   {
+    "claim": "No one publishes cancellation rates by month",
+    "disposition": "corrected",
+    "source": "https://wefly.com.mx/en/guia/mejor-epoca-vuelo-globo-teotihuacan/",
+    "new": "No independent record exists; operators quote their own success rates"
+   },
+   {
+    "claim": "The dry season gives you better odds; a summer flight is a reasonable gamble",
+    "disposition": "dropped",
+    "reason": "betting wording and an implied cancellation comparison nobody measures",
+    "note": "betting wording and an implied cancellation comparison nobody measures"
+   },
+   {
+    "claim": "On 1 February 2026 all flights were cancelled because of cold front 32",
+    "disposition": "kept",
+    "source": "https://www.eluniversal.com.mx/metropoli/suspenden-vuelos-en-globo-en-teotihuacan-frente-frio-32-provoca-vientos-peligrosos/"
+   },
+   {
+    "claim": "Dawn lows 1.7 °C January to 9.0 °C June at San Martín",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt; https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/mex/mes15097.txt",
+    "new": "Averages from the 1991-2020 normals (3.6 °C January to 9.7 °C June), with the older valley-floor record kept as the colder reference: about 2 to 4 °C from December to March"
+   },
+   {
+    "claim": "Yearly winter extremes about -2 to -3 °C, records -8 or -9 °C",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/mex/mes15097.txt",
+    "new": "'frost possible in midwinter'"
+   },
+   {
+    "claim": "Average highs 24 to 29 °C, Acolman cooler",
+    "disposition": "corrected",
+    "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt",
+    "new": "Highs from the 1991-2020 normals (20.5 to 26.6 °C) in the strip"
+   },
+   {
+    "claim": "INAH recommends a hat, sunscreen and water",
+    "disposition": "dropped",
+    "reason": "covered by the what-to-wear guide",
+    "note": "covered by the what-to-wear guide"
+   },
+   {
+    "claim": "Volare serves breakfast at the balloon port",
+    "disposition": "kept",
+    "source": "data/mcbr_offers.json 171986P1"
+   },
+   {
+    "claim": "Cave restaurants stay cool",
+    "disposition": "dropped",
+    "reason": "not needed for the timing decision",
+    "note": "not needed for the timing decision"
+   },
+   {
+    "claim": "Sunrise 7:05 late December, 7:13 January, 6:38 March 21, 5:57 June 21, 6:24 September 22, 6:33 October 25",
+    "disposition": "corrected",
+    "source": "NOAA algorithm, 19.6925 N 98.8438 W, UTC-6",
+    "new": "mid-month times: about 7:10 January, 6:45 March, 5:55 June; every month in the strip, exact date in the checker"
+   },
+   {
+    "claim": "Mexico abolished daylight saving time in 2022, UTC-6 all year",
+    "disposition": "kept",
+    "source": "site ledger s15 (DOF, October 28, 2022)"
+   },
+   {
+    "claim": "Amigo Tours has separate schedules October-March and April-September",
+    "disposition": "kept",
+    "source": "data/mcbr_offers.json 696822 goodToKnow"
+   },
+   {
+    "claim": "We Fly check-in 5:30, Fly Teotihuacan 5:40",
+    "disposition": "dropped",
+    "reason": "single operators' times; the sunrise guide holds them",
+    "note": "single operators' times; the sunrise guide holds them"
+   },
+   {
+    "claim": "Sundays free for nationals and residents, foreigners pay MX$210",
+    "disposition": "kept",
+    "source": "site ledger s5 (INAH)"
+   },
+   {
+    "claim": "Spring equinox operation, museums closed that weekend in 2026",
+    "disposition": "corrected",
+    "source": "https://www.inah.gob.mx/boletines/mas-de-192-000-visitantes-disfrutaron-nuestro-patrimonio-arqueologico-este-equinoccio-de-primavera-2025",
+    "new": "equinox crowds kept, with the 2027 dates; the 2026-only museum closure removed"
+   },
+   {
+    "claim": "AFAC commission on site since February 2026 decides with the pilot",
+    "disposition": "dropped",
+    "reason": "covered by the safety and cancellation guides",
+    "note": "covered by the safety and cancellation guides"
+   },
+   {
+    "claim": "Viator free cancellation up to 24 hours before",
+    "disposition": "dropped",
+    "reason": "booking-channel term; left to the cancellation guide the page links",
+    "note": "booking-channel term; left to the cancellation guide the page links"
+   },
+   {
+    "claim": "We Fly and GA-MX move you to another morning at no cost",
+    "disposition": "corrected",
+    "source": "site ledger s7",
+    "new": "'What you are offered depends on the company and on where you booked', with the cancellation guide linked"
+   }
+  ]
+ },
+ "subject_scope": {
+  "named": "sunrise hot air balloon flights over the Teotihuacán valley, from Mexico City or self-drive",
+  "not_named": "balloon festivals, balloon flights elsewhere in Mexico, visiting the ruins without a flight"
+ },
+ "product_place": {
+  "place": "Balloon ports around San Martín de las Pirámides and San Juan Teotihuacán, State of Mexico, valley floor at about 2,300 m, beside the archaeological zone",
+  "admin_unit": "San Martín de las Pirámides and Teotihuacán municipalities, State of Mexico",
+  "stations": [
+   {
+    "name": "SMN 15055 Maquixco (Temascalapa), 2,530 m, 1991-2020 normals, operating",
+    "measures_product_place": false,
+    "use": "headline rain days and temperatures; named on the page as a village in the hills about 10 km north; nearest station with 1991-2020 normals"
+   },
+   {
+    "name": "SMN 15097 San Martín de las Pirámides, 2,306 m, about 1969-1988, suspended",
+    "measures_product_place": true,
+    "use": "older valley-floor lows as the colder reference; rain graphic"
+   },
+   {
+    "name": "MMSM Felipe Ángeles airport, 2,245 m, about 20 km west, hourly METAR 2022-2026",
+    "measures_product_place": false,
+    "use": "fog between 6 and 8 a.m., body only, labelled as the airport"
+   }
+  ]
+ },
+ "evidence_scope": [
+  {
+   "claim": "days with rain, average highs and lows",
+   "measured_at": "SMN 15055 Maquixco",
+   "generalises": true,
+   "must_name": [
+    "Maquixco"
+   ],
+   "markers": [
+    "Maquixco"
+   ]
+  },
+  {
+   "claim": "average lows of 2 to 4 °C December to March",
+   "measured_at": "SMN 15097 San Martín de las Pirámides, older record",
+   "generalises": false,
+   "must_name": [
+    "San Martín de las Pirámides"
+   ],
+   "markers": [
+    "older record"
+   ]
+  },
+  {
+   "claim": "foggy mornings",
+   "measured_at": "Felipe Ángeles airport METAR, 6-8 a.m., 2022-2026",
+   "generalises": false,
+   "must_name": [
+    "airport"
+   ],
+   "markers": [
+    "airport"
+   ]
+  },
+  {
+   "claim": "busiest and quietest months at the pyramids",
+   "measured_at": "INAH monthly visitors to the Teotihuacán zone",
+   "generalises": false,
+   "must_name": [
+    "pyramids",
+    "ruins"
+   ],
+   "markers": [
+    "pyramids",
+    "ruins"
+   ]
+  }
+ ],
+ "seasonal_archetype": "B",
+ "seasonal_archetype_evidence": "One best overall month on the ranked factors (March) with a close second (February, colder) and a further alternative (November, foggier and almost as busy). The rainy season is a workable alternative because rain falls mostly after the flights, but no reader priority makes a different month clearly best except fewer people at the ruins (February in the dry season, September overall).",
+ "season_proof": false,
+ "season_proof_evidence": "The whole flight is outdoors at dawn and weather-gated: rain days run from 1.2 (December) to 13.7 (July), average lows from 3.6 to 9.7 °C, fog from 0 to 17% of mornings.",
+ "verdict_shape": "best_overall_period",
+ "availability_status": "normal",
+ "availability_sentence": "Teotihuacán balloon rides are available year-round, although wind, fog or rain can cancel a flight on the day.",
+ "availability_source": "data/mcbr_offers.json: listings bookable 365 days (357659P1 priceOptions); We Fly: flies all year; 350 GetYourGuide reviews of 696822 dated April 29 to December 20, 2026.",
+ "availability_checked_against": "Dated searches 2026-12-22: no current suspension of flights found. Three firms were suspended after inspections from March 29, 2026 (ADN40, UnoTV).",
+ "operator_facts": {
+  "published_seasons": [
+   {
+    "operator": "We Fly",
+    "season": "all year; names November to February as best with its own success rates (98% Nov-Feb, 92% Mar-May, 85% Jun-Aug, 88% Sep-Oct)",
+    "source": "https://wefly.com.mx/en/guia/mejor-epoca-vuelo-globo-teotihuacan/",
+    "read": "2026-12-22"
+   },
+   {
+    "operator": "Amigo Tours 696822",
+    "season": "all year, start times by season (Oct-Mar, Apr-Sep)",
+    "source": "offers JSON",
+    "read": "2026-10-25"
+   }
+  ],
+  "time_of_day": "All flights at or just after sunrise; Mexico City pickups about 4:00 to 5:40 a.m. (site quick facts)",
+  "durations": "about 30 to 60 minutes in the air"
+ },
+ "weather_exposure": "high",
+ "factor_weights": [
+  {
+   "factor": "rain and fog at dawn",
+   "rank": 1,
+   "why": "They can stop the flight and hide the view. Days with rain (SMN 15055): Nov 3.3, Dec 1.2, Jan 2.3, Feb 2.3, Mar 3.4, Apr 6.3, May 9, Jun 12.4, Jul 13.7, Aug 12.7, Sep 12.5, Oct 7.4. Foggy mornings at the airport 20 km west: Nov 15%, Dec 15%, Jan 11%, Feb 6%, Mar 3%, Apr 0%, May 1%, Jun 1%, Jul 9%, Aug 10%, Sep 5%, Oct 17%."
+  },
+  {
+   "factor": "cold at dawn",
+   "rank": 2,
+   "why": "Passengers stand on an open field before sunrise. Average low (15055): Nov 5.3, Dec 3.9, Jan 3.6, Feb 4.9, Mar 7.1, Apr 8.7 °C; valley floor 2 to 4 °C from December to March in the older record."
+  },
+  {
+   "factor": "crowds at the pyramids and holidays",
+   "rank": 3,
+   "why": "Most packages go on to the ruins. INAH visitors a day, mean 2022-2025: Mar 6,321, Nov 6,160, Apr 5,312, Dec 5,265, Jan 4,808, Feb 4,371, Sep 3,643."
+  }
+ ],
+ "factors_not_ranked": [
+  {
+   "factor": "wind",
+   "why": "Decides the day, not the month: cold fronts can ground flights in any dry-season month (February 1, 2026), and 10 knots or more was recorded at the airport on only 0 to 2% of mornings in every month. Named as the day-level hazard."
+  },
+  {
+   "factor": "operator success rates",
+   "why": "One operator's own figures, internally inconsistent (80 to 98% by month against 3 to 5% cancellations a year). Not printed."
+  },
+  {
+   "factor": "daylight length",
+   "why": "Every flight is at sunrise; the sunrise time is shown because it moves the alarm."
+  },
+  {
+   "factor": "prices by month",
+   "why": "No per-date price series read; no seasonal price claim made."
+  }
+ ],
+ "visit_profile": {
+  "typical_visit": "Pickup in Mexico City before dawn or self-drive to a balloon port, check-in and inflation in the open, 30 to 60 minutes in the air around sunrise, toast, breakfast, and on many packages the archaeological zone afterward.",
+  "hours_outdoors": "the wait, the flight and the ruins are all outdoors",
+  "bundled_sites": [
+   "Teotihuacán archaeological zone on some packages",
+   "breakfast after landing"
+  ],
+  "transport_part_of_experience": true,
+  "seasonal_versions": "start times move with the season for some operators",
+  "shelter_checked": "None in the basket or on the launch field; operators tell guests to bring warm layers (offers data).",
+  "itinerary_controlled": false
+ },
+ "view_product": false,
+ "view_product_note": "The pyramids view depends on wind direction and is never guaranteed; the first question is whether the balloon flies, so wind, fog and rain are ranked together as the day-level gate.",
+ "constraint_clocks": {
+  "season": "how likely rain and fog are and how cold the dawn is",
+  "day": "whether wind, fog or rain lets the pilot fly that morning",
+  "hour": "none: all flights are around sunrise"
+ },
+ "verdict_split": {
+  "best_overall": "March",
+  "best_weather": "March",
+  "best_for_fewer_crowds": "February",
+  "best_time_of_day": "sunrise"
+ },
+ "verdict_split_note": "Group test, Nov/Feb/Mar: rain days 3.3/2.3/3.4; fog 15/6/3%; low 5.3/4.9/7.1 °C; visitors a day 6,160/4,371/6,321. March is best or equal on three weather factors and worst on crowds; the box says so. February is the close second (better on rain days and crowds, worse on cold); November is a named alternative with its costs. A judge corrected the first draft, which had November second. December (1.2 rain days) is driest but 3.9 °C and 15% fog. September has the fewest visitors but 12.5 rain days.",
+ "period_costs": {
+  "March": "busiest month at the pyramids; equinox March 20-21, Holy Week March 21-28 in 2027",
+  "November": "cooler dawns and more morning fog; busy at the ruins",
+  "February": "colder; Valentine's Day and the Constitution Day weekend",
+  "December and January": "coldest dawns; Christmas and New Year",
+  "April": "about twice March's days with rain",
+  "May to October": "9 to 14 days with rain a month May-September, 7 in October; fog common again in October"
+ },
+ "experience_recommendations": {
+  "first flight, dates flexible": "March, a weekday early in the month",
+  "fewer people at the ruins in the dry season": "February",
+  "feels the cold": "April",
+  "dates fixed in the rainy season": "book the first or second morning and keep a spare one"
+ },
+ "wider_trip": null,
+ "site_intent": {
+  "subject": "Teotihuacán balloon rides",
+  "markers": [
+   "balloon ride",
+   "balloon rides",
+   "Balloon"
+  ],
+  "note": "Title, deck and box all open on the balloon ride."
+ },
+ "core_conclusions": [
+  {
+   "name": "available year-round, weather can cancel",
+   "markers": [
+    "year-round"
+   ]
+  },
+  {
+   "name": "March best overall",
+   "markers": [
+    "March"
+   ]
+  },
+  {
+   "name": "February close second: drier, quieter, colder",
+   "markers": [
+    "February"
+   ]
+  },
+  {
+   "name": "November similar rain, more fog",
+   "markers": [
+    "November"
+   ]
+  },
+  {
+   "name": "rainy season May to October",
+   "markers": [
+    "rainy season"
+   ]
+  },
+  {
+   "name": "book the first or second morning",
+   "markers": [
+    "first or second morning"
+   ]
+  }
+ ],
+ "answer_figures": [
+  {
+   "figure": "about 3",
+   "factor": "rain and fog at dawn"
+  },
+  {
+   "figure": "about 7",
+   "factor": "cold at dawn"
+  }
+ ],
+ "single_operator": false,
+ "time_modes": [],
+ "derived_times": [
+  {
+   "time": "sunrise",
+   "kept_in": "the month strip, the checker, and rounded mid-month times in the sunrise section and FAQ"
+  }
+ ],
+ "derived_series": [
+  {
+   "series": "share of foggy mornings at Felipe Ángeles airport",
+   "kept_in": "body section, the monthly table and device lines; the box says only 'more morning fog' for November; the March verdict stands on the published SMN normals against December-February"
+  }
+ ],
+ "jargon_swaps": [
+  {
+   "trade": "frente frío / cold front",
+   "reader": "'winter cold fronts can bring gusts'"
+  },
+  {
+   "trade": "METAR fog code",
+   "reader": "foggy mornings at the airport"
+  },
+  {
+   "trade": "días con lluvia",
+   "reader": "days with rain"
+  }
+ ],
+ "bonus_not_bookable": [
+  {
+   "outcome": "mist under the balloons at sunrise",
+   "why": "day-level; written as possible"
+  },
+  {
+   "outcome": "a pass over the pyramids",
+   "why": "depends on the wind; not mentioned as a reason for any month"
+  }
+ ],
+ "period_edges": [
+  {
+   "edge": "April",
+   "reason": "days with rain 3.4 in March to 6.3 in April",
+   "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt"
+  },
+  {
+   "edge": "May",
+   "reason": "9 days with rain; rainy season to October",
+   "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt"
+  },
+  {
+   "edge": "November",
+   "reason": "7.4 days in October to 3.3",
+   "source": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt"
+  }
+ ],
+ "panel_flagged_uncharged": [],
+ "recommendation_window": "March best overall (weekday early in the month); February close second, drier, quieter, colder; November similar rain, foggier; December and January driest and coldest; April milder with more showers; May to October rainy",
+ "measurement_baseline": {
+  "status": "captured",
+  "file": "data/baseline_best-time-teotihuacan-balloon-ride.json",
+  "read": "2026-12-22",
+  "query_family": [
+   "best time teotihuacan balloon ride",
+   "best month hot air balloon teotihuacan",
+   "teotihuacan balloon rainy season",
+   "teotihuacan balloon sunrise time",
+   "teotihuacan weather by month"
+  ],
+  "lanes": [
+   "box CTA",
+   "date-checker CTA",
+   "availability card 357659P1",
+   "alternatives grid"
+  ],
+  "summary": "October 27 to December 15, 2026: 0 clicks, 239 impressions, average position 8.0 (old page, same URL)"
+ },
+ "title_intent": {
+  "chosen": "Best Time for a Teotihuacán Balloon Ride (Month by Month)",
+  "demand": "teotihuacan weather by month (WEATHER 30, MONTH 6)",
+  "options": [
+   {
+    "title": "Best Time for a Teotihuacán Balloon Ride (Month by Month)",
+    "evidence": "MONTH 6 + WEATHER 30 completions; page's existing query family",
+    "decision": "chosen"
+   },
+   {
+    "title": "Best Month for a Teotihuacán Balloon Ride: March",
+    "evidence": "verdict in title; no completion found",
+    "decision": "rejected: tells readers with fixed dates the page is not for them"
+   },
+   {
+    "title": "Teotihuacán Weather by Month",
+    "evidence": "largest cluster (30)",
+    "decision": "rejected: loses the balloon intent of the site"
+   }
+  ],
+  "commercial": "box and checker hand over to the featured flight 357659P1"
+ },
+ "advisories": [],
+ "access_constraint": null,
+ "climate": {
+  "maquixco_15055": "SMN 1991-2020 normals. Max C 20.5 22.6 24.9 26.6 26.0 24.0 22.4 22.5 21.2 21.2 20.7 20.6. Min C 3.6 4.9 7.1 8.7 9.4 9.7 9.2 8.9 8.7 7.0 5.3 3.9. Rain mm 10.2 10.8 16.9 30.8 57.6 92.8 90.7 87.8 96.9 52.3 17.5 6.4. Days with rain 2.3 2.3 3.4 6.3 9.0 12.4 13.7 12.7 12.5 7.4 3.3 1.2.",
+  "san_martin_15097": "Older record, suspended station. Min C Jan-Dec 1.7 2.0 3.7 5.9 8.5 9.0 8.8 8.6 8.4 6.5 3.9 2.5. Rain Dec 8.1 mm, Jul 120.4 mm.",
+  "mmsm_fog": "METAR archive (Iowa Environmental Mesonet), mornings with FG reported 06:00-08:00 local, 2022-2026: Jan 14/132, Feb 8/124, Mar 4/152, Apr 0/147, May 1/155, Jun 2/150, Jul 14/155, Aug 15/155, Sep 8/150, Oct 25/151, Nov 23/150, Dec 21/143. Patches (BCFG) and shallow fog (MIFG) not counted."
+ },
+ "crowd_evidence": {
+  "kind": "direct count of visitors to the archaeological zone",
+  "product_level": false,
+  "series": "INAH open data, national + foreign. Mar 2022-2025: 213,678 178,296 201,819 190,057; Nov: 183,265 148,525 148,649 258,712; Feb: 120,089 148,038 100,674 125,170; Sep: 135,174 103,831 110,802 87,379. Per day mean 2022-2025, Jan-Dec: 4808 4371 6321 5312 4060 3960 5500 4988 3643 4241 6160 5265.",
+  "source": "https://datos.inah.gob.mx/datos-abiertos/visitantes-zonas-arqueologicas",
+  "limits": "People at the ruins, not balloon passengers. November 2025 (258,712) is unusually high and lifts the November mean; in 2022-2024 November ran at about 76-89% of March per day, so the page says only that November can be busy too.",
+  "time_of_day": "no hourly count"
+ },
+ "device_factors": {
+  "shown": [
+   "within the forecast window: wind, fog (first days), rain and the dawn low, 5 to 9 a.m. at the launch fields",
+   "beyond it: days with rain and average overnight low for the month",
+   "sunrise for the exact date",
+   "Mexican holidays and long weekends 2027",
+   "season badge and month line"
+  ],
+  "rejected": [
+   {
+    "factor": "gusts",
+    "why": "MET Norway gives none for Mexico; the tile says gusts are not included"
+   },
+   {
+    "factor": "afternoon high",
+    "why": "after the flight; in the month strip"
+   },
+   {
+    "factor": "a go / no-go verdict",
+    "why": "operators and press give different wind limits (10-15 km/h, 15-20 km/h, 20 km/h, 14-15 knots) and the pilot decides"
+   },
+   {
+    "factor": "crowd level per date",
+    "why": "no per-date series; holidays are named"
+   }
+  ]
+ },
+ "current_status_snapshot": {
+  "checked": "2026-12-22",
+  "note": "No current suspension of balloon flights found.",
+  "recheck_before": "2027-06-01"
+ },
+ "disagreements": [
+  {
+   "topic": "which months are best",
+   "values": "We Fly: November to February; We Fly Teotihuacan and the website plan: November to April, 'best balance November and March'",
+   "resolution": "March leads on dawn cold and fog at similar rain; February second, November third"
+  },
+  {
+   "topic": "dawn temperature",
+   "values": "San Martín 1.7-3.7 °C (old, valley floor) vs Maquixco 3.6-7.1 °C (1991-2020, about 220 m higher), December to March",
+   "resolution": "1991-2020 normals lead; the colder valley-floor record is given as the reason to dress warmer. Sibling pages quote 2 to 4 °C, which this page repeats"
+  },
+  {
+   "topic": "wind limit",
+   "values": "10-15 km/h, 15-20 km/h, 20 km/h, 14-15 knots",
+   "resolution": "no number printed"
+  }
+ ],
+ "provided_files": [
+  {
+   "file": "../website-plan.txt",
+   "used": "dry season best and flights year-round (verified against SMN and offers data); 'best balance November and March' (March adopted; November named, behind February, because of fog and crowds); rain mostly in the afternoon while balloons fly at sunrise; warmer mornings March-April; October improving. Not used: affiliate-potential column, 'fewer cancellations' (no independent record)."
+  }
+ ],
+ "sources": [
+  {
+   "what": "SMN 1991-2020 normals, station 15055 Maquixco",
+   "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt",
+   "read": "2026-12-22",
+   "linked_on_page": "about 3 days with rain in an average March"
+  },
+  {
+   "what": "SMN monthly statistics, station 15097 San Martín de las Pirámides",
+   "url": "https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Mensuales/mex/mes15097.txt",
+   "read": "2026-12-22"
+  },
+  {
+   "what": "INAH open data, visitors to archaeological zones",
+   "url": "https://datos.inah.gob.mx/datos-abiertos/visitantes-zonas-arqueologicas",
+   "read": "2026-12-22",
+   "linked_on_page": "Visitor counts from INAH"
+  },
+  {
+   "what": "INAH bulletin, spring equinox 2025 (36,255 at Teotihuacán, March 20-23)",
+   "url": "https://www.inah.gob.mx/boletines/mas-de-192-000-visitantes-disfrutaron-nuestro-patrimonio-arqueologico-este-equinoccio-de-primavera-2025",
+   "read": "2026-12-22 (search extract)",
+   "linked_on_page": "thousands of people come for the spring equinox"
+  },
+  {
+   "what": "El Universal, flights cancelled February 1, 2026",
+   "url": "https://www.eluniversal.com.mx/metropoli/suspenden-vuelos-en-globo-en-teotihuacan-frente-frio-32-provoca-vientos-peligrosos/",
+   "read": "2026-12-22",
+   "linked_on_page": "operators canceled every flight"
+  },
+  {
+   "what": "We Fly FAQ, booking 1-2 weeks ahead, a month for long weekends and February 14",
+   "url": "https://wefly.com.mx/en/faq/",
+   "read": "2026-12-22"
+  },
+  {
+   "what": "METAR archive, MMSM 2022-2026",
+   "url": "https://mesonet.agron.iastate.edu/request/download.phtml?network=MX__ASOS",
+   "read": "2026-12-22"
+  },
+  {
+   "what": "SMN forecast by municipality",
+   "url": "https://smn.conagua.gob.mx/es/pronostico-del-tiempo-por-municipios",
+   "read": "2026-12-22 (HTTP 200)",
+   "linked_on_page": "national weather service forecast"
+  },
+  {
+   "what": "GetYourGuide reviews of 696822 (cars stuck in the mud, October 19, 2026)",
+   "url": "data/mcbr_offers.json sampleReviews",
+   "read": "2026-10-25"
+  }
+ ],
+ "tours": [
+  {
+   "id": "357659P1",
+   "role": "featured: availability card, box CTA, checker CTA, which-flight",
+   "rating": "4.9 from 8,257 (Viator, offers data)"
+  },
+  {
+   "id": "171986P1",
+   "role": "breakfast at the balloon port",
+   "rating": "4.8 from 4,552"
+  },
+  {
+   "id": "696822",
+   "role": "seasonal start times",
+   "rating": "4.6 from 1,378 (read 2026-12-22)"
+  }
+ ],
+ "rewrites": [
+  "Manual audit rounds 1-2 (independent subagent): March now led by dawn cold instead of rain, November visitor claim dropped (one-year outlier), fog tied to the airport, launch fields named as colder, strip in whole degrees, unread March 12 wind report removed.",
+  "Panel round 3 failed 2/3 on the row 'Driest' for December and January (January ties February): row now 'Dry'; opening line given a direction.",
+  "Panel round 1 passed 2/3; the single OVERCLAIM charge (November ranked ahead of February against the page's own factors) was correct, so the ranking was changed and a new panel run."
+ ],
+ "site_sweep": {
+  "checked": "2026-12-22",
+  "pages": [
+   "content/_index.md",
+   "data/faq.yaml",
+   "hugo.toml",
+   "content/guides/do-balloons-fly-over-teotihuacan-pyramids.md",
+   "content/guides/is-teotihuacan-balloon-ride-worth-it.md",
+   "content/guides/teotihuacan-balloon-ride-december-january.md",
+   "content/guides/teotihuacan-balloon-ride-faq.md",
+   "content/guides/teotihuacan-balloon-ride-for-two.md",
+   "content/guides/teotihuacan-balloon-ride-photos.md",
+   "content/guides/teotihuacan-balloon-ride-stay-mexico-city-or-near-pyramids.md",
+   "content/guides/teotihuacan-balloon-rides-with-kids.md",
+   "content/guides/teotihuacan-balloon-weather-cancellations.md",
+   "content/guides/teotihuacan-sunrise-hot-air-balloon-ride.md",
+   "content/guides/what-to-expect-teotihuacan-balloon-ride.md",
+   "content/guides/what-to-wear-teotihuacan-balloon-ride.md",
+   "content/landing/where-to-stay-teotihuacan-balloon-ride.md"
+  ],
+  "fixed": [
+   "'steadier' / 'steadiest' for the dry season implied fewer cancellations, which nobody measures: reworded to 'far less rain' / 'least rain' in content/_index.md, data/faq.yaml, the stay-mexico-city-or-near-pyramids guide and the where-to-stay page (grep steadi: 0 left in content and site data)"
+  ],
+  "left": [
+   "Sibling pages call November to April the dry season: consistent, March is inside it",
+   "Dawn lows of about 2 to 4 °C December to March on seven pages: same older San Martín record, repeated and explained here",
+   "Monthly rain totals from San Martín (weather-cancellations, december-january, homepage, faq.yaml): same source as the kept graphic; this page leads on days with rain",
+   "Sunrise times on the sunrise guide (5:57, 6:24, 6:38, 7:05): dated days, consistent with the mid-month times here"
+  ],
+  "inbound_anchors": [
+   "No page links to an in-page anchor of this URL; anchor texts 'best time guide' and 'month-by-month' still match"
+  ]
+ }
+}

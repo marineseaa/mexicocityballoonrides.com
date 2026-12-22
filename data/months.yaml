@@ -1,0 +1,28 @@
+# Month-by-month strip (partials/month-strip.html via {{< month-strip notitle="true" >}}) for
+# /guides/best-time-teotihuacan-balloon-ride/. Read 2026-12-22. Research record:
+# data/research_best-time-teotihuacan-balloon-ride.json. Nothing here is rendered as a sources line.
+#  high/low : SMN/CONAGUA 1991-2020 climate normals, station 15055 Maquixco (Temascalapa), 2,530 m, operating,
+#             about 10 km north of the archaeological zone and some 220 m above the launch fields.
+#             https://smn.conagua.gob.mx/tools/RESOURCES/Normales_Climatologicas/Normales9120/mex/nor9120_15055.txt
+#  start    : used for "Rain on about N days": same station, NUMERO DE DIAS CON LLUVIA, rounded.
+#  guests   : INAH open data, visitors to the Teotihuacan archaeological zone, monthly national + foreign, mean of
+#             2022-2025, divided by days in the month. Visitors to the ruins, NOT balloon passengers.
+#  sunrise/sunset: NOAA solar algorithm, 19.6925 N 98.8438 W, on the 15th of each month in 2027, UTC-6 all year.
+title: "Teotihuacán month by month"
+unit: "C"
+whole: true
+startLabel: "Rain on"
+legendBusy: "Visitor bar: visitors a day at the Teotihuacán ruins, averaged over 2022 to 2025, as a share of March, the busiest month. It counts people at the pyramids, not balloon passengers."
+months:
+  - {m: "January",   high: 20.5, low: 3.6, start: "about 2 days",  guests: 4808, sunrise: "7:12 a.m.", sunset: "6:16 p.m.", line: "Dry, with the coldest dawns of the year."}
+  - {m: "February",  high: 22.6, low: 4.9, start: "about 2 days",  guests: 4371, sunrise: "7:05 a.m.", sunset: "6:35 p.m.", line: "Dry, still cold, and quieter at the ruins."}
+  - {m: "March",     high: 24.9, low: 7.1, start: "about 3 days",  guests: 6321, sunrise: "6:45 a.m.", sunset: "6:45 p.m.", line: "Little rain and milder dawns; busy around the equinox."}
+  - {m: "April",     high: 26.6, low: 8.7, start: "about 6 days",  guests: 5312, sunrise: "6:18 a.m.", sunset: "6:53 p.m.", line: "Mild dawns, warm afternoons, a few more showers."}
+  - {m: "May",       high: 26.0, low: 9.4, start: "about 9 days",  guests: 4060, sunrise: "6:00 a.m.", sunset: "7:03 p.m.", line: "The rains build."}
+  - {m: "June",      high: 24.0, low: 9.7, start: "about 12 days", guests: 3960, sunrise: "5:56 a.m.", sunset: "7:15 p.m.", line: "Rainy season; the earliest sunrise."}
+  - {m: "July",      high: 22.4, low: 9.2, start: "about 14 days", guests: 5500, sunrise: "6:05 a.m.", sunset: "7:18 p.m.", line: "The most days with rain; busy at the ruins."}
+  - {m: "August",    high: 22.5, low: 8.9, start: "about 13 days", guests: 4988, sunrise: "6:16 a.m.", sunset: "7:05 p.m.", line: "Green and wet."}
+  - {m: "September", high: 21.2, low: 8.7, start: "about 13 days", guests: 3643, sunrise: "6:22 a.m.", sunset: "6:39 p.m.", line: "Still wet; the quietest month at the ruins."}
+  - {m: "October",   high: 21.2, low: 7.0, start: "about 7 days",  guests: 4241, sunrise: "6:29 a.m.", sunset: "6:12 p.m.", line: "The rains ease; foggy mornings are more common."}
+  - {m: "November",  high: 20.7, low: 5.3, start: "about 3 days",  guests: 6160, sunrise: "6:44 a.m.", sunset: "5:57 p.m.", line: "Little rain, but some foggy mornings."}
+  - {m: "December",  high: 20.6, low: 3.9, start: "about 1 day",   guests: 5265, sunrise: "7:02 a.m.", sunset: "5:59 p.m.", line: "The fewest days with rain; cold dawns, holiday demand."}

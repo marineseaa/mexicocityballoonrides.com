@@ -158,7 +158,7 @@ The map is centered on the Teotihuacán valley, with Mexico City and the airport
 
 ## Booking tips {#tips}
 
-Book the flight first, then the room. Viator's standard policy is a full refund up to 24 hours before the start time, and some operators apply stricter terms, so check your listing. The dry season, roughly November to April, has the steadiest launches, and weather can still cancel a flight: operators reschedule or refund on their own terms, which is a reason to keep a spare morning in your plans.
+Book the flight first, then the room. Viator's standard policy is a full refund up to 24 hours before the start time, and some operators apply stricter terms, so check your listing. The dry season, roughly November to April, has the least rain, and weather can still cancel a flight: operators reschedule or refund on their own terms, which is a reason to keep a spare morning in your plans.
 
 The night before, the operator confirms your pickup time or sends the balloon-port location. Have photo ID ready for check-in. If you rent a city apartment, check the pickup rules: Globos Aerostáticos Teotihuacán says its transport does not collect from private homes or Airbnbs. Do not plan on the public bus for a sunrise flight, and pack layers: winter dawns in the valley average about 2 to 4 °C.
 

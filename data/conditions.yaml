@@ -1,0 +1,10 @@
+# Forecast point for the date checker on /guides/best-time-teotihuacan-balloon-ride/
+# (shortcodes/besttime-device.html, scripts/update_conditions.py, added 2026-12-22).
+# MET Norway's terms forbid browser calls: SNAPSHOT ONLY, refreshed by running the script before a build.
+forecast:
+  name: "San Martín de las Pirámides"
+  lat: 19.70
+  lon: -98.83
+  altitude: 2300
+  tz: "America/Mexico_City"
+  day_hours: [5, 9]

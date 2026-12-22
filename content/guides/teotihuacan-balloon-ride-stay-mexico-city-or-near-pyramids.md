@@ -261,7 +261,7 @@ Traveling with children? Our guide to [balloon rides with kids](/guides/teotihua
 - I have read the hotel's and the operator's weather terms.
 - I have a spare morning in my plans if the flight matters most.
 
-The dry months, from November to April, bring the steadiest flying weather; our guide to the [best time for a balloon ride](/guides/best-time-teotihuacan-balloon-ride/) has the month-by-month picture.
+The dry months, from November to April, bring the least rain; our guide to the [best time for a balloon ride](/guides/best-time-teotihuacan-balloon-ride/) has the month-by-month picture.
 
 ## Frequently asked questions {#frequently-asked-questions}
 

@@ -1,0 +1,30 @@
+{
+ "slug": "best-time-teotihuacan-balloon-ride",
+ "url": "https://mexicocityballoonrides.com/guides/best-time-teotihuacan-balloon-ride/",
+ "read": "2026-12-22",
+ "source": "Search Console page metrics as synced into the portfolio dashboard (gsc_page_daily), last sync date 2026-12-15",
+ "window": {
+  "start": "2026-10-27",
+  "end": "2026-12-15",
+  "days_with_data": 48
+ },
+ "clicks": 0,
+ "impressions": 239,
+ "ctr": 0.0,
+ "avg_position": 8.0,
+ "queries": "not stored per page in the dashboard; no timing, weather, month or season query appears among the site's stored queries",
+ "note": "Old page (pre-rebuild) at the same URL. Frozen before the rebuild deploys; compare 28 days after deploy.",
+ "query_family": [
+  "best time teotihuacan balloon ride",
+  "best month hot air balloon teotihuacan",
+  "teotihuacan balloon rainy season",
+  "teotihuacan balloon sunrise time",
+  "teotihuacan weather by month"
+ ],
+ "lanes": [
+  "box CTA",
+  "date-checker CTA",
+  "availability card 357659P1",
+  "alternatives grid"
+ ]
+}

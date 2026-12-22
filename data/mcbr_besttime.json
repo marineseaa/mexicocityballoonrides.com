@@ -1,0 +1,43 @@
+{
+  "_about": "Date checker data for /guides/best-time-teotihuacan-balloon-ride/ (shortcodes/besttime-device.html). Climate: SMN 1991-2020 normals, station 15055 Maquixco (mean min C, days with rain), read 2026-12-22. fog: share of mornings with fog reported 6-8 a.m. at Felipe Angeles airport (MMSM), about 20 km west, METAR archive 2022-2026; used only for the wording in `line`. Holidays: Mexican statutory holidays and Holy Week 2027 (Easter March 28, 2027), March equinox March 20, 2027. CTA id is an offers id.",
+  "months": [
+    {"kind": "dry", "season": "Dry season", "low": 3.6, "wet": 2, "line": "Little rain, but the coldest dawns of the year; some mornings start foggy."},
+    {"kind": "dry", "season": "Dry season", "low": 4.9, "wet": 2, "line": "Little rain, cold dawns, and fewer people at the ruins than in March."},
+    {"kind": "dry", "season": "Dry season", "low": 7.1, "wet": 3, "line": "Little rain, little morning fog and milder dawns; the ruins are busiest around the equinox."},
+    {"kind": "dry", "season": "Dry season ends", "low": 8.7, "wet": 6, "line": "Mild dawns and warm afternoons, with more showers than in March."},
+    {"kind": "wet", "season": "Rains begin", "low": 9.4, "wet": 9, "line": "The rainy season builds; most rain falls in the afternoon or evening."},
+    {"kind": "wet", "season": "Rainy season", "low": 9.7, "wet": 12, "line": "Mild dawns and the earliest sunrise; most rain falls in the afternoon or evening."},
+    {"kind": "wet", "season": "Rainy season", "low": 9.2, "wet": 14, "line": "The month with the most rainy days, though most rain falls in the afternoon or evening."},
+    {"kind": "wet", "season": "Rainy season", "low": 8.9, "wet": 13, "line": "The valley is green; keep a spare morning in case yours starts wet or foggy."},
+    {"kind": "wet", "season": "Rainy season", "low": 8.7, "wet": 13, "line": "Still wet, with the fewest visitors of the year at the ruins."},
+    {"kind": "wet", "season": "Rains easing", "low": 7.0, "wet": 7, "line": "The rains ease, but foggy mornings become more common."},
+    {"kind": "dry", "season": "Dry season", "low": 5.3, "wet": 3, "line": "Little rain, though some mornings start foggy."},
+    {"kind": "dry", "season": "Dry season", "low": 3.9, "wet": 1, "line": "The fewest rainy days of the year, with cold dawns and some foggy mornings."}
+  ],
+  "holidays": {
+    "fixed": {"01-01": "New Year’s Day", "02-14": "Valentine’s Day", "05-01": "Labor Day", "09-16": "Independence Day", "11-01": "Day of the Dead", "11-02": "Day of the Dead", "12-25": "Christmas Day"},
+    "ranges": [{"from": "12-24", "to": "01-02", "text": "Christmas and New Year holidays"}],
+    "dated": {
+      "2027-01-30": "Constitution Day weekend", "2027-01-31": "Constitution Day weekend", "2027-02-01": "Constitution Day",
+      "2027-03-13": "Benito Juárez weekend", "2027-03-14": "Benito Juárez weekend", "2027-03-15": "Benito Juárez Day",
+      "2027-03-20": "Spring equinox weekend", "2027-03-21": "Spring equinox weekend",
+      "2027-03-22": "Holy Week", "2027-03-23": "Holy Week", "2027-03-24": "Holy Week", "2027-03-25": "Holy Thursday", "2027-03-26": "Good Friday", "2027-03-27": "Holy Saturday", "2027-03-28": "Easter Sunday",
+      "2027-11-13": "Revolution Day weekend", "2027-11-14": "Revolution Day weekend", "2027-11-15": "Revolution Day"
+    }
+  },
+  "availability": {
+    "dry": "Flights run in this month. Rain is uncommon at this time of year, but strong wind or fog can still cancel a morning.",
+    "wet": "Flights run in this month. Most rain falls later in the day, but a wet, foggy or windy dawn can cancel a morning."
+  },
+  "forecast": {
+    "window_note": "A forecast appears here for dates covered by the latest update.",
+    "far": "It is too early for a forecast, so the card shows long-term averages. Check wind, fog and rain the evening before.",
+    "plan_dry": "Wear a warm jacket, layers and closed shoes; the launch fields sit on the open valley floor, where cold air collects before sunrise.",
+    "plan_wet": "Wear layers and shoes that can get muddy, and leave another morning free in case your flight is called off."
+  },
+  "cta": {"id": "357659P1", "label": "Check balloon flight dates"},
+  "static": [
+    "Choose a date to see how often it rains in that month, how cold the dawn is, when the sun rises and whether a holiday falls on it.",
+    "Balloons fly all year, around sunrise. On the day, the pilot decides whether the wind, fog and rain allow a flight."
+  ]
+}

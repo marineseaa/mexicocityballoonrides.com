@@ -1,0 +1,14 @@
+# Items of ../website-plan.txt that concern the best-time page (rebuilt 2026-12-22). Other plan items were placed when
+# the site was built and are not itemised here. Format: hugo-site-factory/_audit_content_coverage.py
+items:
+  - {id: BT1, source: "website-plan.txt, opening", label: "Flights operate all year", status: use, any: ["Flights run in every month", "available year-round"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT2, source: "website-plan.txt, opening", label: "Best season November to April", status: corrected, any: ["March is the best overall month"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"], note: "dry season confirmed; one leading month named from SMN normals and INAH counts"}
+  - {id: BT3, source: "website-plan.txt, what this means", label: "Best balance: November and March", status: corrected, any: ["November has similar rain to March"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"], note: "March kept; November ranked behind February for fog and crowds"}
+  - {id: BT4, source: "website-plan.txt, months table", label: "March-April: warmer mornings", status: use, any: ["dawns are milder than from December to February"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT5, source: "website-plan.txt, months table", label: "May transitional", status: use, any: ["Rain builds through May"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT6, source: "website-plan.txt, months table", label: "June-September rainy, less predictable", status: use, any: ["May to October is the rainy season"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT7, source: "website-plan.txt, months table", label: "October improving", status: use, any: ["The rains ease"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT8, source: "website-plan.txt, after table", label: "Rain mostly in the afternoon, flights at sunrise", status: use, any: ["Most rain falls later in the day"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT9, source: "website-plan.txt, what this means", label: "Popular dates and winter holidays book ahead", status: use, any: ["at least a month ahead for long weekends"], min_pages: 1, must_on: ["/guides/best-time-teotihuacan-balloon-ride/"]}
+  - {id: BT10, source: "website-plan.txt, opening", label: "Dry season has fewer cancellations", status: drop, note: "no independent cancellation record exists; the page says so"}
+  - {id: BT11, source: "website-plan.txt, months table", label: "Affiliate potential by month", status: drop, note: "commercial note, not reader content"}
