@@ -73,16 +73,16 @@ Acolman suits two kinds of traveller: those who drive themselves to a [flight-on
 
 The Basilica of Guadalupe stands in the north of Mexico City, about 37 km southwest of the site and close to Insurgentes Norte, the road most tours use to leave and re-enter the city. One news outlet gives its hours as 6:00 to 20:00 daily; confirm on the basilica's own site before you go.
 
-The easiest way to add it is to book it with the flight. Amigo Tours LATAM's {{< tour-link tour="696822" >}}balloon flight with optional pyramids tour{{< /tour-link >}} has a top option with guided visits to both Teotihuacán and the Basilica; the drop-off is the meeting point, but you may stay at the Basilica and make your own way back. It is rated 4.6 from 1,320+ reviews on GetYourGuide. [Our review →](/tours/amigo-tours-teotihuacan-balloon-flight-optional-pyramids/) The same product is sold on Viator as {{< tour-link tour="5885P459" >}}Balloon Flight with Teotihuacan & Guadalupe Shrine{{< /tour-link >}}.
+It is easiest to visit on your own after the drive back. Amigo Tours used to include the Basilica in the top option of its {{< tour-link tour="696822" >}}balloon flight with optional pyramids tour{{< /tour-link >}}, but the current listing no longer mentions it, so ask before you book. [More about that tour →](/tours/amigo-tours-teotihuacan-balloon-flight-optional-pyramids/)
 
 ## If you are not flying, or want a second day
 
-Some people in a group skip the balloon, and some flights are grounded by wind. These GetYourGuide tours cover the ruins without a balloon; prices are per person on dates we checked in late October 2026.
+Some people in a group skip the balloon, and some flights are grounded by wind. These GetYourGuide tours cover the ruins without a balloon; regular prices are per person. We read the first two on December 25, 2026 and the others in late October 2026.
 
 | Tour | Price | What it is |
 |---|---|---|
-| {{< tour-link tour="34858" >}}Teotihuacan Early Access Tour{{< /tour-link >}} | $68 | Guided morning visit with entry, obsidian workshop and tequila tasting; groups up to 15; 4.6 from 1,930+ reviews |
-| {{< tour-link tour="979732" >}}Morning Express Teotihuacan Tour{{< /tour-link >}} | $86 | Pickup from Polanco, Roma, Condesa or Centro, arrival around 8:00, back by midday; 5.0 from 62 reviews |
+| {{< tour-link tour="34858" >}}Teotihuacan Early Access Tour{{< /tour-link >}} | $68 | Guided morning visit with entry, obsidian workshop and tequila tasting; groups up to 15; 4.6 from 1,960+ reviews |
+| {{< tour-link tour="979732" >}}Morning Express Teotihuacan Tour{{< /tour-link >}} | $151 | Pickup from Polanco, Roma, Condesa or Centro, arrival around 8:00, back by midday; 5.0 from 68 reviews |
 | {{< tour-link tour="429068" >}}Teotihuacan Skip-the-Line Ticket{{< /tour-link >}} | $29 | Entry ticket only, no guide; 4.0 from 100+ reviews |
 | {{< tour-link tour="1241575" >}}Teotihuacan & Guadalupe with barbacoa lunch{{< /tour-link >}} | $138 | Teotihuacán, the Basilica and Tlatelolco with a guide; 5.0 from 2 reviews |
 
@@ -98,7 +98,7 @@ Your return time depends on what the package includes, not on how long the fligh
 | Flight, La Gruta stop and free time (Paseos Olmedo) | Tour ends about 12:00 |
 | Private transport and 2.5-hour guided site visit (Excellentravel) | About 1:00 p.m. |
 | Flight plus Teotihuacán tour (GA-MX) | About 2:30 p.m. |
-| Full day with the Basilica (Amigo Tours LATAM) | Afternoon; listed duration up to 12 hours |
+| Full Experience with a guided ruins visit (Amigo Tours) | Afternoon; listed duration up to 9 hours |
 
 The drive back is roughly 45 to 60 minutes in normal traffic, longer at midday on a weekday. After a 4:30 a.m. pickup most people are tired by early afternoon, so an evening plan in the city is realistic, a second big sight is not. Our guide to [how long a balloon ride takes](/guides/teotihuacan-balloon-ride-duration/) breaks down the morning hour by hour, and our [where to stay page](/where-to-stay-teotihuacan-balloon-ride/) covers sleeping near the site to make the day shorter.
 
@@ -118,11 +118,11 @@ Most all-inclusive packages give 1 to 1.5 hours of free time. Excellentravel's p
 
 ### Can I visit the Basilica of Guadalupe on the same day?
 
-Yes. It is on the north side of Mexico City, near the road back from Teotihuacán, and Amigo Tours LATAM sells a balloon option with a guided Basilica visit. With a flight-only booking and your own car, it is an easy stop on the drive home.
+Yes. It is on the north side of Mexico City, near the road back from Teotihuacán. We know of no balloon package that currently lists a stop there. With a flight-only booking and your own car, it is an easy stop on the drive home.
 
 ### What time do you get back to Mexico City?
 
-Around 10:00 if you return straight after the flight, about 1:00 to 2:30 p.m. with breakfast and the ruins, and later on full-day tours that add the Basilica.
+Around 10:00 if you return straight after the flight, about 1:00 to 2:30 p.m. with breakfast and the ruins, and later if you add the Basilica.
 
 <!-- GK-AUDIT: what-to-do-after-teotihuacan-balloon-flight
 Zone hours 8-17, last entry 16:30, museums 9-16:30: ledger s5. Fee MX$210 / MX$105, ~US$11: ledger s5, s14. Free Sundays nationals/residents only; exemptions under-13, over-60, students/teachers: ledger s5. Tickets at box offices and INAH site; gates 1-5: ledger s5. Buses Puerta 1/2, La Gruta via Puerta 5: ledger s5, s9.

@@ -3,7 +3,7 @@ title: "Teotihuacán Balloon and Pyramids Tour in One Booking"
 h1: "Teotihuacán Balloon Ride and Pyramids Tour"
 navTitle: "Balloon + pyramids tour"
 breadcrumbLabel: "Balloon + pyramids"
-description: "Balloon packages that add the Teotihuacán ruins: which include a certified guide and the entry ticket, which give free time only, and the Guadalupe combo."
+description: "Balloon packages that add the Teotihuacán ruins: which include a certified guide and the entry ticket, and which give free time only."
 deck: "Guide or free time, ticket included or not, and how long you get on the ground, package by package."
 date: 2026-10-25
 draft: false
@@ -11,7 +11,7 @@ type: "landing"
 url: "/teotihuacan-balloon-and-pyramids-tour/"
 weight: 4
 cardTag: "Balloon + pyramids"
-cardMeta: "Guided visits, entry tickets and the Guadalupe combo"
+cardMeta: "Guided visits, entry tickets and free time"
 cardImage: "/images/heroes/teotihuacan-balloon-and-pyramids-tour.webp"
 
 tourId: "696822"
@@ -31,24 +31,24 @@ trustDishesLabel: "Zone entry, usually extra"
 trustGuideMetric: "8:00 a.m."
 trustGuideLabel: "Archaeological zone opens"
 
-bookingPitch: "Our pick: Amigo Tours' top option, with the flight, a guided walk through the ruins, the entry ticket and the Basilica of Guadalupe."
+bookingPitch: "Our pick: Amigo Tours' top option, with the flight, a guided walk through the ruins, the entry ticket and a tequila tasting."
 highlightsTitle: "Amigo Tours' Balloon and Pyramids Day, in Brief"
-highlightsSubtitle: "A shared sunrise flight, then a guided visit to Teotihuacán and the Basilica of Guadalupe on the way back to the city."
+highlightsSubtitle: "A shared sunrise flight, then a guided visit to the Teotihuacán ruins before the ride back to the city."
 howItWorksTitle: "How a Balloon and Pyramids Day Works"
 howItWorksSubtitle: "From the dawn flight to the afternoon drop-off."
 steps:
   - number: "1"
     title: "Choose the guided option"
-    body: "Amigo Tours sells four options on one listing. Only the top one includes the guide, the Teotihuacán entry and the Guadalupe visit."
+    body: "Amigo Tours sells three options on one listing. Only the top one, the Full Experience, includes the guide and the Teotihuacán entry."
   - number: "2"
-    title: "Meet at the Ángel before dawn"
-    body: "Transport guests meet at the Ángel de la Independencia. The coach ride to the valley takes just under an hour."
+    title: "Meet in the city before dawn"
+    body: "The exact meeting point arrives one day before. The ride to the valley takes just under an hour."
   - number: "3"
     title: "Fly, toast, eat"
     body: "A shared balloon flight at sunrise, a sparkling-wine toast and certificate, then breakfast."
   - number: "4"
-    title: "Ruins, workshop, Basilica"
-    body: "About three hours at Teotihuacán with the guide, an obsidian workshop, then the Basilica of Guadalupe on the way back."
+    title: "Ruins and tequila tasting"
+    body: "A guided visit to Teotihuacán with the entry ticket, plus a tequila tasting, then the ride back to the meeting point."
 galleryTitle: "From the Basket to the Ruins"
 gallerySubtitle: "Photos from the Amigo Tours listing on GetYourGuide."
 reviewsTitle: "What Travelers Say About the Combined Day"
@@ -101,11 +101,11 @@ keywords:
   - "teotihuacan balloon and pyramids tour"
   - "hot air balloon and pyramids tour mexico city"
   - "teotihuacan balloon ride with guided tour"
-  - "teotihuacan balloon and guadalupe tour"
+  - "teotihuacan balloon breakfast and pyramids"
   - "balloon ride teotihuacan entrance fee included"
 ---
 
-For a balloon flight and a properly guided visit in one booking, take the top option of the {{< tour-link tour="696822" >}}Amigo Tours balloon flight with optional pyramids tour{{< /tour-link >}} on GetYourGuide. It adds a professional guide, the Teotihuacán entry ticket and the Basilica of Guadalupe on the way back. The listing starts at $148 for its cheapest option; the same product on Viator, the {{< tour-link tour="5885P459" >}}Teotihuacan and Guadalupe Shrine full-day tour{{< /tour-link >}}, priced the guided option at $249 on dates we checked in late October 2026. It is rated 4.6 from 1,320+ reviews on GetYourGuide. If you only want time to wander, cheaper packages give you that. [Our review →](/tours/amigo-tours-teotihuacan-balloon-flight-optional-pyramids/)
+For a balloon flight and a properly guided visit in one booking, take the top option of the {{< tour-link tour="696822" >}}Amigo Tours balloon flight with optional pyramids tour{{< /tour-link >}} on GetYourGuide. It adds a professional guide, the Teotihuacán entry ticket and a tequila tasting. For January 13, 2027, that option had a regular price of $278 per person, and the flight on its own was $169. It is rated 4.6 from 1,380+ reviews; our guide to [whether the ride is worth it](/guides/is-teotihuacan-balloon-ride-worth-it/) goes through the complaints. If you only want time to wander, cheaper packages give you that. [Our review →](/tours/amigo-tours-teotihuacan-balloon-flight-optional-pyramids/)
 
 ## Free time is not a guided tour
 
@@ -115,7 +115,7 @@ That suits you if you have read up or want to set your own pace. If you want the
 
 ## Packages that include a guide
 
-- The {{< tour-link tour="696822" >}}Amigo Tours guided option{{< /tour-link >}} gives about three hours at Teotihuacán with the guide, an obsidian workshop with a tequila tasting, then a guided hour at the Basilica. Lunch is at your own cost.
+- The {{< tour-link tour="696822" >}}Amigo Tours guided option{{< /tour-link >}} includes the entry ticket, a guided visit and a tequila tasting. The listing does not say how long the visit lasts, and several guests report 60 to 90 minutes. Lunch is at your own cost.
 - {{< tour-link tour="333644P5" >}}Excellentravel{{< /tour-link >}} includes the entrance and a guided visit of about 2 hours 30 minutes with a Spanish-English guide the listing says is certified by SECTUR. With private transport and a private guide it was about $357 per person; the same day with shared transport and tour was about $247. [Our review →](/tours/excellentravel-balloon-flight-private-transport-pyramids/)
 - {{< tour-link tour="323089P1" >}}Luxury Tours{{< /tour-link >}} sells a private guided visit with zone tickets and a shared balloon at about $360 per person. [Our review →](/tours/luxury-tours-teotihuacan-private-tour-shared-balloon/)
 - {{< tour-link tour="247495P2" >}}We Fly's all-included option{{< /tour-link >}}, about $231, lists a certified guide in the archaeological area with 1 to 1.5 hours on foot. [Our review →](/tours/we-fly-teotihuacan-balloon-breakfast-la-gruta/)
@@ -130,13 +130,13 @@ The packages above with a guide all include the ticket. We Fly's separate {{< to
 
 You cannot climb the Pyramid of the Sun. INAH's March 2026 bulletin still prohibits it, and it has been closed since 2020. The Pyramid of the Moon reopened its first tier in May 2025, but INAH closed access again after the April 2026 shooting "until further notice", and we know of no reopening since, so check before you go. Some listings still promise a climb; plan to see both pyramids from the Avenue of the Dead. Whether the balloon passes over them depends on the wind, as our guide on [flying over the pyramids](/guides/do-balloons-fly-over-teotihuacan-pyramids/) explains.
 
-## The Guadalupe combo
+## Is there a tour with the Basilica of Guadalupe?
 
-Of the packages on this page, the Amigo Tours guided option alone adds the Basilica of Guadalupe, which sits in the north of Mexico City near the road back from Teotihuacán. The coach drops everyone at the starting point, the Ángel de la Independencia, but you can stay at the Basilica and make your own way back. On Viator the twin listing offers a balloon-only option with a 15-minute flight at $157 against $172 for about 45 minutes, so check which flight you are booking.
+Not among the balloon packages on this page. Amigo Tours used to add the Basilica of Guadalupe to its guided option, and many reviews describe the stop, but the current listing no longer mentions it. Ask before you book if it matters to you. The Basilica is in the north of Mexico City, near the road back from Teotihuacán, so you can also [visit it on your own afterwards](/guides/what-to-do-after-teotihuacan-balloon-flight/).
 
 ## How the day runs, and what to bring
 
-Balloons lift off around first light, and the archaeological zone opens at 8:00, so a ruins visit slots in after landing and breakfast. Last entry is at 4:30 p.m. Expect to be back in Mexico City in the early afternoon: Excellentravel returns you at about 1:00 p.m., and one operator's terms give about 2:30 p.m. when the ruins are added. The Guadalupe stop makes the Amigo Tours day longer still.
+Balloons lift off around first light, and the archaeological zone opens at 8:00, so a ruins visit slots in after landing and breakfast. Last entry is at 4:30 p.m. Expect to be back in Mexico City in the early afternoon: Excellentravel returns you at about 1:00 p.m., and one operator's terms give about 2:30 p.m. when the ruins are added. Amigo Tours lists up to 9 hours for its longest option.
 
 INAH recommends water, a hat and sunscreen for the site. Drones are not allowed in the zone, and bag checks at the entrances were reported after the April 2026 shooting, so carry a small bag only. Amigo Tours' listing also bars backpacks and large bags, and asks you to bring a passport or ID card. The walk along the Avenue of the Dead is long, a couple of kilometers end to end, so wear the closed shoes you flew in.
 

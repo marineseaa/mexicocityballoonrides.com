@@ -54,7 +54,7 @@
   "pickup": "PICKUP_AND_MEET_AT_START_POINT",
   "duration": "2–8 hours by option",
   "rating": 4.9408984,
-  "reviewCount": 8257,
+  "reviewCount": 8610,
   "startingPrice": 148,
   "currency": "USD",
   "priceCategory": "per person",
@@ -702,7 +702,7 @@
   "pickup": "PICKUP_AND_MEET_AT_START_POINT",
   "duration": "3–9 hours by option",
   "rating": 4.834139,
-  "reviewCount": 4552,
+  "reviewCount": 4753,
   "startingPrice": 159,
   "currency": "USD",
   "priceCategory": "per person",
@@ -2681,24 +2681,24 @@
  },
  {
   "id": "696822",
-  "title": "CDMX: Teotihuacan Balloon Flight with Optional Pyramids Tour",
-  "abstract": "Amigo Tours LATAM sells a Teotihuacán balloon flight on GetYourGuide in four options, from flight only to a full day with a pyramids guide and the Guadalupe Shrine. It suits travelers who want to choose how much to bundle.",
+  "title": "Teotihuacan: Hot Air Balloon, Breakfast & Pyramids from CDMX",
+  "abstract": "Amigo Tours sells a Teotihuacán balloon flight in three options, from flight only to a full day with breakfast, transport and a pyramids guide. It suits travelers who want to choose how much to bundle.",
   "url": "https://www.getyourguide.com/mexico-city-l194/cdmx-teotihuacan-balloon-flight-with-optional-pyramids-tour-t696822/",
   "cityId": 194,
   "location": "Mexico City",
   "coordinates": null,
   "provider": "getyourguide",
-  "startingPrice": 148,
-  "basePrice": 148,
-  "formattedStartingPrice": "$148",
-  "formattedBasePrice": "$148",
+  "startingPrice": 169,
+  "basePrice": 169,
+  "formattedStartingPrice": "$169",
+  "formattedBasePrice": "$169",
   "currency": "USD",
   "pricePrefix": "From",
   "priceSuffix": "per person",
   "priceCategory": "per person",
   "rating": 4.64,
   "formattedRating": "4.6",
-  "reviewCount": 1378,
+  "reviewCount": 1381,
   "ratingDistribution": [],
   "reviewerCategories": [],
   "reviewTags": [],
@@ -2728,7 +2728,7 @@
    {
     "row": "duration",
     "texts": [
-     "Duration 3 - 11 hours",
+     "Duration 4.5 - 9 hours",
      "Check availability to see starting times"
     ]
    },
@@ -2746,23 +2746,24 @@
     "description": "Cancel up to 24 hours in advance for a full refund"
    }
   ],
-  "description": "Embark on a one-day tour to take part in a hot air balloon ride over the Teotihuacan Pyramids! Select among the four available options, each one designed to perfectly trigger clients' needs! There are: balloon flight without transportation, balloon flight with breakfast and without transportation, balloon flight with breakfast and round transportation to the balloon port, and the most upgraded option, which includes round transportation and guided visits to the archeological site and Guadalupe Shrine.\n\nBegin the day heading to the balloon port (whether on your own or in shared transportation, depending on the option you select) to begin the ascent up to the sky. Admire the panoramic views of the Pyramid of the Sun and the Moon, and be captivated by the beauty of the dawn's light upon the ancient city. Once landed, be part of a sparkling wine toast to celebrate the magic of the moment and be granted a flight certificate that will forever commemorate this unique day. Later, depending on your selected option, enjoy an included breakfast or use the free time to purchase breakfast at your own cost.\n\nIf a balloon flight over Teotihuacan is not enough, select the most upgraded option! After the balloon flight, meet a local guide to access the Archeological Site of Teotihuacan, and follow him around the place while listening to interesting insights about the history, architecture, and culture of this ancient civilization. Then, head to an obsidian workshop, learn about this volcanic rock and its use to create handicrafts, and participate in a tequila tasting to indulge in the flavors of traditional Mexico. Take the opportunity to try a traditional Mexican meal at a nearby restaurant (at your own cost).\n\nLastly, take the opportunity to enjoy also a guided visit to Guadalupe Shrine, one of the most important pilgrimage sites in the world. Learn about its historical background and its significance in Mexico and the religious panorama as well. Visit the Old Basilica, the New Basilica, and several chapels and monuments.\n\nSumming up, this tour offers the perfect blend of adventure, culture, and history, promising an enriching and memorable experience. Select the option that best suits you and conclude your day with a deeper understanding and appreciation of Mexico’s rich heritage!",
+  "description": "Rise above the ancient city of Teotihuacan at dawn. Every option includes the balloon flight and a sparkling wine toast; breakfast, transport and the guided tour depend on the option you book. Full Experience: round-trip transport from Mexico City, flight, toast, flight certificate, breakfast, a guided tour of the archaeological site with the entrance ticket, and a tequila tasting. Balloon, breakfast and round-trip transport: transport from the meeting point in Mexico City, flight, toast, certificate and breakfast. Balloon only: flight and toast; you make your own way to the balloon port. The balloon port entrance fee is not included.",
   "highlights": [
-   "Four options let you buy only the flight or add transport, a guide and the Guadalupe Shrine",
-   "The full-day itinerary adds about 3 hours of guided visit at the archaeological zone",
-   "A workshop stop with spirits and shopping, and about an hour at the Basilica of Guadalupe",
+   "Three options: flight only, flight with transport and breakfast, or the Full Experience with a pyramids guide",
+   "The Full Experience includes the Teotihuacán entry ticket and a tequila tasting",
+   "A sparkling wine toast after landing in every option",
    "Start times follow two seasonal schedules: October to March and April to September",
-   "Rated 4.6 from 1,280+ GetYourGuide reviews",
-   "Reviewers mention quesadillas at breakfast and plenty of free time at the pyramids"
+   "Rated 4.6 from 1,380+ reviews"
   ],
   "includes": [
-   "Hot air balloon ride over Teotihuacán, with a flight certificate and sparkling wine toast",
-   "Breakfast (the flight-only option leaves it out, per the description)",
-   "Round-trip transport from Mexico City (options with transport)",
-   "Professional guide and entrance to Teotihuacán (full-day option)",
-   "Guided visit to the Guadalupe Shrine (full-day option)"
+   "Hot air balloon flight over the Teotihuacán valley",
+   "Sparkling wine toast",
+   "Breakfast (transport and Full Experience options)",
+   "Flight certificate (options with transport)",
+   "Round-trip transport from Mexico City (transport and Full Experience options)",
+   "Guided pyramids visit with entry ticket and a tequila tasting (Full Experience)"
   ],
   "excludes": [
+   "Balloon port entrance fee",
    "Professional photographs",
    "Additional food and drinks",
    "Tips"
@@ -2771,9 +2772,9 @@
    "The options have different itineraries and inclusions, so read each one before booking.",
    "Start times follow separate schedules for October to March and April to September.",
    "Options without transport go straight to the balloon port in San Martín de las Pirámides, Estado de México.",
-   "Full-day guests are dropped at the meeting location and may stay at the Basilica to return on their own.",
    "Flight duration varies slightly with the weather, and the route follows the wind.",
-   "Not allowed: high heels, sandals or flip-flops, baby strollers, luggage, large bags, backpacks and selfie sticks."
+   "Not allowed: high heels, sandals or flip-flops, baby strollers, luggage, large bags, backpacks and selfie sticks.",
+   "The exact meeting point and check-in instructions are sent one day before."
   ],
   "notSuitableFor": [
    "Children under 4 years",
@@ -2800,56 +2801,7 @@
   "meetingPointAddress": null,
   "meetingPointCoordinates": null,
   "meetingPoints": [],
-  "itinerary": [
-   {
-    "name": "2 starting location options",
-    "description": "Depends on the selected option"
-   },
-   {
-    "name": "Bus/coach",
-    "description": "(57 minutes)"
-   },
-   {
-    "name": "Teotihuacán",
-    "description": "Balloon flight, Scenic views on the way, Sunrise (50 minutes)"
-   },
-   {
-    "name": "Teotihuacán",
-    "description": "Photo stop, Wine, Free time (45 minutes)"
-   },
-   {
-    "name": "Teotihuacán",
-    "description": "Visit, Guided tour, Walk (3 hours)"
-   },
-   {
-    "name": "Bus/coach",
-    "description": "(5 minutes)"
-   },
-   {
-    "name": "Artesanías El Quetzal",
-    "description": "Spirits, Shopping, Workshop (45 minutes)"
-   },
-   {
-    "name": "On foot",
-    "description": "(5 minutes)"
-   },
-   {
-    "name": "Bus/coach",
-    "description": "(50 minutes)"
-   },
-   {
-    "name": "Basilica of Our Lady of Guadalupe",
-    "description": "Photo stop, Visit, Guided tour, Walk (1 hour)"
-   },
-   {
-    "name": "Bus/coach",
-    "description": "(50 minutes)"
-   },
-   {
-    "name": "Finish at:",
-    "description": "Depends on the selected option"
-   }
-  ],
+  "itinerary": [],
   "nextAvailableDate": "2026-10-26",
   "badges": [],
   "certified": false,
@@ -2956,7 +2908,7 @@
   "videos": [
    "https://customer-7ppfgg1muwo8s8u4.cloudflarestream.com/9f7dd96eb437fa3f8aa2c63eee7d5ae4/manifest/video.m3u8"
   ],
-  "durationHint": "3 - 11 hours",
+  "durationHint": "4.5 - 9 hours",
   "canonicalCheck": "https://www.getyourguide.com/mexico-city-l194/cdmx-teotihuacan-balloon-flight-with-optional-pyramids-tour-t696822/",
   "supplier": "Amigo Tours LATAM",
   "hasPage": true,
@@ -2985,25 +2937,25 @@
   ],
   "shortTitle": "Amigo Tours Balloon + Optional Pyramids",
   "navTitle": "Amigo Tours balloon + pyramids",
-  "deck": "Four options from about $148 per person: flight only, flight with breakfast, flight with breakfast and transport, or a full day adding the pyramids and the Guadalupe Shrine.",
+  "deck": "Three options from $169 per person: flight only, flight with breakfast and transport, or a full day adding a guided visit to the pyramids.",
   "fullDescription": [
-   "This GetYourGuide listing from Amigo Tours LATAM is one balloon flight sold in four options. The description names them as a flight without transport, a flight with breakfast and without transport, a flight with breakfast and round-trip transport to the balloon port, and a full day with round-trip transport plus guided visits to the Teotihuacán archaeological site and the Guadalupe Shrine. GetYourGuide shows a from price of $148 per person on dates we checked in late October 2026. The listing data we hold does not split that by option, so open the date picker and read each option's price. Expect the packages to cost more than the from price.",
-   "The full-day option has the most detail. The listing's itinerary has you riding a coach to the balloon port, flying for about 50 minutes at sunrise, then a photo stop with wine and free time. A guided visit of about 3 hours follows at the archaeological zone, then a workshop stop at Artesanías El Quetzal with spirits and shopping, and about an hour at the Basilica of Guadalupe. The listed stops and drives add up to roughly 9 hours. Guests on that option are dropped at the original meeting location, and the listing says you may stay at the Basilica and return on your own. The same operator also sells a Viator listing, 5885P459, that adds a 15-minute flight option, which this GetYourGuide listing does not mention.",
-   "Pick flight only if you are driving yourself to the balloon port in San Martín de las Pirámides, which is where the no-transport options meet. Pick the transport option if you are staying in Mexico City, since a reviewer calls it a must at that hour. Pick the full day only if you want the pyramids and a religious site in the same trip. It is a long day, and the balloon is the shortest part of it.",
-   "The listing is rated 4.6 from 1,280+ reviews. One reviewer enjoyed the flight but found the return to the meeting spot after landing hectic, with cars stuck in the mud. Start times vary by season, with separate schedules for October to March and April to September. The route follows the wind, and flight length can vary with the weather."
+   "This is one shared balloon flight sold in three options. For January 13, 2027, regular prices were $169 per person for the flight and toast, $249 with breakfast and return transport from a Mexico City meeting point, and $278 for the Full Experience, which adds a guided visit to the Teotihuacán ruins with the entry ticket and a tequila tasting.",
+   "On that date the options with transport started at 4:30 a.m. in the city, and the flight-only option at 5:30 a.m. at the balloon port in San Martín de las Pirámides. Times follow separate schedules for October to March and April to September. The whole trip takes 4.5–9 hours, depending on the option. Earlier versions of this tour included the Basilica of Guadalupe; the current description does not, so ask before booking if you want that stop.",
+   "Pick flight only if you have your own transport to the balloon port. Pick the transport option if you are staying in Mexico City and only want the balloon and breakfast. Pick the Full Experience if you have not seen the ruins, because the guide, ticket and tasting add $29.",
+   "The tour is rated 4.6 from 1,380+ reviews. Guests praise the flight; the critical reviews mostly describe late or changed pickups and long waits. Our guide to <a href='/guides/is-teotihuacan-balloon-ride-worth-it/'>whether the balloon ride is worth it</a> counts those complaints and sets out the safety record."
   ],
   "faq": [
    {
     "q": "Which option is cheapest?",
-    "a": "The flight-only option should be the cheapest, and GetYourGuide shows a from price of about $148 per person on dates we checked in late October 2026. Check each option in the date picker, since the listing data does not split prices by option."
+    "a": "The flight-only option, at a regular $169 per person for January 13, 2027. It includes the flight and a toast; you travel to the balloon port yourself."
    },
    {
-    "q": "Does the full-day option include the Guadalupe Shrine?",
-    "a": "Yes. The most complete option adds round-trip transport, a guided visit to Teotihuacán with entrance, and a guided visit to the Guadalupe Shrine, including the Old and New Basilicas."
+    "q": "Does the tour include the Basilica of Guadalupe?",
+    "a": "The current description does not list it. Reviews from 2025 and 2026 describe a stop there, so ask the operator before you book if you want it."
    },
    {
-    "q": "Is there a 15-minute flight option?",
-    "a": "Not on this GetYourGuide listing. The operator sells a 15-minute option on its Viator listing, 5885P459."
+    "q": "Is anything paid on the day?",
+    "a": "The balloon port entrance fee, professional photographs, extra food and drinks, and tips are not included. The listing does not state the port fee."
    },
    {
     "q": "What can I not bring?",
@@ -3015,7 +2967,7 @@
    }
   ],
   "metaTitle": "Amigo Tours Teotihuacán Balloon Flight and Pyramids",
-  "metaDescription": "Amigo Tours LATAM's GetYourGuide balloon flight over Teotihuacán in four options, from about $148, with an optional pyramids and Guadalupe Shrine day.",
+  "metaDescription": "Three options from $169 per person: flight only, flight with breakfast and transport, or a full day adding a guided visit to the pyramids.",
   "keywords": [
    "teotihuacan balloon flight and guadalupe shrine tour",
    "amigo tours latam teotihuacan balloon",
@@ -4429,7 +4381,7 @@
   "priceCategory": "per person",
   "rating": 4.630734528103088,
   "formattedRating": "4.6",
-  "reviewCount": 1936,
+  "reviewCount": 1966,
   "ratingDistribution": [],
   "reviewerCategories": [],
   "reviewTags": [],
@@ -4649,17 +4601,17 @@
   "location": "State Of Mexico",
   "coordinates": null,
   "provider": "getyourguide",
-  "startingPrice": 85.71,
-  "basePrice": 85.71,
-  "formattedStartingPrice": "$86",
-  "formattedBasePrice": "$86",
+  "startingPrice": 151,
+  "basePrice": 151,
+  "formattedStartingPrice": "$151",
+  "formattedBasePrice": "$151",
   "currency": "USD",
   "pricePrefix": "From",
   "priceSuffix": "per person",
   "priceCategory": "per person",
   "rating": 4.9619521564369435,
   "formattedRating": "5.0",
-  "reviewCount": 62,
+  "reviewCount": 68,
   "ratingDistribution": [],
   "reviewerCategories": [],
   "reviewTags": [],

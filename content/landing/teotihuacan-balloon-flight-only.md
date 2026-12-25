@@ -120,7 +120,7 @@ Most balloon listings around Teotihuacán sell the flight alone as their cheapes
 | Volare | $159 (MXN 2,900) |
 | Cielo Azteca | $159 (MXN 2,899) |
 
-Two listings we have not reviewed come in lower: {{< tour-link tour="487546P4" >}}Vive Vuela Teotihuacan's flight only{{< /tour-link >}} was MXN 2,480, about $136, and a newer GetYourGuide listing, {{< tour-link tour="1432828" >}}Fly Teotihuacan's sunrise balloon ride{{< /tour-link >}}, showed a from-price of $99 with no reviews yet. On GetYourGuide, {{< tour-link tour="696822" >}}Amigo Tours' balloon flight{{< /tour-link >}} also sells a no-transport option, from $148, meeting at the Balloon's Paradise port in San Martín de las Pirámides. Among the flights we review, the gap between the lowest and highest flight-only price is about $22, so pick on what is included and where you meet.
+Two listings we have not reviewed come in lower: {{< tour-link tour="487546P4" >}}Vive Vuela Teotihuacan's flight only{{< /tour-link >}} was MXN 2,480, about $136, and a newer GetYourGuide listing, {{< tour-link tour="1432828" >}}Fly Teotihuacan's sunrise balloon ride{{< /tour-link >}}, showed a from-price of $99 with no reviews yet. On GetYourGuide, {{< tour-link tour="696822" >}}Amigo Tours' balloon flight{{< /tour-link >}} also sells a no-transport option, at a regular $169 for January 13, 2027, meeting at a balloon port in San Martín de las Pirámides. Among the flights we review, the gap between the lowest and highest flight-only price is about $22, so pick on what is included and where you meet.
 
 ## What flight only includes, and what it does not
 

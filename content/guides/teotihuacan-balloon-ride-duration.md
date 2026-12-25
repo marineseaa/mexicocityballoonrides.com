@@ -27,7 +27,7 @@ The flight itself usually lasts 45 to 60 minutes, and some listings quote 30 to 
 
 ## How long the flight lasts
 
-Operators quote flight time in ranges because the wind and the landing site decide when the balloon comes down. We Fly's own website and [its policy page](https://wefly.com.mx/en/politicas-y-restricciones/) say 30 to 60 minutes. Aventuras Teotihuacan quotes 45 to 60 on its Viator listing, Volare, Visita Teotihuacan and Globo Tetris quote 30 to 50, Excellentravel 40 to 50, and the reseller Civitatis 30 minutes to an hour. Viaja Teotihuacan lists its flight as 45 minutes, and the GetYourGuide itinerary for {{< tour-link tour="696822" >}}Amigo Tours' balloon flight with optional pyramids tour{{< /tour-link >}} allows 50.
+Operators quote flight time in ranges because the wind and the landing site decide when the balloon comes down. We Fly's own website and [its policy page](https://wefly.com.mx/en/politicas-y-restricciones/) say 30 to 60 minutes. Aventuras Teotihuacan quotes 45 to 60 on its Viator listing, Volare, Visita Teotihuacan and Globo Tetris quote 30 to 50, Excellentravel 40 to 50, and the reseller Civitatis 30 minutes to an hour. Viaja Teotihuacan lists its flight as 45 minutes, and so does {{< tour-link tour="5885P459" >}}Amigo Tours{{< /tour-link >}} for its standard flight.
 
 The short end is real. Globos Aerostáticos Teotihuacán calls its flight time approximate and says an early landing for safety reasons is not grounds for a refund, and several listings add that flight duration is subject to weather.
 
@@ -130,7 +130,7 @@ We Fly's general [flight schedules page](https://wefly.com.mx/en/schedules/) lis
 
 For a transfer package without the ruins, plan on being back around 10:00 a.m. That is the time Globos Aerostáticos Teotihuacán gives for its immediate return. We Fly sells express-return options aimed at the same window: its {{< tour-link tour="247495P2" >}}flight with La Gruta breakfast{{< /tour-link >}} has an "Express Return to CDMX" option, and its other listing has an express transfer with an early return. Without the express option, We Fly's standard transfer package gives no later than 1:00 p.m. Paseos Olmedo says its tour with an optional stop at La Gruta ends at 12:00 in Mexico City.
 
-Add the archaeological zone and you are back after lunch. Excellentravel returns guests to their accommodation at about 1:00 p.m., and Globos Aerostáticos Teotihuacán, with its Teotihuacán tour, leaves at 13:30 for a 14:30 arrival. We Fly's all-inclusive package gives 3:00 p.m. as its latest return. The Amigo Tours option that adds a guided visit to the Basilica of Guadalupe runs longest of these, and its Viator listing allows up to 12 hours.
+Add the archaeological zone and you are back after lunch. Excellentravel returns guests to their accommodation at about 1:00 p.m., and Globos Aerostáticos Teotihuacán, with its Teotihuacán tour, leaves at 13:30 for a 14:30 arrival. We Fly's all-inclusive package gives 3:00 p.m. as its latest return. The longest Amigo Tours option, with a guided visit to the ruins, is listed at up to 9 hours.
 
 These are planned times; traffic back into the city is less predictable than the empty roads at 4:30 a.m.
 

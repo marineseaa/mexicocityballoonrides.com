@@ -16,7 +16,7 @@ keywords:
   - "teotihuacan balloon health restrictions"
 type: "guides"
 date: 2026-10-25
-lastmod: 2026-11-17
+lastmod: 2026-12-25
 featuredTourId: "357659P1"
 ogImage: "/images/teotihuacan-balloon-ride-safety-hook.webp"
 cardImage: "/images/teotihuacan-balloon-ride-safety-hook.webp"
@@ -39,7 +39,7 @@ If you want a package with a long track record, {{< tour-link tour="357659P1" >}
 | Can an operator show its authorization? | You can ask for it, and for the legal name of the company that flies you. The website selling the ticket is often not the operator. |
 | Can wind or weather cancel the flight? | Yes. A cancellation or early landing for safety is a precaution; it does not mean the company is unreliable. |
 | Are all tours equally safe? | Nobody can say so. Aircraft, crews, maintenance and decisions on the day differ, and a tour listing does not check them for you. |
-| Have there been serious accidents? | Yes. A fire killed two passengers in 2023, and AFAC reported incidents and suspensions in 2026. |
+| Have there been serious accidents? | Yes. A fire killed two passengers in 2023, a forced landing injured at least 12 in May 2025, and AFAC reported incidents and suspensions in 2026. |
 | Can you work out your own risk from the reports? | No. There is no public count of flights to set the incidents against, and no operator-by-operator accident rate. |
 | What should you do before paying? | Confirm the operator, its authorization, the pilot's licence, passenger insurance, health rules, weather policy and the ground transport. |
 
@@ -51,7 +51,7 @@ AFAC (Agencia Federal de Aviación Civil), part of Mexico's transport ministry, 
 
 The bigger change came on the ground. In February 2026 the authorities announced a permanent AFAC operational commission for the valley, with a daily presence on site, working with civil protection and the municipal offices of San Juan Teotihuacán and San Martín de las Pirámides. Its job, as announced, is to check the condition of balloons and facilities, airworthiness certificates and landing procedures, and to decide whether the weather allows flights. Milenio reported on 30 April 2026 that the commission was operating from 5:00 to 9:00 a.m. with AFAC present, that a pilot review programme had started on 25 April, and that 24 companies offered balloon rides in the two municipalities. Two companies from outside the area, one from Atizapán and one from Pachuca, were flagged as operating in the airspace.
 
-The scale matters when you read the incident list below. The 2026 reports describe more than 20 companies and, on one inspection day, 46 balloons in operation. That is a busy sky. Whether the new commission is still running every morning in November 2026 is not something we could confirm from the reports.
+The scale matters when you read the incident list below. The 2026 reports describe more than 20 companies and, on one inspection day, 46 balloons in operation. That is a busy sky. On 22 December 2026 [Posta reported](https://www.posta.com.mx/edomex/video-operadores-de-globos-denuncian-presuntas-irregularidades-en-vuelos-turisticos-de-teotihuacan/v-vl2294290) that AFAC has had a verification module in the area since April, and that some operators were asking for regular inspections of aircraft and pilot documents as well.
 
 A website that says "certified", "insured" or "licensed" is making a claim. It is not proof. Ask for the legal name of the business that operates the balloon, the type and current status of its authorization, and how the passenger insurance applies to your booking. You do not need to read the technical rules yourself, but a good company answers these questions plainly.
 
@@ -69,9 +69,9 @@ These are the incidents reported by AFAC, SICT and the press, as reported, witho
 
 | Date | What was reported | What it means for a passenger |
 |---|---|---|
-| 1 April 2023 | A tourist balloon caught fire in flight over the Teotihuacán area and fell. Two passengers from Mexico City died; press reports said a 13-year-old girl was injured and the pilot was detained. SICT issued its communiqué on 2 April. The cause was never confirmed in the reports we found. | A serious balloon accident can be fatal, which is why the paperwork and the operator's decisions deserve scrutiny. |
+| 1 April 2023 | A tourist balloon caught fire in flight over the Teotihuacán area and fell. Two passengers from Mexico City died; press reports said their 13-year-old daughter was injured. SICT issued its communiqué on 2 April. The pilot was [ordered to stand trial for homicide and injuries](https://politica.expansion.mx/estados/2023/04/10/piloto-globo-aerostatico-teotihuacan-vinculado-proceso) that month, and the balloon company's owner [in April 2024](https://www.sdpnoticias.com/estados/edomex/tuvo-que-pasar-un-ano-para-que-el-dueno-del-globo-aerostatico-que-acabo-con-una-familia-en-teotihuacan-fuera-vinculado-a-proceso/). No official cause appears in the reports we found. | A serious balloon accident can be fatal, which is why the paperwork and the operator's decisions deserve scrutiny. |
 | 12 January 2025 | A balloon fell at Axapusco, with three people injured (one press report). | Single-source report; operator not named. |
-| May 2025 | A balloon fell near Teotihuacán with at least 12 injured, according to one press mention without further detail. | Single-source report; treat with care. |
+| 23 May 2025 | A tourist balloon came down hard on an avenue in San Martín de las Pirámides, about 500 meters from the Pyramid of the Moon. Reports put the injured at 12 to 14, none in danger of dying. State civil protection called it a forced landing after an air pocket, and [Mexico News Daily named the operator as Sky Balloons México](https://mexiconewsdaily.com/news/hot-air-balloon-accident-teotihuacan-mexico/). The pilot was [charged with causing injuries](https://www.elimparcial.com/mexico/2025/05/27/vinculan-a-proceso-a-conductor-de-globo-aerostatico-desplomado-en-teotihuacan-14-personas-resultaron-heridas/). | A hard landing can injure a whole basket at once, so take the landing position the pilot shows you. |
 | January 2026 | At least three forced landings: one outside the designated zone with six aboard, damaging pipes on a house; one sudden descent in bad weather with ten aboard and no injuries; one landing in Acolman without damage. | Landings away from the planned field happen, which is why the recovery crew matters. |
 | 16 March 2026 | [AFAC reported](https://www.gob.mx/afac/es/articulos/la-agencia-federal-de-aviacion-civil-informa-421533?idiom=es) that balloon XA-OZY, operated by Happy Puerto, struck power lines in Teotihuacán at 8:40 a.m. The two people on board suffered burns from an electric discharge and were taken to a hospital in Mexico City; press reports described them as British tourists. AFAC opened an administrative investigation. | The approach and landing carry their own hazards, power lines among them, as well as the time high above the valley. |
 | 21 April 2026 | [AFAC reported](https://www.gob.mx/afac/articulos/afac-informa-sobre-aterrizaje-de-globo-aerostatico-en-zona-de-teotihuacan?idiom=es) that a balloon operated by Balloons Paradise landed beside the Pyramid of the Sun, along the Avenue of the Dead, reportedly out of fuel. No one was injured. AFAC opened an administrative investigation and said sanctions would follow if warranted. | An incident report does not by itself mean injuries or a proven breach of the rules. Follow the official findings. |
@@ -80,7 +80,7 @@ A regional outlet, Posta, counted roughly a dozen balloon incidents in the area 
 
 These reports show that the events happened and that investigations followed. They do not give the cause of every event, an accident rate for all Teotihuacán flights, or the current permit status of any business.
 
-Some of the listings sold on this site name the balloon port they use. Amigo Tours' GetYourGuide listing, {{< tour-link tour="696822" >}}balloon flight with optional pyramids tour{{< /tour-link >}}, sends travelers on its no-transport option to the Balloon's Paradise balloon port. Knowing the operator lets you read its record for yourself.
+Some of the listings sold on this site name the balloon port they use. Amigo Tours' {{< tour-link tour="5885P459" >}}Teotihuacán balloon flight listing{{< /tour-link >}} sends travelers on its no-transport option to the Balloon's Paradise balloon port, which has the same name as the operator in the April 2026 entry above. Knowing the operator lets you read its record for yourself.
 
 ### Does a fatal accident mean you should never fly?
 
@@ -289,7 +289,7 @@ AFAC, the federal civil aviation agency. Operators need an AFAC permit, valid in
 
 ### Has there been a fatal balloon accident at Teotihuacán?
 
-Yes. On 1 April 2023 a balloon caught fire in flight and fell; two passengers died, and press reports said a 13-year-old girl was injured. We found no fatal balloon fire in 2024 or 2026.
+Yes. On 1 April 2023 a balloon caught fire in flight and fell; two passengers died, and press reports said a 13-year-old girl was injured. We found no report of another fatal balloon accident in the valley up to December 2026, but passengers have been injured since: 12 to 14 in a forced landing on 23 May 2025 and two in a power-line strike on 16 March 2026.
 
 ### Which companies did AFAC suspend in 2026?
 
@@ -334,7 +334,8 @@ Permanent commission Feb 2026; Milenio 30 Apr 2026: ledger s4a. Current Nov 2026
 29 Mar 2026 inspection, 23 of 46, three suspensions, communiqué 3 Apr 2026: AFAC https://www.gob.mx/afac/articulos/realiza-afac-supervision-a-empresas-de-globos-aerostaticos-en-teotihuacan?idiom=es (research report).
 16 Mar 2026: AFAC https://www.gob.mx/afac/es/articulos/la-agencia-federal-de-aviacion-civil-informa-421533?idiom=es fetched 2026-11-17: 08:40, power lines, XA-OZY, Happy Puerto, both people on board burned, private hospital CDMX, administrative investigation. "British tourists": press (ledger s4c).
 21 Apr 2026: AFAC https://www.gob.mx/afac/articulos/afac-informa-sobre-aterrizaje-de-globo-aerostatico-en-zona-de-teotihuacan?idiom=es fetched 2026-11-17: 09:15, beside Pirámide del Sol along Calzada de los Muertos, operator "Ballons Paradise", no injuries, administrative investigation, sanctions if warranted. Out of fuel: press (ledger s4c).
-2025 incidents and Jan 2026 forced landings: ledger s4c (single-source, hedged).
+23 May 2025 forced landing: Mexico News Daily 2025-05-26 (12+, some reports 13-14, civil protection air pocket, operator Sky Balloons México), N+ (13, ~500 m from Pyramid of the Moon, avenida Tuxpan), El Imparcial (14, pilot charged with lesiones), Expansión (12), all fetched 2026-12-25. Axapusco Jan 2025 and Jan 2026 forced landings: ledger s4c (single-source, hedged).
+2023 pilot trial order: Expansión 2023-04-10; owner 29 Apr 2024: SDP Noticias, fetched 2026-12-25. AFAC module, 22 Dec 2026: Posta (operators' allegations about a named company left out as unproven).
 CO AV-91.03/24 R1 circular in the source article: not verified, left out.
 Volare schedule 5:45 arrival, 6:15 boarding, 6:30-7:10 flight, 30-50 min; 110 kg standard, 150 kg max: volare.com.mx/en/shared-balloon-flight/ fetched 2026-11-17.
 We Fly 15 km/h, heavy rain, promo fares not refundable, transport/accommodation non-refundable: wefly.com.mx/en/politicas-y-restricciones/ fetched 2026-11-17; dense fog: wefly.com.mx/en/faq/.

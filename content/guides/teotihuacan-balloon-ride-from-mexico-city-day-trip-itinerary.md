@@ -95,7 +95,7 @@ Several operators sell a balloon-and-pyramids package with a guided visit. [WE F
 | 9:30 a.m. | Guided visit to the archaeological zone | Ask which sections are covered |
 | After the visit | Return to Mexico City | WE FLY says you are back no later than 3:00 p.m. |
 
-When we checked, WE FLY sold this package at MXN 3,600 (about $197) per person, including pickup in set central areas, a shared flight, breakfast at La Gruta, admission to the archaeological zone and a bilingual guide. Check the inclusions at checkout, because schedules and contents can change. On the marketplace, the {{< tour-link tour="696822" >}}balloon flight with optional pyramids tour{{< /tour-link >}} (4.6/5 from more than 1,300 reviews) offers a full-day option with a professional guide and entry to Teotihuacán.
+When we checked, WE FLY sold this package at MXN 3,600 (about $197) per person, including pickup in set central areas, a shared flight, breakfast at La Gruta, admission to the archaeological zone and a bilingual guide. Check the inclusions at checkout, because schedules and contents can change. On the marketplace, the {{< tour-link tour="696822" >}}balloon flight with optional pyramids tour{{< /tour-link >}} (4.6/5 from more than 1,300 reviews) offers a full-day option with a guided visit and entry to Teotihuacán.
 
 ### Is a guided visit long enough?
 

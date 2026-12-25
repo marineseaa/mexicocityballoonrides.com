@@ -36,7 +36,7 @@ rows:
       - "$247 with shared transport ($357 private transport)"
       - "$203 with La Gruta breakfast, no transport"
       - "$476 per person, so $952 for two"
-      - "From $148 (four options)"
+      - "$169 flight only ($249 with transport and breakfast)"
   - label: "Best for"
     values:
       - "First-timers staying in Mexico City"
@@ -52,7 +52,7 @@ rows:
       - "Pickup from your accommodation"
       - "No ($231 all-included option has it)"
       - "Private transport from your accommodation"
-      - "In two of the four options"
+      - "In two of the three options"
   - label: "Breakfast"
     values:
       - "In a natural cave"
@@ -60,7 +60,7 @@ rows:
       - "At a local restaurant"
       - "At La Gruta (wait outside possible)"
       - "Included"
-      - "Depends on the option"
+      - "In the two options with transport"
   - label: "Pyramids ticket and guide"
     values:
       - "Free time; ticket not included"
@@ -79,9 +79,9 @@ rows:
       - "Surcharge above 100 kg"
   - label: "Guest rating"
     values:
-      - "4.9 from 8,250+ reviews"
+      - "4.9 from 8,600+ reviews"
       - "4.9 from 1,550+ reviews"
       - "4.9 from 120+ reviews"
       - "4.9 from 4,820+ reviews"
       - "5.0 from 20+ reviews"
-      - "4.6 from 1,320+ reviews"
+      - "4.6 from 1,380+ reviews"

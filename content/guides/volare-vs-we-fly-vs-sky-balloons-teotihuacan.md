@@ -229,7 +229,7 @@ For more on booking safely, see [how to book a Teotihuacán balloon ride](/guide
 
 ## Are Volare, WE FLY and Sky Balloons equally safe?
 
-You cannot settle that from websites and marketing. WE FLY displays an AFAC certification badge and says it holds the permits of AFAC, Mexico's civil aviation authority, with licensed pilots, passenger insurance and annual balloon inspections. Sky Balloons says its pilots are certified, its balloons registered and every passenger insured. Volare's pages that we checked show a passenger flight certificate and travel awards but no statement on permits or insurance. These are the operators' own claims, and no public list of authorized balloon operators exists to check them against.
+You cannot settle that from websites and marketing. WE FLY displays an AFAC certification badge and says it holds the permits of AFAC, Mexico's civil aviation authority, with licensed pilots, passenger insurance and annual balloon inspections. Sky Balloons says its pilots are certified, its balloons registered and every passenger insured. Two items on the public record belong next to that: a balloon that [Mexico News Daily identified as Sky Balloons México's](https://mexiconewsdaily.com/news/hot-air-balloon-accident-teotihuacan-mexico/) made a forced landing on 23 May 2025 that injured at least 12 people, and AFAC's March 2026 inspection suspended a business it named as "Sky Ballons". We could not confirm that the suspended business is the same company, so ask Sky Balloons about both. Volare's pages that we checked show a passenger flight certificate and travel awards but no statement on permits or insurance. These are the operators' own claims, and no public list of authorized balloon operators exists to check them against.
 
 Before choosing any company, ask it to give or explain:
 
@@ -289,7 +289,7 @@ Whichever you pick, the booking should name the operator, date, eligible passeng
 
 Keep planning: [the best Teotihuacán balloon rides compared](/best-teotihuacan-balloon-rides/) · [how to book your balloon ride](/guides/how-to-book-teotihuacan-balloon-ride/) · [a Teotihuacán day-trip itinerary from Mexico City](/guides/teotihuacan-balloon-ride-from-mexico-city-day-trip-itinerary/) · [balloon safety](/guides/teotihuacan-balloon-ride-safety/).
 
-This site earns a commission on bookings made through its Viator links, including those to Volare and WE FLY listings; Sky Balloons has no such listing. The recommendations here follow the published package features and prices, not a test flight or an audited safety ranking.
+The recommendations here follow the published package features and prices, not a test flight or an audited safety ranking.
 
 ## Frequently asked questions
 
