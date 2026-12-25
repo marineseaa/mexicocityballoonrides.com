@@ -1,6 +1,10 @@
 {{ $tour := .tour | default dict }}
 {{ $site := .Site }}
 {{ $page := .Page }}
+{{/* A guide books its OWN featured tour (featuredTourId), so the bar shows that tour's price. */}}
+{{ if and (eq $page.Type "guides") $page.Params.featuredTourId }}
+  {{ range (index hugo.Data $site.Params.offersDataKey) }}{{ if eq (string .id) (string $page.Params.featuredTourId) }}{{ $tour = . }}{{ end }}{{ end }}
+{{ end }}
 {{ $price := $tour.formattedStartingPrice | default "" }}
 {{ $per   := $tour.priceCategory | default "per person" }}
 
@@ -47,7 +51,7 @@
 <script>
 (function(){
   var cta = document.getElementById('sticky-cta');
-  var hero = document.getElementById('hero');
+  var hero = document.getElementById('hero') || document.querySelector('.page-head') || document.querySelector('main h1');
   var widget = document.getElementById('availability') || document.getElementById('guide-availability');
   if (!cta || !hero) return;
   var lastY = 0;

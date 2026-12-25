@@ -59,6 +59,7 @@
   {{ if or .IsHome (and .IsPage (or (eq .Type "tour") (eq .Type "guides") (eq .Type "landing"))) }}
     {{ partial "sticky-cta.html" (dict "Site" .Site "Page" . "tour" $tour) }}
   {{ end }}
+  {{ partial "schema-breadcrumb.html" (dict "Site" .Site "Page" .) }}
   {{ partial "structured-data.html" (dict "Site" .Site "Page" . "tour" $tour) }}
 
   <script src="/js/main.js?v={{ now.Unix }}" defer></script>

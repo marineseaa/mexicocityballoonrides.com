@@ -4159,3 +4159,7 @@ table > tbody:first-child > tr:first-child > th:nth-child(even) {
 .prose thead th { border-bottom: 2px solid var(--gold); }
 .prose tbody td:first-child { font-weight: 600; color: var(--charcoal); }
 .prose tbody tr:nth-child(even) td { background: var(--bg-page); }
+
+/* Swipe line under tables wider than a phone (O219) */
+.table-scroll-hint { margin: -12px 0 24px; font-size: 13px; color: var(--stone); }
+.table-scroll-hint[hidden] { display: none; }

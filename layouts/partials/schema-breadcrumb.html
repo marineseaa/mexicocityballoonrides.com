@@ -1,0 +1,11 @@
+{{- /* BreadcrumbList for landing pages (O219): the same crumbs, in the same words, as the visible bar in breadcrumb.html. */ -}}
+{{- $site := .Site -}}{{- $page := .Page -}}
+{{- if and $page.IsPage (eq $page.Type "landing") -}}
+{{- $base := strings.TrimSuffix "/" $site.BaseURL -}}
+{{- $current := $page.Params.breadcrumbLabel | default $page.Params.navTitle | default $page.Title -}}
+<script type="application/ld+json">
+{{ dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" (slice
+  (dict "@type" "ListItem" "position" 1 "name" "Home" "item" (printf "%s/" $base))
+  (dict "@type" "ListItem" "position" 2 "name" $current "item" $page.Permalink)) | jsonify | safeJS }}
+</script>
+{{- end -}}

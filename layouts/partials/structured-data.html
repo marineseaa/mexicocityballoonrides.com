@@ -45,6 +45,7 @@
       }{{ with $heroImgAbs }},
       "image": "{{ . }}"{{ end }}
     },
+{{ if ne $page.Layout "stay" }}{{/* a hotel page sells no tour of its own: no Product node (O219) */}}
     {
       "@type": "Product",
       "@id": "{{ $idBase }}#tour",
@@ -66,6 +67,7 @@
         "url": "{{ $tourURL }}"
       }
     },
+{{ end }}
     {
       "@type": "FAQPage",
       "@id": "{{ $idBase }}#faq",

@@ -310,3 +310,14 @@ document.addEventListener('DOMContentLoaded', () => {
   initSmoothScroll();
   initShareRow();
 });
+
+/* Guide tables: a "swipe" line under any table that is wider than its column (O219). */
+(function () {
+  document.querySelectorAll('.prose table').forEach(function (t) {
+    var h = document.createElement('p');
+    h.className = 'table-scroll-hint'; h.textContent = 'Swipe the table sideways to see every column.'; h.hidden = true;
+    t.insertAdjacentElement('afterend', h);
+    function check() { var s = t.scrollWidth > t.clientWidth + 1; h.hidden = !s; if (s) { t.tabIndex = 0; } else { t.removeAttribute('tabindex'); } }
+    check(); window.addEventListener('resize', check); window.addEventListener('load', check);
+  });
+})();
